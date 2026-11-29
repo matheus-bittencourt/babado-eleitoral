@@ -1,7 +1,49 @@
 {
-  "updated": "2026-11-28T11:11:37-03:00",
-  "updated_label": "28/11/2026, 11h",
+  "updated": "2026-11-29T11:16:35-03:00",
+  "updated_label": "29/11/2026, 11h",
   "news": [
+    {
+      "d": "2026-11-29",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Janja",
+        "Alexandre Padilha"
+      ],
+      "h": "Lula vai a corrida do MEC com Janja e fala em investimento acima de 20% do PIB",
+      "p": "Segundo a CNN Brasil, Bruno Moretti, Alexandre Padilha e Leonardo Barchini devem manter seus cargos no quarto mandato.",
+      "src": "CNN Brasil",
+      "u": "https://cnnbrasil.com.br/politica/lula-participa-de-corrida-do-mec-e-fala-em-investimento-acima-de-20-do-pib",
+      "r": "O presidente foi correr e prometeu investir mais de 20% do PIB: a meta é ambiciosa, mas pelo menos esta maratona o governo já sabe que termina em Brasília."
+    },
+    {
+      "d": "2026-11-28",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Geraldo Alckmin",
+        "Camilo Santana"
+      ],
+      "h": "Alckmin aceita comandar o novo Ministério da Segurança Pública, dizem aliados ao jornal O Globo",
+      "p": "Segundo a Exame, que cita o jornal, o anúncio oficial é esperado na próxima semana, junto com o de Camilo Santana na Casa Civil; o Planalto não confirmou e não há nomeação publicada.",
+      "src": "Exame",
+      "u": "https://exame.com/brasil/alckmin-aceita-comandar-o-novo-ministerio-da-seguranca-publica-diz-jornal/",
+      "r": "Cotado para a Fazenda, depois para quatro pastas sem pedir nenhuma, o vice enfim achou uma que serve. Falta só o Diário Oficial, que no Planalto é sempre o último a saber."
+    },
+    {
+      "d": "2026-11-25",
+      "g": "Música",
+      "who": [
+        "Lula",
+        "Janja",
+        "Bad Bunny"
+      ],
+      "h": "Nexo pesa bônus e ônus de um festival na posse de Lula, em 5 de janeiro",
+      "p": "Segundo o Nexo Jornal, a análise trata da ideia de festival na posse de 2027; a programação não foi oficialmente confirmada.",
+      "src": "Nexo Jornal",
+      "u": "https://www.nexojornal.com.br/expresso/2026/11/25/bad-bunny-posse-lula-presidente-2027-festival",
+      "r": "Já tem análise de bônus e ônus de um festival que ainda não tem line-up confirmado. A ressaca chegou antes da festa, o que é raro até em Brasília."
+    },
     {
       "d": "2026-11-26",
       "g": "Lula e governo",
@@ -496,46 +538,6 @@
       "r": "Ministério na tabela, com meta de votos: o centrão estima 265, o Planalto sonha com 340. A diferença entre os dois números é a parte divertida da novela.",
       "src": "CNN Brasil",
       "u": "https://cnnbrasil.com.br/blogs/taina-falcao/politica/lula-deve-anunciar-novo-governo-ate-5-de-dezembro"
-    },
-    {
-      "d": "2026-11-06",
-      "g": "Lula e governo",
-      "who": [
-        "Lula",
-        "Erdogan"
-      ],
-      "h": "Lula leva à COP31, na Turquia, dados sobre a queda do desmatamento e discursa na Cúpula de Líderes em 11/11",
-      "p": "Segundo a Agência Brasil, ele pode ter encontros bilaterais, como um com Erdogan, e depois segue para as Filipinas, para a cúpula da Asean.",
-      "r": "O quarto mandato nem começou e o presidente já planeja escala dupla: Turquia e Filipinas. A transição que espere o jet lag.",
-      "src": "Agência Brasil",
-      "u": "https://www.acessa.com/noticias/2026/11/343801-lula-apresentara-avancos-ambientais-na-cop31-na-turquia.html"
-    },
-    {
-      "d": "2026-11-06",
-      "g": "Lula e governo",
-      "who": [
-        "Lula",
-        "André Janones"
-      ],
-      "h": "Lula anuncia em live com Janones que enviará uma MP para criar o Ministério da Segurança Pública",
-      "p": "Segundo o Poder360, ainda não há data para a MP, e as atribuições terão de ser divididas com a Justiça; o governo quer a pasta funcionando em novembro, com estrutura orçamentária talvez só em 2027.",
-      "r": "Anunciou o ministério numa live, antes do Diário Oficial: no Planalto, o YouTube vem primeiro e a burocracia fica sabendo depois.",
-      "src": "Poder360",
-      "u": "https://www.poder360.com.br/poder-governo/lula-anuncia-mp-para-criar-ministerio-da-seguranca-publica/"
-    },
-    {
-      "d": "2026-11-06",
-      "g": "Lula e governo",
-      "who": [
-        "Lula",
-        "Wellington Dias",
-        "Geraldo Alckmin"
-      ],
-      "h": "Wellington Dias diz que Lula só define os ministros depois da COP 31, na Turquia",
-      "p": "Segundo o Metrópoles, a escolha vai considerar as metas de cada pasta e os resultados do governo atual; Alckmin coordena a transição entre o plano que acaba em 2026 e o de 2027 a 2030.",
-      "src": "Metrópoles",
-      "u": "https://www.metropoles.com/colunas/grande-angular/wellington-dias-diz-que-lula-decidira-equipe-ministerial-apos-a-cop-31",
-      "r": "Ministério só depois da COP 31: a fila de cotados vai ter que treinar cara de paisagem por mais duas semanas."
     }
   ]
 }
