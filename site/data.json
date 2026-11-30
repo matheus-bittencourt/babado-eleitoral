@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T11:16:35-03:00",
-  "updated_label": "29/11/2026, 11h",
+  "updated": "2026-11-30T15:23:56-03:00",
+  "updated_label": "30/11/2026, 15h",
   "result": {
     "lula": 51.79,
     "flavio": 48.21,
@@ -262,6 +262,18 @@
     }
   ],
   "news": [
+    {
+      "d": "2026-11-28",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro"
+      ],
+      "h": "Reportagem diz que, um mês depois de chegar aos EUA, Flávio vê o poder dele diminuir na direita",
+      "p": "Segundo o título da TV Sim Brasil, o balanço de um mês nos EUA aponta perda de influência; a leitura é da reportagem.",
+      "src": "TV Sim Brasil",
+      "u": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/11/28/um-mes-nos-eua-flavio-bolsonaro-ve-poder-minguar-direita",
+      "r": "Um mês de Flórida e a reportagem já mede o que sobrou de poder: comandar a oposição por videochamada parece render menos do que prometia o cartão de visitas de presidente eleito."
+    },
     {
       "d": "2026-11-28",
       "g": "Flávio e campanha",
@@ -787,21 +799,6 @@
       "src": "Gizmodo Brasil",
       "u": "https://www.gizmodo.com.br/flavio-bolsonaro-diz-que-levara-para-o-tumulo-segredo-sobre-sua-saida-do-pais-74315",
       "r": "Diz que levará o segredo para o túmulo, mas o assunto já rendeu reportagem demais para caber num caixão."
-    },
-    {
-      "d": "2026-11-05",
-      "g": "Flávio e campanha",
-      "who": [
-        "Flávio Bolsonaro",
-        "Lula",
-        "Geraldo Alckmin",
-        "Partido Novo"
-      ],
-      "h": "Corregedor do TSE admite ações de Flávio e do Novo contra a chapa Lula-Alckmin por suposto abuso de poder e dá cinco dias para a defesa",
-      "p": "Segundo a SBT News, a Revista Fórum contabiliza 14 ações na corregedoria; admitir a ação não significa julgar o mérito.",
-      "src": "SBT News",
-      "u": "https://sbtnews.sbt.com.br/noticia/politica/tse-admite-acoes-contra-lula-alckmin-por-abuso-de-poder",
-      "r": "Catorze ações no TSE: o terceiro turno já tem mais protocolo do que a campanha teve de comício. Prazo de cinco dias, e a torcida contando nos dedos."
     }
   ]
 }
