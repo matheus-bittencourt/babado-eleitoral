@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T10:02:34-03:00",
-  "updated_label": "01/12/2026, 10h",
+  "updated": "2026-12-05T11:14:15-03:00",
+  "updated_label": "05/12/2026, 11h",
   "result": {
     "lula": 51.79,
     "flavio": 48.21,
@@ -270,6 +270,73 @@
     }
   ],
   "news": [
+    {
+      "d": "2026-12-05",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro"
+      ],
+      "h": "Quase 100 mil seguidores deixam o Instagram de Flávio em um mês, aponta levantamento",
+      "p": "Segundo a Agenda do Poder, com dados do Social Blade, cerca de 87 mil saíram nas últimas duas semanas; os números, sozinhos, não permitem determinar o motivo.",
+      "src": "Agenda do Poder",
+      "u": "https://agendadopoder.com.br/flavio-bolsonaro-perde-quase-100-mil-seguidores-no-instagram-em-um-mes/",
+      "r": "O Social Blade conta quem saiu, mas não conta o motivo. Em tempos de racha, cada ala já pode escolher a explicação que mais lhe convém."
+    },
+    {
+      "d": "2026-12-05",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "Valdemar Costa Neto"
+      ],
+      "h": "Flávio tenta ditar os rumos do PL e bate de frente com o pragmatismo de Valdemar",
+      "p": "Segundo a CartaCapital, ele disse em live \"Ou você tá de um lado ou tá de outro\", rejeitou apoio do partido a indicações de Lula ao STF e admitiu que a tarefa é mais difícil estando nos EUA.",
+      "src": "CartaCapital",
+      "u": "https://www.cartacapital.com.br/politica/flavio-bolsonaro-quer-ditar-os-rumos-do-pl-e-bate-de-frente-com-pragmatismo-de-valdemar/",
+      "r": "Ou está de um lado ou de outro, avisa o senador, que admite que o lado de cá da chamada de vídeo complica um pouco. Comando de partido em home office tem limite."
+    },
+    {
+      "d": "2026-12-04",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "Valdemar Costa Neto",
+        "Lula"
+      ],
+      "h": "Flávio reage a Valdemar e diz que não há espaço para o PL se aproximar do governo Lula",
+      "p": "Segundo o 1News, do Correio Braziliense, em vídeos de quinta (3) ele disse que \"não tem papo com o atual governo\" e contestou a sinalização de apoio a indicações ao STF, depois de o presidente do PL falar à GloboNews em conversar com Lula.",
+      "src": "Correio Braziliense",
+      "u": "https://1news.correiobraziliense.com.br/noticia/915327/noticias/flavio-bolsonaro-reage-a-valdemar-em-live-e-dispara-o-pl-vai-apoiar-p-nenhuma-04122026",
+      "r": "Não tem papo com o governo, decretou Flávio. Já com o presidente do próprio partido tem papo de sobra, só que em formato de bronca em vídeo."
+    },
+    {
+      "d": "2026-12-04",
+      "g": "Flávio e campanha",
+      "who": [
+        "Nikolas Ferreira",
+        "Eduardo Bolsonaro",
+        "Carlos Bolsonaro",
+        "Jair Renan Bolsonaro"
+      ],
+      "h": "Nikolas deixa de seguir Eduardo, Carlos e Jair Renan no Instagram depois de indiretas",
+      "p": "Segundo O Tempo, o atrito começou quando Nikolas desejou sucesso a Trabuco, escolhido por Lula para a Fazenda; Eduardo reagiu sem citar nomes. Nikolas segue Jair, Michelle e Flávio.",
+      "src": "O Tempo",
+      "u": "https://www.otempo.com.br/politica/2026/12/4/nikolas-ferreira-deixa-de-seguir-carlos-e-eduardo-bolsonaro-apos-indiretas",
+      "r": "Um boa sorte a ministro, indiretas em série e três unfollows. A direita descobriu que o botão de deixar de seguir também faz articulação política."
+    },
+    {
+      "d": "2026-12-04",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "PL"
+      ],
+      "h": "Integrantes do PL duvidam, em reserva, que Flávio consiga liderar a direita a partir dos EUA",
+      "p": "Segundo texto da Veja reproduzido pela Prensa Mercosur, eles veem a saída do país como erro estratégico; um aliado, não identificado, disse: \"Em dois anos acaba o capital político dele\".",
+      "src": "Veja via Prensa Mercosur",
+      "u": "https://prensamercosur.org/2026/12/04/estados-unidos-a-duvida-de-aliados-sobre-a-lideranca-de-flavio-bolsonaro-nos-eua/",
+      "r": "Aliado já dá prazo de validade ao capital político, mas sem assinar embaixo. Sinceridade no partido, só no modo anônimo."
+    },
     {
       "d": "2026-12-01",
       "g": "Flávio e campanha",
@@ -727,49 +794,6 @@
     },
     {
       "d": "2026-11-07",
-      "g": "Flávio e campanha",
-      "who": [
-        "Flávio Bolsonaro",
-        "Lula",
-        "Geraldo Alckmin",
-        "Kassio Nunes Marques"
-      ],
-      "h": "Ministros do TSE não veem punição à chapa Lula-Alckmin e esperam arquivar as ações, diz coluna do SBT News",
-      "p": "Segundo a coluna, o TSE tem 39 ações do tipo, a maioria da campanha de Flávio; o corregedor pediu manifestação da defesa de Lula em duas delas, medida descrita como protocolar. É a avaliação de bastidor, sem decisão.",
-      "src": "SBT News",
-      "u": "https://sbtnews.sbt.com.br/colunas/coluna-da-carla/ministros-do-tse-nao-creem-em-punicao-de-chapa-lula-alckmin",
-      "r": "Trinta e nove ações e nenhuma pressa: na Justiça Eleitoral, o único prazo que ninguém perde é o de reclamar."
-    },
-    {
-      "d": "2026-11-07",
-      "g": "Flávio e campanha",
-      "who": [
-        "Flávio Bolsonaro",
-        "Tarcísio de Freitas",
-        "Rogério Marinho",
-        "Valdemar Costa Neto"
-      ],
-      "h": "Em entrevista à Folha, Flávio admite que não tem provas de fraude e diz que não vai contestar o resultado na Justiça",
-      "p": "Segundo o BNC Amazonas, ele disse \"Não tenho provas e nem terei\" e que a estratégia jurídica mira o uso da máquina pública por Lula; Tarcísio, Rogério Marinho e Valdemar Costa Neto criticaram a carta em que ele se dizia presidente eleito.",
-      "src": "BNC Amazonas",
-      "u": "https://bncamazonas.com.br/poder/nao-tenho-provas-admite-flavio-ao-insistir-em-questionar-urnas",
-      "r": "Da carta de \"presidente eleito\" ao \"não tenho provas e nem terei\" em nove dias. Rara campanha que se desmente sem precisar de ajuda do TSE."
-    },
-    {
-      "d": "2026-11-07",
-      "g": "Flávio e campanha",
-      "who": [
-        "Flávio Bolsonaro",
-        "Tarcísio de Freitas"
-      ],
-      "h": "Flávio diz que não concorda com o reconhecimento da vitória de Lula feito por Tarcísio e quer ser o candidato da direita em 2030",
-      "p": "Segundo A Notícia do Vale, ele disse não ser obrigado a concordar com tudo que o governador fala e que comunicou a ele a pretensão de disputar em 2030.",
-      "src": "A Notícia do Vale",
-      "u": "https://anoticiadovale.com/2026/11/07/flavio-admite-nao-ter-prova-de-fraude-critica-volta-de-jair-ao-brasil-e-diz-querer-2030-assim-como-tarcisio/",
-      "r": "Perdeu em 2026 e já reservou a vaga de 2030, avisando o colega de direita com antecedência. Planejamento de longo prazo, feito de longe."
-    },
-    {
-      "d": "2026-11-07",
       "g": "Música",
       "who": [
         "Gusttavo Lima",
@@ -784,32 +808,6 @@
       "src": "Metrópoles",
       "u": "https://www.metropoles.com/entretenimento/nordeste-pagou-r-38-milhoes-a-sertanejos-que-apoiaram-flavio-bolsonaro",
       "r": "Palanque de um lado, agenda de prefeitura do outro: o sertanejo é de direita, mas o cachê é suprapartidário. A sofrência agora vem em nota de empenho."
-    },
-    {
-      "d": "2026-11-06",
-      "g": "Flávio e campanha",
-      "who": [
-        "Flávio Bolsonaro",
-        "Davi Alcolumbre",
-        "Randolfe Rodrigues"
-      ],
-      "h": "Dez dias depois da viagem de Flávio, Senado segue sem dizer como trata ausência, faltas e salário dele",
-      "p": "Segundo a Agência Brasil, a Mesa não respondeu às perguntas; Randolfe pediu esclarecimento e Alcolumbre disse que vai analisar. Há ação popular na Justiça Federal do Rio contra os pagamentos ao senador.",
-      "src": "Agência Brasil",
-      "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/sem-posicao-do-senado-regras-sobre-flavio-seguem-indefinidas",
-      "r": "O Senado tem regimento grosso para tudo, menos para este caso, que ganhou o botão de silenciar. O voto chegou pelo aplicativo; a Mesa é que ainda está sem sinal."
-    },
-    {
-      "d": "2026-11-06",
-      "g": "Flávio e campanha",
-      "who": [
-        "Flávio Bolsonaro"
-      ],
-      "h": "Flávio vai a um salão de Miami frequentado por famosos brasileiros, com corte a R$ 820, pouco antes da entrevista ao New York Times",
-      "p": "Segundo o ND Mais, o salão é popular entre celebridades como Neymar; na entrevista, Flávio nega ter recebido ajuda de governos para chegar aos EUA.",
-      "src": "ND Mais",
-      "u": "https://ndmais.com.br/politica/flavio-bolsonaro-salao-luxo-eua-entrevista-new-york-times/",
-      "r": "O segredo da rota vai para o túmulo, mas o preço do corte já está em reportagem. Prioridades de quem lidera a oposição de longe."
     }
   ]
 }

@@ -1,7 +1,106 @@
 {
-  "updated": "2026-12-01T10:02:34-03:00",
-  "updated_label": "01/12/2026, 10h",
+  "updated": "2026-12-05T11:14:15-03:00",
+  "updated_label": "05/12/2026, 11h",
   "news": [
+    {
+      "d": "2026-12-05",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Mercosul"
+      ],
+      "h": "Na cúpula do Mercosul, Lula diz que nenhuma grande potência vai ajudar a América do Sul e cobra união do bloco",
+      "p": "Segundo o Rdnews, no discurso de sexta (4), em Montevidéu, ele citou China e EUA, disse ter ficado muito feliz por vencer a Presidência pela quarta vez e criticou pressões para flexibilizar o bloco.",
+      "src": "Rdnews",
+      "u": "https://www.rdnews.com.br/nacional/nem-xi-nem-trump-nem-ninguem-vai-ajudar-a-america-do-sul-diz-lula/253082",
+      "r": "Nem Xi, nem Trump, avisou Lula: o Mercosul vai ter que se virar em grupo. Quem já fez trabalho em grupo sabe o tamanho do desafio."
+    },
+    {
+      "d": "2026-12-04",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Mulheres Negras Decidem"
+      ],
+      "h": "Lula diz que defensores de uma ministra negra no STF não podem ter pressa, e movimento reage",
+      "p": "Segundo texto do Estadão reproduzido pela Gazeta de Dourados, ele afirmou em Montevidéu que terá quatro indicações no novo mandato; o Mulheres Negras Decidem respondeu citando 135 anos de ausência na Corte.",
+      "src": "Gazeta de Dourados",
+      "u": "https://www.agazetadedourados.com.br/noticias/brasil/lula-diz-que-apoiadores-de-ministra-negra-para-o-stf-nao-podem-ter-pressa-movimento-reage/04/12/2026/",
+      "r": "Pedir calma a quem fala em 135 anos de espera é de uma ousadia rara. Se paciência desse vaga, o tribunal já estava lotado."
+    },
+    {
+      "d": "2026-12-04",
+      "g": "Música",
+      "who": [
+        "Janja",
+        "Roger Waters",
+        "Daniela Mercury",
+        "Jão",
+        "Liniker"
+      ],
+      "h": "Janja comemora a primeira leva de artistas confirmados para a festa da posse de Lula",
+      "p": "Segundo o Jornal Razão, a lista divulgada com o PT tem Roger Waters, Liniker, Daniela Mercury, Jão, Teresa Cristina, Diogo Nogueira e Fresno, para 5 de janeiro, em Brasília.",
+      "src": "Jornal Razão",
+      "u": "https://jornalrazao.com/politica/janja-artistas-posse-lula-5-de-janeiro-roger-waters",
+      "r": "Primeira leva já tem do Roger Waters ao Diogo Nogueira. A escalação do festival saiu com mais gente confirmada que a Esplanada."
+    },
+    {
+      "d": "2026-12-03",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Geraldo Alckmin",
+        "Davi Alcolumbre",
+        "Hugo Motta"
+      ],
+      "h": "Congresso promulga a emenda da segurança pública, e Lula assina a medida que cria o ministério para Alckmin",
+      "p": "Segundo a Agência Senado, o Ministério da Segurança Pública deve começar a funcionar em 2027, sob o comando do vice-presidente.",
+      "src": "Agência Senado",
+      "u": "https://www12.senado.leg.br/noticias/materias/2026/12/03/promulgada-emenda-da-seguranca-publica-e-lula-cria-ministerio-para-a-area",
+      "r": "Alckmin vai ganhar ministério novo e continuar vice. Em Brasília, acumular função rende solenidade com discurso e tudo."
+    },
+    {
+      "d": "2026-12-03",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Rui Costa",
+        "Mauro Vieira"
+      ],
+      "h": "Lula diz que começa a escolher novos ministros na semana que vem e avisa que \"vai demorar\"",
+      "p": "Segundo a Forbes Brasil, com a Reuters, fontes indicam Rui Costa em Minas e Energia e Mauro Vieira mantido no Itamaraty; os dois nomes não foram anunciados oficialmente.",
+      "src": "Forbes Brasil",
+      "u": "https://forbes.com.br/geral/2026/12/lula-diz-que-deve-anunciar-novos-ministros-na-proxima-semana/",
+      "r": "Começa semana que vem e vai demorar: Lula entregou o anúncio e o aviso de atraso no mesmo pacote. Cotado que espere sentado."
+    },
+    {
+      "d": "2026-12-02",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Davi Alcolumbre"
+      ],
+      "h": "Lula deixa para 2027 a indicação do substituto de Barroso no STF, depois de reunião com Alcolumbre",
+      "p": "Segundo O Tempo e o Metrópoles, Alcolumbre disse que sugeriu o adiamento pelo pouco tempo até o recesso de 23 de dezembro, e que Lula aceitou.",
+      "src": "O Tempo",
+      "u": "https://www.otempo.com.br/politica/governo/2026/12/2/lula-adia-indicacao-de-substituto-de-barroso-no-stf-para-2027",
+      "r": "A cadeira vai passar o réveillon vazia. Ficou para 2027, esse ano mágico em que Brasília promete resolver tudo."
+    },
+    {
+      "d": "2026-12-01",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Valdemar Costa Neto",
+        "Edinho Silva",
+        "PT"
+      ],
+      "h": "PT resiste a remarcar o encontro de Lula com Valdemar depois do embate sobre anistia",
+      "p": "Segundo o Metrópoles, Valdemar quer discutir anistia aos presos do 8 de Janeiro, pauta que o PT considera \"inegociável\"; o presidente do PL cancelou a reunião e diz que o partido segue na oposição.",
+      "src": "Metrópoles",
+      "u": "https://www.metropoles.com/brasil/pt-resiste-a-reuniao-de-lula-e-valdemar-apos-embate-sobre-anistia",
+      "r": "Um quer conversar, o outro não quer remarcar e todo mundo jura firmeza. É o café mais comentado que ninguém tomou."
+    },
     {
       "d": "2026-11-30",
       "g": "Lula e governo",
@@ -68,20 +167,6 @@
       "r": "Cotado para a Fazenda, depois para quatro pastas sem pedir nenhuma, o vice enfim achou uma que serve. Falta só o Diário Oficial, que no Planalto é sempre o último a saber."
     },
     {
-      "d": "2026-11-25",
-      "g": "Música",
-      "who": [
-        "Lula",
-        "Janja",
-        "Bad Bunny"
-      ],
-      "h": "Nexo pesa bônus e ônus de um festival na posse de Lula, em 5 de janeiro",
-      "p": "Segundo o Nexo Jornal, a análise trata da ideia de festival na posse de 2027; a programação não foi oficialmente confirmada.",
-      "src": "Nexo Jornal",
-      "u": "https://www.nexojornal.com.br/expresso/2026/11/25/bad-bunny-posse-lula-presidente-2027-festival",
-      "r": "Já tem análise de bônus e ônus de um festival que ainda não tem line-up confirmado. A ressaca chegou antes da festa, o que é raro até em Brasília."
-    },
-    {
       "d": "2026-11-26",
       "g": "Lula e governo",
       "who": [
@@ -107,6 +192,20 @@
       "src": "TV Sim Brasil",
       "u": "https://tvsimbrasil.com.br/brasil/eleicoes-2026/noticia/2026/11/26/reforma-ministerial-lula-reune-aliados-derrotados-disputa",
       "r": "Perdeu na urna e já está na fila da Esplanada: no PT, derrota também é currículo. Onze candidatos e a promessa de 40 pastas, para ninguém sair do jogo sem crachá."
+    },
+    {
+      "d": "2026-11-25",
+      "g": "Música",
+      "who": [
+        "Lula",
+        "Janja",
+        "Bad Bunny"
+      ],
+      "h": "Nexo pesa bônus e ônus de um festival na posse de Lula, em 5 de janeiro",
+      "p": "Segundo o Nexo Jornal, a análise trata da ideia de festival na posse de 2027; a programação não foi oficialmente confirmada.",
+      "src": "Nexo Jornal",
+      "u": "https://www.nexojornal.com.br/expresso/2026/11/25/bad-bunny-posse-lula-presidente-2027-festival",
+      "r": "Já tem análise de bônus e ônus de um festival que ainda não tem line-up confirmado. A ressaca chegou antes da festa, o que é raro até em Brasília."
     },
     {
       "d": "2026-11-25",
@@ -438,19 +537,6 @@
       "g": "Lula e governo",
       "who": [
         "Lula",
-        "Geraldo Alckmin"
-      ],
-      "h": "Com dívida de R$ 11,1 tri, Lula decide o ministro da Fazenda entre quatro nomes, diz reportagem",
-      "p": "Segundo a TV Sim Brasil, a escolha deve vir depois da volta de Lula da viagem à Turquia e às Filipinas, prevista para segunda (16).",
-      "src": "TV Sim Brasil",
-      "u": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/11/13/divida-11-1-tri-lula-decide-ministro-fazenda-4-nomes",
-      "r": "Quatro nomes, uma vaga e R$ 11,1 trilhões de dívida: o concurso mais concorrido da Esplanada tem prova prática de herdar a conta."
-    },
-    {
-      "d": "2026-11-13",
-      "g": "Lula e governo",
-      "who": [
-        "Lula",
         "Hugo Motta",
         "Ricardo Barros"
       ],
@@ -459,83 +545,6 @@
       "src": "TV Sim Brasil",
       "u": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/11/13/pp-republicanos-miram-ministerios-no-governo-lula-4-esplanada",
       "r": "Torceram por Flávio no segundo turno e já mandam o currículo da Saúde ao Planalto. Em Brasília, a fidelidade tem prazo de validade, e o prazo é o tamanho da pasta."
-    },
-    {
-      "d": "2026-11-11",
-      "g": "Lula e governo",
-      "who": [
-        "Lula",
-        "Casa Civil"
-      ],
-      "h": "Sem equipe de transição, Casa Civil pede relatórios a 38 ministérios para planejar o quarto mandato",
-      "p": "Segundo o Piranot, por ser reeleição não haverá equipe formal de transição, e a reorganização fica por conta do corpo técnico do próprio governo.",
-      "src": "Piranot",
-      "u": "https://www.piranot.com.br/2026/11/11/noticias/politica/eleicoes/casa-civil-relatorios-ministerios-mandato-lula/",
-      "r": "Transição sem equipe de transição: o governo conta o que fez em 38 relatórios e ainda sobra capítulo para o que vem a seguir."
-    },
-    {
-      "d": "2026-11-10",
-      "g": "Lula e governo",
-      "who": [
-        "Lula",
-        "Erdogan"
-      ],
-      "h": "Em Antalya, Lula e Erdogan falam de defesa, comércio e minerais críticos à margem da COP31",
-      "p": "Segundo a Band, a defesa foi tema central e os dois acertaram ampliar o comércio e uma visita de Erdogan ao Brasil; a escolha do sucessor de Múcio na Defesa ainda não foi anunciada.",
-      "src": "Band",
-      "u": "https://www.band.com.br/internacional/lula-e-erdogan-discutem-comercio-defesa-e-parceria-sobre-minerais-criticos",
-      "r": "Ainda sem dizer quem comanda a Defesa no quarto mandato, o presidente já negocia defesa com a Turquia: a diplomacia passa na frente do organograma."
-    },
-    {
-      "d": "2026-11-10",
-      "g": "Lula e governo",
-      "who": [
-        "Lula",
-        "Geraldo Alckmin"
-      ],
-      "h": "Lula mantém suspense sobre os ministros do próximo mandato, e a lista de cotados só cresce, diz O Tempo",
-      "p": "Segundo o jornal, os nomes principais devem sair só no fim de novembro, depois da viagem internacional; Alckmin aparece em conversas sobre quatro pastas, sem ter apresentado pleitos.",
-      "src": "O Tempo",
-      "u": "https://www.otempo.com.br/politica/governo/2026/11/10/lula-esconde-o-jogo-sobre-ministros-do-proximo-mandato-e-cotados-se-acumulam-veja-nomes",
-      "r": "Alckmin cotado para quatro ministérios sem ter pedido nenhum: o vice virou a vaga que todo mundo quer preencher com ele."
-    },
-    {
-      "d": "2026-11-09",
-      "g": "Lula e governo",
-      "who": [
-        "Lula",
-        "Geraldo Alckmin"
-      ],
-      "h": "Lula embarca para a COP31, na Turquia, deixa Alckmin no comando e segue para a cúpula da Asean, nas Filipinas",
-      "p": "Segundo O Antagonista, aliados e o mercado aguardam a definição dos ministérios do quarto mandato; na noite de 8/11 Lula falou em rede nacional sobre benefícios sociais e metas fiscais.",
-      "src": "O Antagonista",
-      "u": "https://oantagonista.com.br/brasil/lula-viaja-a-cop-31-e-deixa-alckmin-sob-pressao-por-ministerios/",
-      "r": "Lula embarca para Turquia e Filipinas, Alckmin fica no leme e a fila do ministério ganha mais uma semana de suspense."
-    },
-    {
-      "d": "2026-11-09",
-      "g": "Lula e governo",
-      "who": [
-        "Lula"
-      ],
-      "h": "Em pronunciamento em rede nacional, Lula defende reformas política e do Judiciário, critica big techs e cobra responsabilidade fiscal",
-      "p": "Segundo O Hoje, ele também disse que a meta é elevar o investimento a 20% do PIB e que o governo vai propor por medida provisória o Ministério da Segurança Pública.",
-      "src": "O Hoje",
-      "u": "https://ohoje.com/2026/11/09/em-pronunciamento-na-tv-lula-defende-reformas-critica-big-techs-e-cobra-responsabilidade-fiscal/",
-      "r": "Reforma política, reforma do Judiciário, big techs e fiscal em um pronunciamento só. Para quem ainda nem escolheu ministro, a lista de tarefas é de quatro mandatos."
-    },
-    {
-      "d": "2026-11-08",
-      "g": "Lula e governo",
-      "who": [
-        "Lula",
-        "Janja"
-      ],
-      "h": "Lula estuda passar ao Gabinete Pessoal a gestão das redes sociais dele, o que ampliaria a influência de Janja, diz a Folha",
-      "p": "Segundo a TV Sim Brasil, com base na Folha, o plano não prevê cargo formal para ela e ainda não foi formalizado; surge em meio à ação no TSE que questiona o uso da Secom na campanha.",
-      "src": "TV Sim Brasil",
-      "u": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/11/08/lula-planeja-remodelar-gabinete-pessoal-poder-janja",
-      "r": "Redes do presidente indo para o Gabinete Pessoal e a Secom virando segunda tela. O Planalto decide tudo por engajamento agora, e o ministério que se vire com o algoritmo."
     }
   ]
 }
