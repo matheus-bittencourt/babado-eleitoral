@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05T11:14:15-03:00",
-  "updated_label": "05/12/2026, 11h",
+  "updated": "2026-12-06T10:04:16-03:00",
+  "updated_label": "06/12/2026, 10h",
   "result": {
     "lula": 51.79,
     "flavio": 48.21,
@@ -270,6 +270,21 @@
     }
   ],
   "news": [
+    {
+      "d": "2026-12-05",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "Eduardo Bolsonaro",
+        "Valdemar Costa Neto",
+        "Nikolas Ferreira"
+      ],
+      "h": "Filhos de Bolsonaro entram em rota de colisão com Valdemar e Nikolas depois da eleição",
+      "p": "Segundo a Tribuna do Sertão, Eduardo questionou nas redes a posição de Nikolas, que disse torcer para o Brasil dar certo \"independentemente de quem governe\", e citou a relação entre Milei e a Espanha; Flávio criticou Valdemar por dizer que o PL \"tomou um baile\".",
+      "src": "Tribuna do Sertão",
+      "u": "https://www.tribunadosertao.com.br/poder-e-governo/2026/12/05/1037612-de-indiretas-a-nikolas-a-resposta-a-valdemar-filhos-de-bolsonaro-entram-em-colisao-com-liderancas-do-pl-apos-eleicoes",
+      "r": "A oposição ao governo Lula está tão dedicada que já sobrou até para a oposição interna. Falta só combinar quem faz oposição à oposição."
+    },
     {
       "d": "2026-12-05",
       "g": "Flávio e campanha",
@@ -791,23 +806,6 @@
       "src": "Gazeta do Povo",
       "u": "https://gazetadopovo.com.br/republica/com-flavio-nos-eua-bolsonaro-e-marinho-se-organizam-para-conquistar-o-comando-do-congresso",
       "r": "Líder nos EUA, candidato ao Senado em Brasília e Nikolas querendo candidatura própria na Câmara: a oposição tem mais cabeças de chapa do que votos."
-    },
-    {
-      "d": "2026-11-07",
-      "g": "Música",
-      "who": [
-        "Gusttavo Lima",
-        "Amado Batista",
-        "Bruno & Marrone",
-        "Murilo Huff",
-        "Zezé Di Camargo",
-        "Jorge & Mateus"
-      ],
-      "h": "Prefeituras do Nordeste contrataram onze sertanejos pró-Flávio por cerca de R$ 38 milhões em 2026, e Gusttavo Lima lidera",
-      "p": "Segundo o Metrópoles, com base em contratos do Portal Nacional de Contratações Públicas, os valores podem não incluir todos os pagamentos; a reportagem veio depois do cancelamento dos shows de réveillon de Jorge & Mateus em Fortaleza e Recife.",
-      "src": "Metrópoles",
-      "u": "https://www.metropoles.com/entretenimento/nordeste-pagou-r-38-milhoes-a-sertanejos-que-apoiaram-flavio-bolsonaro",
-      "r": "Palanque de um lado, agenda de prefeitura do outro: o sertanejo é de direita, mas o cachê é suprapartidário. A sofrência agora vem em nota de empenho."
     }
   ]
 }

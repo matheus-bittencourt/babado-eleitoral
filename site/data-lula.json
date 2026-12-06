@@ -1,7 +1,46 @@
 {
-  "updated": "2026-12-05T11:14:15-03:00",
-  "updated_label": "05/12/2026, 11h",
+  "updated": "2026-12-06T10:04:16-03:00",
+  "updated_label": "06/12/2026, 10h",
   "news": [
+    {
+      "d": "2026-12-05",
+      "g": "Música",
+      "who": [
+        "Anitta",
+        "Bad Bunny",
+        "Ariana Grande"
+      ],
+      "h": "Posse de Lula no Roblox, criada por um adolescente de 16 anos, divulga shows de Anitta, Bad Bunny e Ariana Grande; nenhum deles participa",
+      "p": "Segundo O Tempo, a cerimônia virtual dura seis dias a partir de sábado (5), e Anitta aparece na programação de domingo (6); os cantores não participam oficialmente, e a posse real é em 5 de janeiro, em Brasília.",
+      "src": "O Tempo",
+      "u": "https://www.otempo.com.br/tecnologia-e-games/2026/12/5/lula-tera-posse-no-roblox-com-shows-de-anitta-bad-bunny-e-ariana-grande",
+      "r": "O line-up mais fácil de fechar da história: ninguém pediu cachê, camarim nem rider, porque ninguém vai aparecer."
+    },
+    {
+      "d": "2026-12-05",
+      "g": "Lula e governo",
+      "who": [
+        "Lula"
+      ],
+      "h": "Lula faz cirurgia nas pálpebras e retira lesão do braço em São Paulo, e o Planalto diz que ele volta à agenda na segunda (7)",
+      "p": "Segundo reportagens e o boletim do Sírio-Libanês, os procedimentos ocorreram sem intercorrências; o hospital não detalhou o motivo da cirurgia nas pálpebras.",
+      "src": "Gazeta do Paraná",
+      "u": "https://gazetadoparana.com.br/publico/lula-passa-por-cirurgia-nas-palpebras-e-retirada-de-lesao-no-braco",
+      "r": "Sábado no hospital, domingo em live, segunda no Planalto. O recesso do quarto mandato começou e já foi cancelado."
+    },
+    {
+      "d": "2026-12-05",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "André Janones"
+      ],
+      "h": "Lula marca live para domingo (6), às 11h, e a expectativa é de anúncio de ministros do quarto mandato",
+      "p": "Segundo o Agora Litoral, o deputado André Janones divulgou a transmissão no canal Exército do Lula; os nomes ainda não estavam confirmados.",
+      "src": "Agora Litoral",
+      "u": "https://agoralitoral.com.br/2026/12/05/lula-fara-live-neste-domingo-sob-expectativa-de-anunciar-ministros/",
+      "r": "Ministério anunciado em live de domingo: falta só o Diário Oficial ganhar chat e botão de inscrever-se. O Centrão aguarda de sininho ligado."
+    },
     {
       "d": "2026-12-05",
       "g": "Lula e governo",
@@ -506,45 +545,6 @@
       "src": "Terra",
       "u": "https://www.terra.com.br/noticias/brasil/politica/ajuste-fiscal-de-lula-e-considerado-timido-pelo-mercado-mas-racha-esquerda-que-enxerga-tesouraco,a7e8292ec256124bd3009ebcfeaf1138ym5erxgd.html",
       "r": "Para o mercado o corte é pequeno demais, para a esquerda é grande demais: o governo conseguiu a rara unanimidade de desagradar os dois lados. O \"tesouraço\", que era grito de campanha contra a oposição, agora volta como crítica de casa."
-    },
-    {
-      "d": "2026-11-13",
-      "g": "Lula e governo",
-      "who": [
-        "Lula"
-      ],
-      "h": "Depois da Turquia, Lula chega às Filipinas para a cúpula da Asean, em viagem que marca 80 anos de relações diplomáticas",
-      "p": "Segundo a CNN Brasil, a viagem faz parte da aposta em diversificar parceiros comerciais depois do tarifaço de Trump.",
-      "r": "Lula abre o quarto mandato com mais carimbos no passaporte do que nomes anunciados no ministério.",
-      "src": "CNN Brasil",
-      "u": "https://www.cnnbrasil.com.br/internacional/depois-da-turquia-lula-chega-as-filipinas-para-cupula-da-asean/"
-    },
-    {
-      "d": "2026-11-13",
-      "g": "Lula e governo",
-      "who": [
-        "Lula",
-        "Geraldo Alckmin"
-      ],
-      "h": "TSE dá três dias para Lula e Alckmin explicarem gastos da campanha de 2026",
-      "p": "Segundo O Tempo, trata-se de pedido de esclarecimentos sobre a prestação de contas; a notícia não indica julgamento nem irregularidade comprovada.",
-      "src": "O Tempo",
-      "u": "https://otempo.com.br/politica/congresso/2026/11/13/tse-da-tres-dias-para-lula-e-alckmin-explicarem-gastos-da-campanha-de-2026",
-      "r": "Três dias para explicar a conta: é o boleto mais urgente do quarto mandato, e olha que a posse nem chegou. Pedir esclarecimento não é condenação, mas o PT vai caçar recibo com pressa de fim de mês."
-    },
-    {
-      "d": "2026-11-13",
-      "g": "Lula e governo",
-      "who": [
-        "Lula",
-        "Hugo Motta",
-        "Ricardo Barros"
-      ],
-      "h": "PP e Republicanos, que apoiaram Flávio no 2º turno, pedem ministérios maiores no governo Lula 4, como a Saúde",
-      "p": "Segundo a TV Sim Brasil, o PP articula a Saúde, com nome ligado a Ricardo Barros, e o Republicanos quer uma segunda pasta; o PT prefere manter o Desenvolvimento Social com petistas, e a Esplanada deve chegar a 40 ministérios.",
-      "src": "TV Sim Brasil",
-      "u": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/11/13/pp-republicanos-miram-ministerios-no-governo-lula-4-esplanada",
-      "r": "Torceram por Flávio no segundo turno e já mandam o currículo da Saúde ao Planalto. Em Brasília, a fidelidade tem prazo de validade, e o prazo é o tamanho da pasta."
     }
   ]
 }
