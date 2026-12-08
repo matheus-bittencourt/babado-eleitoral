@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T10:04:16-03:00",
-  "updated_label": "06/12/2026, 10h",
+  "updated": "2026-12-07T22:05:23-03:00",
+  "updated_label": "07/12/2026, 22h",
   "result": {
     "lula": 51.79,
     "flavio": 48.21,
@@ -270,6 +270,44 @@
     }
   ],
   "news": [
+    {
+      "d": "2026-12-07",
+      "g": "Flávio e campanha",
+      "who": [
+        "Eduardo Bolsonaro",
+        "Nikolas Ferreira"
+      ],
+      "h": "Eduardo diz que Nikolas deveria sair do PL e sobe o tom da briga no partido",
+      "p": "Segundo o Estado de Minas, Eduardo escreveu no X que o deputado sairia \"se tivesse dignidade\", depois de Nikolas republicar um vídeo da deputada estadual Ana Campagnolo, criticada pela família.",
+      "r": "A oposição ao governo vai muito bem, obrigado: está ocupadíssima fazendo oposição a si mesma. Começou com um \"boa sorte\" ao ministro e já chegou na porta de saída.",
+      "src": "Estado de Minas",
+      "u": "https://www.em.com.br/politica/2026/12/7550691-eduardo-bolsonaro-diz-que-nikolas-deveria-sair-do-pl-se-tivesse-dignidade.html"
+    },
+    {
+      "d": "2026-12-07",
+      "g": "Flávio e campanha",
+      "who": [
+        "Valdemar Costa Neto",
+        "Eduardo Bolsonaro"
+      ],
+      "h": "Valdemar vai a Miami nesta semana para conversar com Eduardo em meio ao racha no PL",
+      "p": "Segundo a coluna de Igor Gadelha, no Metrópoles, o encontro ocorre enquanto a ala ideológica critica a cúpula do partido por abrir diálogo com o governo Lula.",
+      "r": "O PL inaugurou a DR internacional. Quando a reunião de pacificação do partido exige passaporte, a paz já está cotada em dólar.",
+      "src": "Metrópoles",
+      "u": "https://metropoles.com/colunas/igor-gadelha/valdemar-viaja-aos-eua-para-encontrar-eduardo"
+    },
+    {
+      "d": "2026-12-07",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro"
+      ],
+      "h": "Em \"textão enigmático\", Flávio cobra lealdade e fala em \"traíras\" sem citar nomes",
+      "p": "Segundo o Diário do Grande ABC, o texto publicado no domingo (6) critica quem se diz de direita mas rejeita o bolsonarismo; seguidores o associaram a Nikolas Ferreira e a Tarcísio de Freitas.",
+      "r": "Enigma tão difícil que os seguidores resolveram antes do café. Indireta com título de indireta é o equivalente político do status de WhatsApp às três da manhã.",
+      "src": "Diário do Grande ABC",
+      "u": "https://www.dgabc.com.br/Noticia/4372795/flavio-bolsonaro-cobra-lealdade-e-critica-afastamento-do-bolsonarismo"
+    },
     {
       "d": "2026-12-05",
       "g": "Flávio e campanha",
@@ -763,49 +801,6 @@
       "src": "Metrópoles",
       "u": "https://www.metropoles.com/brasil/nikolas-rejeita-apoio-a-motta-e-defende-nome-do-pl-a-presidencia-da-camara",
       "r": "Nikolas recusa o acordo com Motta e quer nome próprio: o PL tem a maior bancada e agora precisa de alguém que queira ser o nome."
-    },
-    {
-      "d": "2026-11-11",
-      "g": "Flávio e campanha",
-      "who": [
-        "Hugo Motta",
-        "Nikolas Ferreira",
-        "Valdemar Costa Neto"
-      ],
-      "h": "Sem consenso, bancada do PL adia decisão sobre apoiar a reeleição de Hugo Motta na Câmara",
-      "p": "Segundo a CNN Brasil, na primeira reunião da bancada eleita o partido não definiu se lança candidato próprio ou apoia Motta, e o impasse interno segue.",
-      "src": "CNN Brasil",
-      "u": "https://www.cnnbrasil.com.br/politica/sem-consenso-pl-adia-decisao-sobre-apoio-a-reeleicao-de-hugo-motta/",
-      "r": "A reunião marcada para decidir terminou decidindo marcar outra: no PL, o consenso também passa por segundo turno."
-    },
-    {
-      "d": "2026-11-09",
-      "g": "Flávio e campanha",
-      "who": [
-        "Flávio Bolsonaro"
-      ],
-      "h": "Quaest: 62% acham que Flávio errou ao buscar refúgio nos EUA, e 61% confiam na lisura da eleição",
-      "p": "Segundo a pesquisa com 2.004 entrevistados, 29% veem acerto na viagem, 56% acreditam que ele foi para fugir da Justiça e 35% para escapar de perseguição política; 59% desaprovam as falas dele contra as urnas.",
-      "src": "Jamildo",
-      "u": "https://jamildo.com/politica/quaest-maioria-dos-brasileiros-condenam-ida-de-flavio-bolsonaro-aos-eua-e-confiam-nas-eleicoes.html",
-      "r": "Dos 62% que acham a viagem errada aos 29% que aprovam, a pesquisa achou o que a campanha não achou: um placar que não pede prorrogação."
-    },
-    {
-      "d": "2026-11-09",
-      "g": "Flávio e campanha",
-      "who": [
-        "Rogério Marinho",
-        "Valdemar Costa Neto",
-        "Nikolas Ferreira",
-        "Hugo Motta",
-        "Davi Alcolumbre",
-        "Flávio Bolsonaro"
-      ],
-      "h": "Com Flávio nos EUA, PL oficializa Marinho para a Presidência do Senado, e a bancada decide em 11/11 o rumo na Câmara",
-      "p": "Segundo a Gazeta do Povo, parte do partido quer apoiar a reeleição de Hugo Motta, e outra, liderada por Nikolas Ferreira, defende candidatura própria; a eleição das Mesas é em 1º de fevereiro de 2027.",
-      "src": "Gazeta do Povo",
-      "u": "https://gazetadopovo.com.br/republica/com-flavio-nos-eua-bolsonaro-e-marinho-se-organizam-para-conquistar-o-comando-do-congresso",
-      "r": "Líder nos EUA, candidato ao Senado em Brasília e Nikolas querendo candidatura própria na Câmara: a oposição tem mais cabeças de chapa do que votos."
     }
   ]
 }

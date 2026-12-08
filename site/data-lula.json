@@ -1,7 +1,92 @@
 {
-  "updated": "2026-12-06T10:04:16-03:00",
-  "updated_label": "06/12/2026, 10h",
+  "updated": "2026-12-07T22:05:23-03:00",
+  "updated_label": "07/12/2026, 22h",
   "news": [
+    {
+      "d": "2026-12-07",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Luiz Carlos Trabuco",
+        "Dario Durigan",
+        "Bruno Moretti"
+      ],
+      "h": "Lula reúne Trabuco e a equipe econômica antes do anúncio da nova etapa do ajuste fiscal",
+      "p": "Segundo a Agência O Globo, na Tribuna do Sertão, estavam em estudo alta de tributo sobre bancos, imposto mínimo para grandes produtores rurais e um freio nos gastos se a dívida subir.",
+      "r": "A eleição acabou e a calculadora saiu da gaveta. Mal passou a festa e já tem reunião para explicar quem paga o buffet.",
+      "src": "Tribuna do Sertão",
+      "u": "https://tribunadosertao.com.br/poder-e-governo/2026/12/07/1038696-lula-se-reune-com-trabuco-e-equipe-economica-para-discutir-nova-etapa-do-pacote-fiscal"
+    },
+    {
+      "d": "2026-12-07",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Emmanuel Macron",
+        "Donald Trump"
+      ],
+      "h": "Lula chama de \"asneira\" a fala de Macron sobre a carne brasileira e critica coalizão militar de Trump",
+      "p": "Segundo o Jornal Opinião, com base na IstoÉ Dinheiro, as falas foram na live de domingo (6), em que ele também disse que Trump quer ser \"imperador do mundo\".",
+      "r": "Numa live só, Lula atendeu a França e os Estados Unidos. O Itamaraty agora acompanha o domingo do presidente de capacete.",
+      "src": "Jornal Opinião",
+      "u": "https://jornalopiniao.net/lula-critica-paises-da-america-latina-e-rebate-macron-sobre-carne/"
+    },
+    {
+      "d": "2026-12-07",
+      "g": "Música",
+      "who": [
+        "PT",
+        "Daniela Mercury",
+        "Roger Waters",
+        "BaianaSystem",
+        "Fresno"
+      ],
+      "h": "PT lança o slogan \"Lula tetra, eu fui\" e divulga atrações da festa da posse",
+      "p": "Segundo o GCMais, a lista para 5 de janeiro inclui Roger Waters, Daniela Mercury, Chico César, Igor Kannário, Fresno e BaianaSystem.",
+      "r": "O slogan já vem no passado, para quem quiser a camiseta antes do show. É a primeira posse com cara de line-up de festival e pulseirinha imaginária.",
+      "src": "GCMais",
+      "u": "https://gcmais.com.br/noticias/2026/12/07/lula-tetra-eu-fui-pt-divulga-slogan-e-shows-da-posse-em-brasilia"
+    },
+    {
+      "d": "2026-12-07",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Geraldo Alckmin",
+        "TSE"
+      ],
+      "h": "TSE marca para quinta (10) a diplomação de Lula e Alckmin",
+      "p": "Segundo A Crítica, a sessão solene será às 17h, em Brasília; o presidente disse que no domingo (13) viaja aos EUA para o G20.",
+      "r": "Vem aí o diploma de número quatro. Já dá para montar uma parede, e a oposição ainda discutindo quem segue quem no Instagram.",
+      "src": "A Crítica",
+      "u": "https://acritica.net/politica/agenda-lula-segunda-7-dezembro-alvorada-diplomacao-tse-quinta-10/"
+    },
+    {
+      "d": "2026-12-06",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "André Janones"
+      ],
+      "h": "Lula derruba copo d'água em live enquanto Janones pede um ministro para anunciar ao vivo",
+      "p": "Segundo o Mix Vale, o presidente topou guardar um anúncio para uma transmissão, sem dizer qual pasta nem quando.",
+      "r": "Ministério com anúncio exclusivo em live: só falta o cupom de desconto. O copo, coitado, foi o primeiro a cair na reforma.",
+      "src": "Mix Vale",
+      "u": "https://www.mixvale.com.br/2026/12/06/lula-derruba-copo-dagua-e-se-molha-durante-live-com-andre-janones/"
+    },
+    {
+      "d": "2026-12-06",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "André Janones"
+      ],
+      "h": "Lula diz que vai começar a \"montar o governo de verdade\" e que tem o mês inteiro",
+      "p": "Segundo O Tempo, ele afirmou na live de domingo que antes precisa conversar com o PT e os partidos aliados.",
+      "r": "Se agora vem o governo de verdade, os aliados querem saber se o cargo prometido no rascunho ainda vale.",
+      "src": "O Tempo",
+      "u": "https://www.otempo.com.br/politica/governo/2026/12/6/lula-diz-que-anunciara-novos-ministros-nesta-semana-e-conversara-com-partidos-aliados"
+    },
     {
       "d": "2026-12-05",
       "g": "Música",
@@ -53,6 +138,19 @@
       "src": "Rdnews",
       "u": "https://www.rdnews.com.br/nacional/nem-xi-nem-trump-nem-ninguem-vai-ajudar-a-america-do-sul-diz-lula/253082",
       "r": "Nem Xi, nem Trump, avisou Lula: o Mercosul vai ter que se virar em grupo. Quem já fez trabalho em grupo sabe o tamanho do desafio."
+    },
+    {
+      "d": "2026-12-04",
+      "g": "Música",
+      "who": [
+        "Roger Waters",
+        "Conib"
+      ],
+      "h": "Governo confirma Roger Waters na posse, e Conib critica o convite",
+      "p": "Segundo a TV Sim Brasil, a confederação citou manifestações que considera antissemitas do músico; governo e artista não tinham respondido até a publicação.",
+      "r": "A festa nem começou e o line-up já rendeu nota de repúdio. No governo, até a playlist precisa de articulação política.",
+      "src": "TV Sim Brasil",
+      "u": "https://tvsimbrasil.com.br/df/brasilia/pop/noticia/2026/12/04/roger-waters-confirmado-posse-lula-conib-critica"
     },
     {
       "d": "2026-12-04",
@@ -445,106 +543,6 @@
       "r": "O decreto do fim da 6x1 pediu mais um dia para ajustes: até o texto que acaba com a escala cansada ganhou prorrogação.",
       "src": "CNN Brasil",
       "u": "https://www.cnnbrasil.com.br/politica/fim-da-6x1-lula-assinara-decreto-com-regulamentacao-na-quinta-diz-marinho/"
-    },
-    {
-      "d": "2026-11-17",
-      "g": "Lula e governo",
-      "who": [
-        "Lula",
-        "Davi Alcolumbre",
-        "Eduardo Braga"
-      ],
-      "h": "Senado adia para quarta (18) a votação dos destaques do ajuste fiscal do governo por falta de acordo entre as bancadas",
-      "p": "Segundo o Hoje em Dia, Alcolumbre adiou e o relator Eduardo Braga pediu mais tempo; o texto-base passou em 12/11 por 45 a 31 e, depois dos destaques, o projeto segue para a Câmara.",
-      "r": "Quatro destaques, zero acordo e um adiamento: cortar gasto é fácil de aprovar no discurso e difícil de votar na bancada.",
-      "src": "Hoje em Dia",
-      "u": "https://www.hojeemdia.com.br/politica/senado-adia-votac-o-de-destaques-do-projeto-de-ajuste-fiscal-do-governo-lula-1.1141276"
-    },
-    {
-      "d": "2026-11-17",
-      "g": "Lula e governo",
-      "who": [
-        "Lula",
-        "Rui Costa",
-        "Camilo Santana",
-        "Rafael Fonteles"
-      ],
-      "h": "Lula reúne aliados para retomar a montagem do governo depois da viagem; Rui Costa, Camilo Santana e Rafael Fonteles são cotados",
-      "p": "Segundo o Metrópoles, nenhum nome foi anunciado até agora, e Camilo é citado para a Casa Civil.",
-      "r": "Nenhum nome anunciado e três já cotados: em Brasília, o ministro vive mais antes da nomeação do que depois dela.",
-      "src": "Metrópoles",
-      "u": "https://metropoles.com/brasil/lula-reune-aliados-para-retomar-discussoes-sobre-montagem-de-governo"
-    },
-    {
-      "d": "2026-11-17",
-      "g": "Lula e governo",
-      "who": [
-        "Lula",
-        "Camilo Santana",
-        "Gleisi Hoffmann"
-      ],
-      "h": "Depois de voltar da viagem, Lula enfrenta semana decisiva com ajuste fiscal, ministérios e vaga aberta no STF",
-      "p": "Segundo O POVO, os destaques do ajuste fiscal vão a votação no Senado na terça (17), Lula já teria ligado a aliados como Camilo Santana e Gleisi Hoffmann, e a equipe só deve ser oficializada em dezembro.",
-      "src": "O POVO",
-      "u": "https://mais.opovo.com.br/jornal/politica/2026/11/17/apos-retornar-ao-brasil-lula-tem-semana-decisiva-para-resolver-pendencias-do-quarto-mandato.html",
-      "r": "Ajuste fiscal, ministério e vaga no STF na mesma semana: tem mais pendência que cardápio de buffet. O presidente quer que tudo ande mais rápido; o Congresso, como sempre, usa outro relógio."
-    },
-    {
-      "d": "2026-11-16",
-      "g": "Lula e governo",
-      "who": [
-        "Lula",
-        "Janja",
-        "Pedro Sánchez",
-        "Wellington Dias"
-      ],
-      "h": "Lula encerra viagem com encontro com Sánchez em Madri e volta ao Brasil, enquanto Janja segue para Roma para eventos da FAO",
-      "p": "Segundo a Gazeta do Povo, a viagem passou por Turquia, Filipinas e Espanha; em Roma, a primeira-dama deve ficar na Embaixada do Brasil e ser acompanhada pelos ministros Wellington Dias e Fernanda Machiaveli.",
-      "src": "Gazeta do Povo",
-      "u": "https://www.gazetadopovo.com.br/republica/lula-volta-ao-brasil-e-janja-desembarca-em-roma-para-evento-da-onu/",
-      "r": "Lula pousa em Brasília com a pauta acumulada e Janja segue para Roma: o casal aprendeu a dividir o mapa-múndi e a deixar a Esplanada esperando nos dois fusos."
-    },
-    {
-      "d": "2026-11-16",
-      "g": "Lula e governo",
-      "who": [
-        "Geraldo Alckmin",
-        "Lula"
-      ],
-      "h": "Alckmin diz que Lula deve priorizar a reorganização dos ministérios assim que voltar das Filipinas",
-      "p": "Segundo o Portal BR230, a declaração foi feita com Alckmin à frente do governo durante a viagem; a lista de ministros ainda não foi divulgada.",
-      "src": "Portal BR230",
-      "u": "https://www.br230.com.br/lula-deve-priorizar-reforma-ministerial-apos-voltar-ao-brasil-diz-alckmin/",
-      "r": "Alckmin segura a cadeira e anuncia que o dono volta e mexe nos móveis. A Esplanada passa a semana de celular na mão, esperando o presidente aterrissar."
-    },
-    {
-      "d": "2026-11-15",
-      "g": "Lula e governo",
-      "who": [
-        "Geraldo Alckmin",
-        "Lula",
-        "Dario Durigan",
-        "Fernando Haddad",
-        "Alexandre Padilha"
-      ],
-      "h": "Alckmin diz que Lula decide os ministérios na semana da volta; Fazenda e Casa Civil têm nomes cotados",
-      "p": "Segundo o SBT News, Alckmin, Dario Durigan e Fernando Haddad aparecem para a Fazenda, Camilo Santana e Haddad para a Casa Civil, e Lula avalia manter Padilha na Saúde; nada está confirmado.",
-      "src": "SBT News",
-      "u": "https://sbtnews.sbt.com.br/noticia/politica/lula-definira-ministerios-apos-voltar-de-viagem-diz-alckmin",
-      "r": "Alckmin cotado para a Fazenda, ao lado de Durigan e Haddad: o vice virou o coringa do baralho, aquele que o dono da mesa guarda para a última rodada."
-    },
-    {
-      "d": "2026-11-15",
-      "g": "Lula e governo",
-      "who": [
-        "Lula",
-        "André Janones"
-      ],
-      "h": "Senado aprova ajuste fiscal de até R$ 60 bilhões em 2027; mercado vê pacote tímido e parte da esquerda reclama",
-      "p": "Segundo a Terra, o texto ainda depende da Câmara; Mansueto Almeida o chamou de \"muito pequeno\", e Janones defendeu o governo contra quem chama o pacote de \"tesouraço\".",
-      "src": "Terra",
-      "u": "https://www.terra.com.br/noticias/brasil/politica/ajuste-fiscal-de-lula-e-considerado-timido-pelo-mercado-mas-racha-esquerda-que-enxerga-tesouraco,a7e8292ec256124bd3009ebcfeaf1138ym5erxgd.html",
-      "r": "Para o mercado o corte é pequeno demais, para a esquerda é grande demais: o governo conseguiu a rara unanimidade de desagradar os dois lados. O \"tesouraço\", que era grito de campanha contra a oposição, agora volta como crítica de casa."
     }
   ]
 }
