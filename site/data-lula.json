@@ -1,7 +1,90 @@
 {
-  "updated": "2026-12-07T22:05:23-03:00",
-  "updated_label": "07/12/2026, 22h",
+  "updated": "2026-12-10T23:34:00-03:00",
+  "updated_label": "10/12/2026, 23h",
   "news": [
+    {
+      "d": "2026-12-10",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Geraldo Alckmin",
+        "TSE"
+      ],
+      "h": "TSE diploma Lula e Alckmin, e o presidente chama a vitória de \"revolução democrática\"",
+      "p": "Segundo a Agência Brasil, a cerimônia de quinta (10) habilita a chapa a tomar posse em 5 de janeiro; Lula falou de improviso e relembrou a própria trajetória.",
+      "r": "Quarto diploma e discurso de improviso. Quem já fez isso três vezes não precisa de cola; quem assiste é que precisa de cadeira confortável.",
+      "src": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-alckmin-sao-diplomados-para-novo-mandato-presidencial"
+    },
+    {
+      "d": "2026-12-10",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Congresso"
+      ],
+      "h": "Na diplomação, Lula fala em proposta sobre supersalários e critica os fundos eleitoral e partidário",
+      "p": "Segundo o A Notícia do Vale, ele defendeu também as reformas política e do Judiciário.",
+      "r": "Supersalário, fundo de partido e duas reformas no mesmo discurso. O Congresso vai receber o pacote com o carinho reservado a boleto.",
+      "src": "A Notícia do Vale",
+      "u": "https://anoticiadovale.com/2026/12/10/em-ato-de-diplomacao-lula-da-recado-sobre-reformas-e-supersalarios/"
+    },
+    {
+      "d": "2026-12-10",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Eduardo Braga"
+      ],
+      "h": "Governo pede reforço de R$ 26,7 bilhões no Orçamento de 2027, com R$ 16,7 bilhões para o Bolsa Família",
+      "p": "Segundo a TV Sim Brasil, o piso do benefício vai de R$ 600 para R$ 691; o relator, senador Eduardo Braga, decide se acata o pedido e espera votar o texto até 17/12.",
+      "r": "O quarto mandato nem começou e já está pedindo aumento de limite. O relator ganhou de fim de ano o papel de gerente do banco.",
+      "src": "TV Sim Brasil",
+      "u": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/10/governo-pede-reforco-orcamento-2027-bolsa-familia"
+    },
+    {
+      "d": "2026-12-09",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Camilo Santana",
+        "Isnaldo Bulhões Jr."
+      ],
+      "h": "Lula prepara live no sábado (12) para anunciar até dez ministros, a maioria do PT",
+      "p": "Segundo a Agência O Globo, na Tribuna do Sertão, Camilo Santana é dado como certo na Casa Civil e o MDB deve ficar com a articulação política; os nomes não foram confirmados.",
+      "r": "Até dez ministros numa live só, com a maioria da casa. Os aliados vão assistir contando quantas cadeiras sobraram.",
+      "src": "Tribuna do Sertão",
+      "u": "https://www.tribunadosertao.com.br/poder-e-governo/2026/12/09/1041163-lula-vai-anunciar-novos-ministros-do-pt-em-live-no-sabado"
+    },
+    {
+      "d": "2026-12-09",
+      "g": "Lula e governo",
+      "who": [
+        "Janja",
+        "Geraldo Alckmin",
+        "Lula"
+      ],
+      "h": "Em evento sem Lula, Janja cobra mulheres no STF, e Alckmin lê o discurso do presidente",
+      "p": "Segundo O Tempo, Lula era esperado nos 300 dias do pacto contra o feminicídio, no Planalto, e a Presidência não explicou a ausência.",
+      "r": "Pedido de mulher no Supremo feito justamente no evento a que o dono da caneta faltou. Pelo menos o discurso dele compareceu.",
+      "src": "O Tempo",
+      "u": "https://www.otempo.com.br/politica/governo/2026/12/9/em-evento-sem-lula-janja-endossa-pressao-por-indicacao-de-mulher-ao-stf"
+    },
+    {
+      "d": "2026-12-09",
+      "g": "Música",
+      "who": [
+        "Roger Waters",
+        "Daniela Mercury",
+        "Jão",
+        "Liniker"
+      ],
+      "h": "Artistas vão cantar sem cachê na posse de Lula, e a Embratur busca patrocínio privado para os custos",
+      "p": "Segundo o BPMoney, o governo informou que nenhum artista receberá cachê no evento de 5 de janeiro; a chamada a empresas deve cobrir despesas como logística.",
+      "r": "Cachê zero, mas logística não aceita amor à democracia como pagamento. Está aberta a temporada de caça ao patrocinador.",
+      "src": "BPMoney",
+      "u": "https://bpmoney.com.br/politica/governo/artistas-nao-recebem-cache-shows-posse-lula-patrocinio-embratur/"
+    },
     {
       "d": "2026-12-07",
       "g": "Lula e governo",
@@ -466,83 +549,6 @@
       "src": "TV Sim Brasil",
       "u": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/11/21/lula-confirma-ministerio-dos-idosos-mira-40-ministerios",
       "r": "Ajuste fiscal aprovado de um lado, ministério novo do outro: a conta de 38 para 40 pastas só fecha em Brasília, onde 2 + 2 depende do partido."
-    },
-    {
-      "d": "2026-11-20",
-      "g": "Lula e governo",
-      "who": [
-        "Lula"
-      ],
-      "h": "Lula critica especulações sobre ministérios e diz que anuncia a equipe quando quiser",
-      "p": "Segundo O Povo, ele também falou em criar uma pasta voltada aos idosos; em fala do dia 19, disse que escolhe os nomes \"na hora que eu quiser\".",
-      "src": "O Povo",
-      "u": "https://mais.opovo.com.br/jornal/politica/2026/11/20/lula-critica-especulacoes-para-ministerios-e-fala-em-criar-pasta-voltada-aos-idosos.html",
-      "r": "Ministeriável é o único profissional do país cuja entrevista de emprego dura semanas e o retorno do RH é uma coletiva \"quando eu quiser\"."
-    },
-    {
-      "d": "2026-11-19",
-      "g": "Lula e governo",
-      "who": [
-        "Lula",
-        "Wellington Dias"
-      ],
-      "h": "Lula exonera Wellington Dias do Desenvolvimento Social a pedido; a saída é temporária",
-      "p": "Segundo o InfoMoney, o ministro quer voltar ao Senado para cuidar de emendas ao Orçamento de 2027, e o retorno ao cargo é esperado na semana seguinte.",
-      "src": "InfoMoney",
-      "u": "https://www.infomoney.com.br/politica/lula-exonera-wellington-dias-do-ministerio-de-desenvolvimento-social-a-pedido/",
-      "r": "A demissão mais curta da Esplanada: sai para cuidar de emenda e volta na semana que vem, quase um intervalo do lanche."
-    },
-    {
-      "d": "2026-11-19",
-      "g": "Lula e governo",
-      "who": [
-        "Lula"
-      ],
-      "h": "Lula diz que controle fiscal é prioridade do governo, promete manter direitos sociais e critica especulações sobre os ministérios",
-      "p": "Segundo a Agência Brasil, ele afirmou que a escolha dos nomes da equipe cabe só a ele; a fala foi dada na cerimônia do decreto da escala 5x2.",
-      "src": "Agência Brasil",
-      "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-promete-manter-direitos-e-diz-que-controle-fiscal-e-prioridade",
-      "r": "Lula jura que o aperto fiscal foi ideia dele, não do mercado, e que ninguém perde direito. É a primeira vez que um presidente briga para ficar com o crédito pelo ajuste."
-    },
-    {
-      "d": "2026-11-19",
-      "g": "Lula e governo",
-      "who": [
-        "Lula"
-      ],
-      "h": "Lula assina o decreto da escala 5x2, mas o STF ainda não decidiu as regras de transição",
-      "p": "Segundo a TV Sim Brasil, a decisão do Supremo sobre quem não tem acordo coletivo segue pendente; a Plantão Brasil informa que a primeira etapa começa em 16/12, com a jornada indo de 44 para 42 horas semanais.",
-      "src": "TV Sim Brasil",
-      "u": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/11/19/lula-assina-decreto-escala-5x2-stf-nao-decidiu",
-      "r": "Lula assina o decreto e o país descobre que acabar com a 6x1 é a parte fácil; difícil é combinar com o STF, a CNI e o calendário. O trabalhador comemora, mas o relógio de ponto pede calma."
-    },
-    {
-      "d": "2026-11-18",
-      "g": "Lula e governo",
-      "who": [
-        "Lula",
-        "Eduardo Braga",
-        "Rogério Marinho"
-      ],
-      "h": "Senado conclui votação do ajuste fiscal por 69 a 2, rejeita três destaques da oposição e envia o texto à Câmara",
-      "p": "Segundo o Correio da Manhã, o acordo eleva os repasses da Lei Kandir; a Câmara deve votar o projeto na terça (24), e, se mudar o texto, ele volta ao Senado.",
-      "src": "Correio da Manhã",
-      "u": "https://www.correiodamanha.com.br/politica/2026/11/336541-senado-conclui-votacao-do-ajuste-fiscal-e-rejeita-mudancas-da-oposicao.html",
-      "r": "Governo e oposição se juntaram para votar 69 a 2, o que prova que o Brasil só consegue consenso quando o assunto é cortar gasto dos outros. Agora é torcer para a Câmara não mexer em vírgula."
-    },
-    {
-      "d": "2026-11-17",
-      "g": "Lula e governo",
-      "who": [
-        "Lula",
-        "Luiz Marinho",
-        "Guilherme Boulos"
-      ],
-      "h": "Lula pede ajustes e adia para quinta (19) a assinatura do decreto que regulamenta o fim da escala 6x1",
-      "p": "Segundo a CNN Brasil, Marinho disse que a cerimônia está prevista para as 9h no Planalto e que a nova regra vale a partir de 16 de dezembro; o conteúdo das mudanças não foi divulgado.",
-      "r": "O decreto do fim da 6x1 pediu mais um dia para ajustes: até o texto que acaba com a escala cansada ganhou prorrogação.",
-      "src": "CNN Brasil",
-      "u": "https://www.cnnbrasil.com.br/politica/fim-da-6x1-lula-assinara-decreto-com-regulamentacao-na-quinta-diz-marinho/"
     }
   ]
 }
