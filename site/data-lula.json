@@ -1,7 +1,20 @@
 {
-  "updated": "2026-12-10T23:34:00-03:00",
-  "updated_label": "10/12/2026, 23h",
+  "updated": "2026-12-12T01:40:00-03:00",
+  "updated_label": "12/12/2026, 1h",
   "news": [
+    {
+      "d": "2026-12-11",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Centrão"
+      ],
+      "h": "Lula negocia até 11 ministérios com cinco partidos do Centrão, e só dois nomes estão confirmados",
+      "p": "Segundo a Transmissão Política, Trabuco (Fazenda) e Alckmin (Segurança Pública) estão anunciados; os PT seriam anunciados no sábado (12) e os de partidos aliados depois da volta do G20, em Miami, e a lista é de bastidores.",
+      "r": "Dois ministros anunciados e 28 na fila: o governo mais disputado do país ainda está na fase em que todo mundo \"deve\" ser ministro. Lula tem a caneta e o Centrão, a agenda.",
+      "src": "Transmissão Política",
+      "u": "https://transmissaopolitica.com.br/politica-nacional/2026/12/11/ministros-quarto-governo-lula-2027/"
+    },
     {
       "d": "2026-12-10",
       "g": "Lula e governo",
@@ -537,18 +550,6 @@
       "src": "Metrópoles",
       "u": "https://metropoles.com/brasil/lula-confirma-janja-na-coordenacao-da-posse-e-promete-cair-na-farra",
       "r": "Lula promete cair na farra antes de assumir e escala Janja para organizar a festa. O governo ainda não tem ministros, mas o buffet já tem chefia."
-    },
-    {
-      "d": "2026-11-21",
-      "g": "Lula e governo",
-      "who": [
-        "Lula"
-      ],
-      "h": "Lula confirma a criação do Ministério dos Idosos e mira 40 pastas em 2027",
-      "p": "Segundo a TV Sim Brasil, a estrutura iria de 38 para 40 ministérios, número que depende da divisão da Segurança Pública; nome e comando da nova pasta ainda estão indefinidos.",
-      "src": "TV Sim Brasil",
-      "u": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/11/21/lula-confirma-ministerio-dos-idosos-mira-40-ministerios",
-      "r": "Ajuste fiscal aprovado de um lado, ministério novo do outro: a conta de 38 para 40 pastas só fecha em Brasília, onde 2 + 2 depende do partido."
     }
   ]
 }
