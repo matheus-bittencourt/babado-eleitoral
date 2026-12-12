@@ -1,7 +1,21 @@
 {
-  "updated": "2026-12-12T01:40:00-03:00",
-  "updated_label": "12/12/2026, 1h",
+  "updated": "2026-12-12T11:05:30-03:00",
+  "updated_label": "12/12/2026, 11h",
   "news": [
+    {
+      "d": "2026-12-12",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "André Janones",
+        "Gilberto Kassab"
+      ],
+      "h": "Lula faz live com Janones neste sábado (12) para anunciar cerca de dez ministros, dizem reportagens",
+      "p": "Segundo A Crítica, o MDB deve ficar com a articulação política e Kassab com Cidades; outros relatos citam Camilo Santana na Casa Civil e Rui Costa em Minas e Energia, e os nomes não estavam oficializados na publicação.",
+      "r": "Dez ministros numa transmissão só, num sábado de manhã. O Centrão, que esperava de sininho ligado, agora precisa de internet boa.",
+      "src": "A Crítica",
+      "u": "https://acritica.net/nacional/lula-anuncia-ministros-sabado-12-mdb-sri-kassab-cidades/"
+    },
     {
       "d": "2026-12-11",
       "g": "Lula e governo",
@@ -536,20 +550,6 @@
       "src": "TV Sim Brasil",
       "u": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/11/21/sem-transicao-formal-lula-pode-trocar-ministros-qualquer-momento",
       "r": "Reeleito não tem transição: só dança das cadeiras com a música na mão de quem aperta o play. O resto do país aguarda a rodada sem saber se haverá cadeira."
-    },
-    {
-      "d": "2026-11-21",
-      "g": "Lula e governo",
-      "who": [
-        "Lula",
-        "Janja",
-        "André Janones"
-      ],
-      "h": "Lula diz que Janja vai coordenar a posse do quarto mandato, em 5 de janeiro, e promete \"cair na farra\" antes de começar",
-      "p": "Segundo o Metrópoles e o ND Mais, ele falou em live com o deputado André Janones; quer cerimônia no Congresso pela manhã, e um decreto deve oficializar a comissão organizadora. Os detalhes ainda dependem de acerto com o Congresso.",
-      "src": "Metrópoles",
-      "u": "https://metropoles.com/brasil/lula-confirma-janja-na-coordenacao-da-posse-e-promete-cair-na-farra",
-      "r": "Lula promete cair na farra antes de assumir e escala Janja para organizar a festa. O governo ainda não tem ministros, mas o buffet já tem chefia."
     }
   ]
 }

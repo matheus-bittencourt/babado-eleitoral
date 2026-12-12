@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12T01:40:00-03:00",
-  "updated_label": "12/12/2026, 1h",
+  "updated": "2026-12-12T11:05:30-03:00",
+  "updated_label": "12/12/2026, 11h",
   "result": {
     "lula": 51.79,
     "flavio": 48.21,
@@ -278,6 +278,47 @@
     }
   ],
   "news": [
+    {
+      "d": "2026-12-12",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "Eduardo Bolsonaro"
+      ],
+      "h": "Financial Times diz que Flávio está isolado e que a família perde influência, segundo a Tribuna do Sertão",
+      "p": "A reportagem da Tribuna do Sertão resume a análise do jornal britânico; a leitura de isolamento é do jornal.",
+      "r": "Isolado, segundo o Financial Times, mas com live, entrevista e nota pública toda semana. Pelo visto o isolamento é de convidado, não de microfone.",
+      "src": "Tribuna do Sertão",
+      "u": "https://www.tribunadosertao.com.br/politica/2026/12/12/1043178-flavio-bolsonaro-esta-isolado-e-familia-perde-influencia-diz-financial-times"
+    },
+    {
+      "d": "2026-12-11",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "Michelle Bolsonaro",
+        "Rogério Marinho"
+      ],
+      "h": "Flávio diz que Michelle \"não é tão jairzista assim\" por não apoiar Rogério Marinho ao Senado",
+      "p": "Segundo o Metrópoles, em entrevista a Claudio Dantas ele chamou a posição da madrasta de incoerência e preferiu deixar o pai conduzir a situação; a eleição da Presidência do Senado é em fevereiro de 2027.",
+      "r": "Criou o jairzômetro, e a régua é o voto no Marinho. A direita que prometia unir o país ainda está na fase de medir quem é jairzista o bastante.",
+      "src": "Metrópoles",
+      "u": "https://www.metropoles.com/brasil/flavio-critica-michelle-por-nao-apoiar-marinho-nao-e-tao-jairista-assim"
+    },
+    {
+      "d": "2026-12-11",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "Eduardo Bolsonaro",
+        "Valdemar Costa Neto"
+      ],
+      "h": "Nos EUA, Flávio e Eduardo pedem a Valdemar o comando da Fundação Álvaro Valle, do PL",
+      "p": "Segundo o SBT News, o encontro foi na sexta (11), em meio à crise com Nikolas Ferreira; os irmãos querem mais bolsonaristas nas instâncias do partido, e não há resposta pública de Valdemar sobre o pedido.",
+      "r": "Reunião nos EUA para pedir a fundação de formação política do PL. A primeira matéria do curso deve ser Como Liderar o Partido à Distância.",
+      "src": "SBT News",
+      "u": "https://sbtnews.sbt.com.br/noticia/politica/nos-eua-flavio-e-eduardo-pedem-para-comandar-fundacao-do-pl"
+    },
     {
       "d": "2026-12-11",
       "g": "Flávio e campanha",
@@ -773,44 +814,6 @@
       "src": "CartaCapital",
       "u": "https://www.cartacapital.com.br/politica/acao-pede-ao-stf-prisao-e-o-bloqueio-do-salario-de-flavio-bolsonaro/",
       "r": "A petição chega com o contracheque na mão, centavos incluídos: o salário de senador virou personagem principal da novela. Quem decide é o STF; a pipoca, como sempre, é nossa."
-    },
-    {
-      "d": "2026-11-16",
-      "g": "Flávio e campanha",
-      "who": [
-        "Flávio Bolsonaro"
-      ],
-      "h": "Em entrevista ao Epoch Times, Flávio diz que pretende pedir residência permanente nos EUA e fala da eleição americana de 2028",
-      "p": "Segundo o Portal do Rosas, que cita a entrevista, ele disse que os eleitores americanos ainda têm dois anos para se arrepender do que fizeram e que busca a residência por meios legais; a permanência atual é amparada por autorização temporária.",
-      "src": "Portal do Rosas",
-      "u": "https://mail.portaldorosas.com.br/2026/11/16/flavio-bolsonaro-pede-que-eleitores-americanos-mantenham-republicanos-na-casa-branca-em-2028-e-diz-que-buscara-residencia-permanente-nos-eua",
-      "r": "Chegou há três semanas, já quer residência permanente e já dá palpite na eleição americana de 2028: o primeiro hóspede que opina na decoração antes de assinar o contrato."
-    },
-    {
-      "d": "2026-11-15",
-      "g": "Flávio e campanha",
-      "who": [
-        "Flávio Bolsonaro"
-      ],
-      "h": "Flávio visita casas num condomínio de luxo em Boca Raton, na Flórida, em busca de lugar para morar, diz coluna de O Globo",
-      "p": "Segundo a Terra, que cita o colunista Lauro Jardim, aluguéis custam cerca de US$ 15 mil por mês; Flávio rejeita o rótulo de fugitivo e diz querer disputar a Presidência de novo.",
-      "src": "Terra",
-      "u": "https://terra.com.br/noticias/brasil/politica/flavio-bolsonaro-procura-casa-de-luxo-nos-eua-diz-colunista,967c290678e892457f2671d7969d8d963cgad42g.html",
-      "r": "Quer voltar a disputar a Presidência e já está vendo condomínio na Flórida: planejamento de longo prazo, só falta combinar com o eleitor o endereço do comitê. Rótulo ele recusa, mas o corretor de Boca Raton já sabe o nome dele."
-    },
-    {
-      "d": "2026-11-14",
-      "g": "Flávio e campanha",
-      "who": [
-        "Flávio Bolsonaro",
-        "Hugo Motta",
-        "Valdemar Costa Neto"
-      ],
-      "h": "Flávio se opõe do exterior à reeleição de Hugo Motta, e Valdemar vai consultar os diretórios do PL por questionário por cerca de 15 dias",
-      "p": "Segundo a Tribuna do Agreste, a reunião da bancada terminou sem consenso; analistas citados dizem que, se a posição dele não prevalecer, Flávio pode concluir que não dá para liderar a oposição à distância.",
-      "src": "Tribuna do Agreste",
-      "u": "https://www.tribunadoagreste.com.br/geral/2026/11/14/1021850-tensao-no-pl-flavio-bolsonaro-se-opoe-a-reeleicao-de-hugo-motta",
-      "r": "Flávio vetou Motta por live, e Valdemar respondeu com um questionário de 15 dias. A direita descobre que a democracia interna também tem prazo de resposta."
     }
   ]
 }
