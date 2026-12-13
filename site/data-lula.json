@@ -1,7 +1,86 @@
 {
-  "updated": "2026-12-12T11:05:30-03:00",
-  "updated_label": "12/12/2026, 11h",
+  "updated": "2026-12-13T10:09:58-03:00",
+  "updated_label": "13/12/2026, 10h",
   "news": [
+    {
+      "d": "2026-12-13",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Xi Jinping",
+        "Donald Trump"
+      ],
+      "h": "Lula viaja neste domingo (13) a Miami para o G20, com reunião prevista com Xi Jinping e nenhuma formalizada com Trump",
+      "p": "Segundo o Times Brasil, a cúpula é na segunda (14) e na terça (15), há um encontro marcado com Sheinbaum e Carney e a volta está prevista para a madrugada de quarta (16).",
+      "r": "O G20 caiu logo na cidade onde mora o adversário. Miami vai precisar de rodízio: um dia para o presidente, outro para o \"presidente eleito\" por conta própria.",
+      "src": "Times Brasil",
+      "u": "https://timesbrasil.com.br/brasil/lula-viaja-aos-eua-para-cupula-do-g20-e-preve-reunioes-com-china-mexico-e-canada/"
+    },
+    {
+      "d": "2026-12-12",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "André Janones"
+      ],
+      "h": "Lula adia o anúncio dos ministros para depois do G20",
+      "p": "Segundo O Povo, com a Agência Estado, ele disse na live de sábado (12) que alguns nomes já estão certos e outros ainda precisam ser discutidos.",
+      "r": "A live prometia um ministério e entregou um \"semana que vem\". O Centrão separou o sábado inteiro para assistir a um trailer.",
+      "src": "O Povo",
+      "u": "https://www.opovo.com.br/noticias/politica/2026/12/12/lula-adia-anuncio-de-ministros-para-depois-da-viagem-ao-g-20.html"
+    },
+    {
+      "d": "2026-12-12",
+      "g": "Lula e governo",
+      "who": [
+        "Lula"
+      ],
+      "h": "Lula promete afastar de imediato ministro denunciado por corrupção e anuncia projeto contra supersalários",
+      "p": "Segundo a Agenda do Poder, ele disse que a regra vale para nomes de qualquer partido e que os ministros serão anunciados depois da viagem aos EUA.",
+      "r": "O governo novo ainda nem divulgou o elenco e já publicou o regulamento de eliminação. Agora é ver quem lê até o fim antes de assinar.",
+      "src": "Agenda do Poder",
+      "u": "https://agendadopoder.com.br/lula-promete-tolerancia-zero-a-corrupcao-e-afastamento-imediato-de-ministros-denunciados/"
+    },
+    {
+      "d": "2026-12-12",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Isnaldo Bulhões",
+        "Gilberto Kassab",
+        "MDB"
+      ],
+      "h": "Lula acerta Bulhões (MDB) para a articulação política e avança com o Centrão, apura a Jovem Pan",
+      "p": "Kassab aparece entre os nomes já escolhidos, para Cidades; não há anúncio oficial. Na live, Lula avisou aos partidos: \"se não vai entregar não participa\".",
+      "r": "\"Se não vai entregar não participa\", avisou Lula. O Centrão ouviu \"entregar\" e já quis saber o endereço e o número de pastas.",
+      "src": "Jovem Pan",
+      "u": "https://jovempan.com.br/politica/apos-acerto-com-kassab-lula-fecha-com-bulhoes-para-a-sri-e-avanca-nas-negociacoes-com-o-centrao/"
+    },
+    {
+      "d": "2026-12-12",
+      "g": "Música",
+      "who": [
+        "Janja",
+        "Lula"
+      ],
+      "h": "Janja diz que artistas não cobrarão cachê na posse e brinca que Lula pagaria o show com o cartão de crédito",
+      "p": "Segundo o ND Mais, na live de sábado (12) ela disse esperar 500 mil pessoas na Esplanada; a estrutura terá cooperação entre o Ministério da Cultura e o governo do DF.",
+      "r": "Show sem cachê e conta imaginária no cartão do presidente: o quarto mandato já estreou o parcelamento sem juros. A Fazenda que confira a fatura.",
+      "src": "ND Mais",
+      "u": "https://ndmais.com.br/politica/lula-pergunta-janja-como-vai-pagar-show-posse-cartao-credito/"
+    },
+    {
+      "d": "2026-12-09",
+      "g": "Lula e governo",
+      "who": [
+        "Janja"
+      ],
+      "h": "Janja busca montadoras para ajudar a financiar a festa da posse de Lula",
+      "p": "Segundo a Tribuna do Sertão, a ideia é levantar recursos privados para o evento de 5 de janeiro; o valor não foi divulgado.",
+      "r": "Posse com apoio de montadora: só falta sortear um carro popular no intervalo entre o show e o discurso.",
+      "src": "Tribuna do Sertão",
+      "u": "https://www.tribunadosertao.com.br/poder-e-governo/2026/12/09/1040812-janja-busca-montadoras-para-financiar-festa-de-posse-de-lula"
+    },
     {
       "d": "2026-12-12",
       "g": "Lula e governo",
@@ -466,90 +545,6 @@
       "src": "DGABC",
       "u": "https://www.dgabc.com.br/Noticia/4370640/apos-conversa-com-lula-haddad-indica-que-nao-quer-ser-ministro",
       "r": "Haddad pediu para sair antes do apito inicial: com 40 cadeiras na Esplanada, escolheu a da sala de aula. Em Brasília, recusar cargo é o único gesto que ainda surpreende."
-    },
-    {
-      "d": "2026-11-24",
-      "g": "Lula e governo",
-      "who": [
-        "Lula"
-      ],
-      "h": "Lula indica a aliados que começará a definir a Esplanada pelos ministros da Fazenda e da Segurança",
-      "p": "Segundo o Tribuna do Sertão, a ordem foi sinalizada a aliados; nomes oficiais ainda não foram anunciados.",
-      "src": "Tribuna do Sertão",
-      "u": "https://www.tribunadosertao.com.br/poder-e-governo/2026/11/24/1028937-lula-indica-a-aliados-que-deve-comecar-a-definir-esplanada-por-ministros-da-fazenda-e-da-seguranca",
-      "r": "O quarto mandato abre pelo caixa e pela segurança. O resto da Esplanada acompanha o capítulo de amanhã, como nos melhores folhetins."
-    },
-    {
-      "d": "2026-11-24",
-      "g": "Lula e governo",
-      "who": [
-        "Lula",
-        "Jorge Messias",
-        "Davi Alcolumbre",
-        "Rodrigo Pacheco"
-      ],
-      "h": "Com resistência a Jorge Messias no Senado, Lula admite escolher uma mulher para a vaga de Barroso no STF",
-      "p": "Segundo o Correio Braziliense, o tema surgiu no jantar de sábado (21) no Alvorada com Alcolumbre, Hugo Motta e ministros do STF; nenhuma indicação foi formalizada.",
-      "src": "Correio Braziliense",
-      "u": "https://www.correiobraziliense.com.br/politica/2026/11/7543036-ante-resistencia-a-messias-lula-admite-escolher-uma-mulher-para-o-stf.html",
-      "r": "Quando o Senado barra um nome e empurra outro, a saída é abrir um terceiro. Na Brasília de sempre, vaga no STF se decide primeiro no jantar e só depois nos currículos."
-    },
-    {
-      "d": "2026-11-24",
-      "g": "Música",
-      "who": [
-        "Caetano Veloso",
-        "Gilberto Gil",
-        "Roger Waters",
-        "Bad Bunny",
-        "Janja"
-      ],
-      "h": "Posse de Lula em 5 de janeiro pode reunir Gil, Caetano, Roger Waters e Bad Bunny, mas nada foi confirmado",
-      "p": "Segundo o Portal Tela, os nomes estão em conversas; o Planalto espera de 750 mil a 1 milhão de pessoas, e a programação, coordenada por Janja, não é oficial.",
-      "src": "Portal Tela",
-      "u": "https://www.portaltela.com/entretenimento/2026/11/24/posse-de-lula-shows-2027-artistas-cotados/",
-      "r": "Posse com line-up de festival: só falta vender pulseira VIP e abrir o camarote da Esplanada. Por ora o cartaz é rumor, mas o público já está esperado."
-    },
-    {
-      "d": "2026-11-22",
-      "g": "Lula e governo",
-      "who": [
-        "Lula",
-        "Davi Alcolumbre",
-        "Rodrigo Pacheco",
-        "Jorge Messias"
-      ],
-      "h": "Lula e Alcolumbre devem se reunir para destravar ministérios e a vaga no STF, diz Plantão Brasil",
-      "p": "Segundo a reportagem, Alcolumbre defende Rodrigo Pacheco para a vaga, e Lula pondera reenviar o nome de Jorge Messias; a reunião ainda não tinha sido confirmada.",
-      "src": "Plantão Brasil",
-      "u": "https://www.plantaobrasil.net/noticias/164932-lula-e-alcolumbre-se-reunem-para-destravar-ministerios-e-vaga-no-stf",
-      "r": "Um quer Pacheco, o outro pensa em Messias, e o STF espera. É a única fila do país em que o primeiro da vez ainda não foi chamado."
-    },
-    {
-      "d": "2026-11-22",
-      "g": "Lula e governo",
-      "who": [
-        "Lula",
-        "Geraldo Alckmin",
-        "TSE"
-      ],
-      "h": "Justiça Eleitoral prepara os ritos finais para oficializar a vitória de Lula e Alckmin, com posse em 5 de janeiro",
-      "p": "Segundo o Plantão Brasil, o TSE pretende concluir a análise das contas da chapa até 3 de dezembro, e a data da posse deve virar feriado em Brasília.",
-      "src": "Plantão Brasil",
-      "u": "https://www.plantaobrasil.net/noticias/164925-justica-eleitoral-organiza-ritos-finais-para-oficializar-vitoria-de-lula-e-alckmin",
-      "r": "O rito é tão certo que o feriado em Brasília já está praticamente no calendário. Só falta combinar com os ministros, que ainda nem foram escolhidos."
-    },
-    {
-      "d": "2026-11-21",
-      "g": "Lula e governo",
-      "who": [
-        "Lula"
-      ],
-      "h": "Sem transição formal, Lula pode trocar ministros a qualquer momento, explica reportagem",
-      "p": "Segundo a TV Sim Brasil, por ser reeleito ele não precisa seguir o rito da lei de transição, e ministros não passam por sabatina no Senado.",
-      "src": "TV Sim Brasil",
-      "u": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/11/21/sem-transicao-formal-lula-pode-trocar-ministros-qualquer-momento",
-      "r": "Reeleito não tem transição: só dança das cadeiras com a música na mão de quem aperta o play. O resto do país aguarda a rodada sem saber se haverá cadeira."
     }
   ]
 }
