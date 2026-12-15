@@ -1,7 +1,36 @@
 {
-  "updated": "2026-12-13T10:09:58-03:00",
-  "updated_label": "13/12/2026, 10h",
+  "updated": "2026-12-15T12:22:46-03:00",
+  "updated_label": "15/12/2026, 12h",
   "news": [
+    {
+      "d": "2026-12-13",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Geraldo Alckmin",
+        "Xi Jinping",
+        "Claudia Sheinbaum",
+        "Mark Carney"
+      ],
+      "h": "Lula chega a Miami para o G20 e Alckmin assume a Presidência; agenda tem Xi, Sheinbaum e Carney",
+      "p": "Segundo o Terra e a CNN Brasil, a cúpula é no Trump National Doral, na segunda (14) e na terça (15); Lula escreveu que Alckmin assume até o retorno.",
+      "r": "Lula pousa em Miami para conversar com Xi, Sheinbaum e Carney no quintal de Trump, e Alckmin segura a cadeira em Brasília. Multilateralismo raiz: muita reunião, e o anfitrião fica de fora da lista.",
+      "src": "Terra",
+      "u": "https://www.terra.com.br/noticias/brasil/politica/lula-chega-a-miami-para-cupula-do-g20-e-reunioes-com-xi-carney-e-sheinbaum,3d594909b0da7e52eb043c75fa3e4d3b44pxk7e8.html"
+    },
+    {
+      "d": "2026-12-13",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Donald Trump"
+      ],
+      "h": "Governo divulga documento com críticas à condução dos EUA na presidência do G20 e Lula desembarca em Miami",
+      "p": "Segundo o TMC, o texto foi divulgado no sábado (12), um dia antes da chegada de Lula à cúpula organizada pelos americanos.",
+      "r": "Aceitou o convite, atravessou o continente e levou na mala o relatório de avaliação do anfitrião. Educação diplomática: chega, cumprimenta e já entrega o boletim.",
+      "src": "TMC",
+      "u": "https://tmc.com.br/politica/lula-desembarca-em-miami-para-cupula-do-g20-em-meio-a-criticas-aos-eua/"
+    },
     {
       "d": "2026-12-13",
       "g": "Lula e governo",
@@ -518,33 +547,6 @@
       "src": "TV Sim Brasil",
       "u": "https://tvsimbrasil.com.br/brasil/eleicoes-2026/noticia/2026/11/26/reforma-ministerial-lula-reune-aliados-derrotados-disputa",
       "r": "Perdeu na urna e já está na fila da Esplanada: no PT, derrota também é currículo. Onze candidatos e a promessa de 40 pastas, para ninguém sair do jogo sem crachá."
-    },
-    {
-      "d": "2026-11-25",
-      "g": "Música",
-      "who": [
-        "Lula",
-        "Janja",
-        "Bad Bunny"
-      ],
-      "h": "Nexo pesa bônus e ônus de um festival na posse de Lula, em 5 de janeiro",
-      "p": "Segundo o Nexo Jornal, a análise trata da ideia de festival na posse de 2027; a programação não foi oficialmente confirmada.",
-      "src": "Nexo Jornal",
-      "u": "https://www.nexojornal.com.br/expresso/2026/11/25/bad-bunny-posse-lula-presidente-2027-festival",
-      "r": "Já tem análise de bônus e ônus de um festival que ainda não tem line-up confirmado. A ressaca chegou antes da festa, o que é raro até em Brasília."
-    },
-    {
-      "d": "2026-11-25",
-      "g": "Lula e governo",
-      "who": [
-        "Fernando Haddad",
-        "Lula"
-      ],
-      "h": "Depois de conversa com Lula, Haddad indica que não quer ser ministro no quarto mandato e prefere voltar à vida acadêmica",
-      "p": "Segundo o DGABC, a conversa foi na terça (24) no Alvorada; aliados ponderam que a decisão pode não ser definitiva, e Haddad defende a permanência de Dario Durigan na Fazenda.",
-      "src": "DGABC",
-      "u": "https://www.dgabc.com.br/Noticia/4370640/apos-conversa-com-lula-haddad-indica-que-nao-quer-ser-ministro",
-      "r": "Haddad pediu para sair antes do apito inicial: com 40 cadeiras na Esplanada, escolheu a da sala de aula. Em Brasília, recusar cargo é o único gesto que ainda surpreende."
     }
   ]
 }
