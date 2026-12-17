@@ -1,7 +1,35 @@
 {
-  "updated": "2026-12-16T21:11:51-03:00",
-  "updated_label": "16/12/2026, 21h",
+  "updated": "2026-12-17T13:26:40-03:00",
+  "updated_label": "17/12/2026, 13h",
   "news": [
+    {
+      "d": "2026-12-17",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Márcio Elias Rosa",
+        "José Múcio",
+        "Geraldo Alckmin"
+      ],
+      "h": "Lula confirma Márcio Elias Rosa, aliado de Alckmin, como ministro da Defesa a partir de janeiro",
+      "p": "Segundo o InfoMoney, ele comanda hoje o MDIC e substituirá José Múcio, que já havia comunicado a saída; é o terceiro nome confirmado para o próximo governo.",
+      "r": "Três ministros confirmados em quase dois meses. Lula está montando o governo como série de streaming: um episódio por vez, pra ninguém cancelar a assinatura.",
+      "src": "InfoMoney",
+      "u": "https://www.infomoney.com.br/politica/lula-confirma-marcio-elias-rosa-como-novo-ministro-da-defesa/"
+    },
+    {
+      "d": "2026-12-16",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Donald Trump"
+      ],
+      "h": "Brasil é o único a não endossar a declaração do G20 de Miami, e Lula confronta Trump na pauta climática",
+      "p": "Segundo o Washington Post, Lula rejeitou o texto da cúpula presidida por Trump, criticado por deixar de lado a crise do clima.",
+      "r": "Foi até Miami pra não assinar. É a versão diplomática de ir à festa só pra dizer na porta que a festa está péssima.",
+      "src": "The Washington Post",
+      "u": "https://www.washingtonpost.com/world/2026/12/16/brazil-rejects-g-20-declaration-lula-confronts-trump-climate-policy/"
+    },
     {
       "d": "2026-12-16",
       "g": "Lula e governo",
@@ -41,6 +69,22 @@
       "r": "A Fazenda pediu R$ 22 bilhões e o Congresso respondeu com a versão da Shopee. O ajuste fiscal entrou no provador e saiu dois números menor.",
       "src": "Metrópoles",
       "u": "https://www.metropoles.com/brasil/orcamento-2027-comissao-reduz-previsao-de-ganhos-com-ajuste-fiscal-de-lula"
+    },
+    {
+      "d": "2026-12-13",
+      "g": "Música",
+      "who": [
+        "Zeca Pagodinho",
+        "Jão",
+        "Daniela Mercury",
+        "Roger Waters",
+        "Janja"
+      ],
+      "h": "Festa da posse de Lula chega a 38 atrações, com Zeca Pagodinho, Jão, Daniela Mercury e Roger Waters",
+      "p": "Segundo o Só Notícia Boa, a lista foi divulgada por Janja e ampliada pelo governo; os shows serão gratuitos, na Esplanada, em 5 de janeiro.",
+      "r": "Trinta e oito atrações e só três ministros confirmados. As prioridades do quarto mandato já têm line-up.",
+      "src": "Só Notícia Boa",
+      "u": "https://www.sonoticiaboa.com.br/2026/12/13/posse-de-lula-2027-shows-artistas-confirmados"
     },
     {
       "d": "2026-12-13",
@@ -139,18 +183,6 @@
       "u": "https://ndmais.com.br/politica/lula-pergunta-janja-como-vai-pagar-show-posse-cartao-credito/"
     },
     {
-      "d": "2026-12-09",
-      "g": "Lula e governo",
-      "who": [
-        "Janja"
-      ],
-      "h": "Janja busca montadoras para ajudar a financiar a festa da posse de Lula",
-      "p": "Segundo a Tribuna do Sertão, a ideia é levantar recursos privados para o evento de 5 de janeiro; o valor não foi divulgado.",
-      "r": "Posse com apoio de montadora: só falta sortear um carro popular no intervalo entre o show e o discurso.",
-      "src": "Tribuna do Sertão",
-      "u": "https://www.tribunadosertao.com.br/poder-e-governo/2026/12/09/1040812-janja-busca-montadoras-para-financiar-festa-de-posse-de-lula"
-    },
-    {
       "d": "2026-12-12",
       "g": "Lula e governo",
       "who": [
@@ -216,6 +248,18 @@
       "r": "O quarto mandato nem começou e já está pedindo aumento de limite. O relator ganhou de fim de ano o papel de gerente do banco.",
       "src": "TV Sim Brasil",
       "u": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/10/governo-pede-reforco-orcamento-2027-bolsa-familia"
+    },
+    {
+      "d": "2026-12-09",
+      "g": "Lula e governo",
+      "who": [
+        "Janja"
+      ],
+      "h": "Janja busca montadoras para ajudar a financiar a festa da posse de Lula",
+      "p": "Segundo a Tribuna do Sertão, a ideia é levantar recursos privados para o evento de 5 de janeiro; o valor não foi divulgado.",
+      "r": "Posse com apoio de montadora: só falta sortear um carro popular no intervalo entre o show e o discurso.",
+      "src": "Tribuna do Sertão",
+      "u": "https://www.tribunadosertao.com.br/poder-e-governo/2026/12/09/1040812-janja-busca-montadoras-para-financiar-festa-de-posse-de-lula"
     },
     {
       "d": "2026-12-09",
@@ -508,44 +552,6 @@
       "src": "Terra",
       "u": "https://www.terra.com.br/noticias/brasil/politica/dou-lula-oficializa-janja-como-coordenadora-da-posse-presidencial-do-quarto-mandato,138ad0c94eaa527e5b923625ac64a2f50tu308sz.html",
       "r": "Cargo sem salário, festa maior que a de 2023 e prazo até 5 de janeiro: a coordenação da posse já nasce com a pressão de quem organiza casamento, só que com Esplanada."
-    },
-    {
-      "d": "2026-11-30",
-      "g": "Lula e governo",
-      "who": [
-        "Lula"
-      ],
-      "h": "Lula diz que não tem pressa e que cada ministro será indicado por ele quando escolher",
-      "p": "Segundo O Povo, a reportagem separa nomes confirmados e cotados para o ministério; o governo pediu ao Centrão nomes para 2027, e os anúncios são esperados nesta semana.",
-      "src": "O Povo",
-      "u": "https://www.opovo.com.br/noticias/politica/2026/11/30/quem-foi-confirmado-e-quem-e-cotado-para-ministerio-de-lula.html",
-      "r": "Sem pressa, mas com Centrão enviando nomes e PT cobrando ministério: o suspense virou a política oficial de comunicação do quarto mandato."
-    },
-    {
-      "d": "2026-11-30",
-      "g": "Lula e governo",
-      "who": [
-        "Lula"
-      ],
-      "h": "Lula participa do Ato Brasil pela Igualdade Racial, no Planalto, que encerra o Mês da Consciência Negra",
-      "p": "Segundo A Crítica, a cerimônia estava marcada para as 15h desta segunda (30), segundo a agenda divulgada.",
-      "src": "A Crítica",
-      "u": "https://acritica.net/politica/lula-ato-brasil-igualdade-racial-planalto-30-novembro/",
-      "r": "Entre montar ministério e abrir cerimônia, a agenda de Lula prova que o 'não tenho pressa' vale para ministro, mas não para evento."
-    },
-    {
-      "d": "2026-11-29",
-      "g": "Lula e governo",
-      "who": [
-        "Lula",
-        "Janja",
-        "Alexandre Padilha"
-      ],
-      "h": "Lula vai a corrida do MEC com Janja e fala em investimento acima de 20% do PIB",
-      "p": "Segundo a CNN Brasil, Bruno Moretti, Alexandre Padilha e Leonardo Barchini devem manter seus cargos no quarto mandato.",
-      "src": "CNN Brasil",
-      "u": "https://cnnbrasil.com.br/politica/lula-participa-de-corrida-do-mec-e-fala-em-investimento-acima-de-20-do-pib",
-      "r": "O presidente foi correr e prometeu investir mais de 20% do PIB: a meta é ambiciosa, mas pelo menos esta maratona o governo já sabe que termina em Brasília."
     }
   ]
 }

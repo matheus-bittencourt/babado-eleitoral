@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-16T21:11:51-03:00",
-  "updated_label": "16/12/2026, 21h",
+  "updated": "2026-12-17T13:26:40-03:00",
+  "updated_label": "17/12/2026, 13h",
   "result": {
     "lula": 51.79,
     "flavio": 48.21,
-    "fact": "Flávio disse no domingo (25) que não reconhece o resultado e que vai pedir a anulação da eleição, por causa da prorrogação de duas horas da votação. O presidente do TSE afirmou ter \"absoluta segurança\" no processo, e o TSE chamou de falsa a alegação de que fiscais do PL foram retirados da sala de apuração. Na segunda (26), o Metrópoles informou que aliados e a equipe jurídica deixaram de falar em anulação e miram a cassação da chapa de Lula e Alckmin no TSE, por suposto abuso de poder; o próprio Flávio disse que vai pedir a cassação e segue sem reconhecer o resultado. No mesmo dia, o PL, partido dele, reconheceu o resultado proclamado pelo TSE, mas pediu esclarecimentos sobre o processo. Na quarta (28), depois da carta de Flávio, o presidente do TSE disse que a eleição transcorreu \"dentro da mais absoluta normalidade\". Nenhuma reportagem confirma pedido de anulação protocolado. Na sexta (6), em entrevista à Folha, Flávio admitiu não ter provas de fraude e disse que não vai contestar o resultado na Justiça; a estratégia jurídica dele mira o uso da máquina pública. Em 5/11, segundo a SBT News, o corregedor do TSE admitiu ações dele e do Novo contra a chapa por suposto abuso de poder, com cinco dias para a defesa. Na quinta (12), em live, Flávio voltou a dizer que o PL quer pedir a anulação da chapa de Lula e Alckmin por suposto abuso de poder econômico, segundo a Folha reproduzida pelo Jornal de Brasília.",
+    "fact": "Flávio disse no domingo (25) que não reconhece o resultado e que vai pedir a anulação da eleição, por causa da prorrogação de duas horas da votação. O presidente do TSE afirmou ter \"absoluta segurança\" no processo, e o TSE chamou de falsa a alegação de que fiscais do PL foram retirados da sala de apuração. Na segunda (26), o Metrópoles informou que aliados e a equipe jurídica deixaram de falar em anulação e miram a cassação da chapa de Lula e Alckmin no TSE, por suposto abuso de poder; o próprio Flávio disse que vai pedir a cassação e segue sem reconhecer o resultado. No mesmo dia, o PL, partido dele, reconheceu o resultado proclamado pelo TSE, mas pediu esclarecimentos sobre o processo. Na quarta (28), depois da carta de Flávio, o presidente do TSE disse que a eleição transcorreu \"dentro da mais absoluta normalidade\". Nenhuma reportagem confirma pedido de anulação protocolado. Na sexta (6), em entrevista à Folha, Flávio admitiu não ter provas de fraude e disse que não vai contestar o resultado na Justiça; a estratégia jurídica dele mira o uso da máquina pública. Em 5/11, segundo a SBT News, o corregedor do TSE admitiu ações dele e do Novo contra a chapa por suposto abuso de poder, com cinco dias para a defesa. Na quinta (12), em live, Flávio voltou a dizer que o PL quer pedir a anulação da chapa de Lula e Alckmin por suposto abuso de poder econômico, segundo a Folha reproduzida pelo Jornal de Brasília. Em dezembro, Flávio disse ter protocolado no TSE uma ação de investigação eleitoral (AIJE) que pede a cassação da chapa, citando 35 medidas provisórias e decretos e quase R$ 100 bilhões em créditos extraordinários, segundo a TV Sim Brasil; as alegações são dele, e não há decisão do TSE.",
     "r": "Pediu prorrogação, ganhou prorrogação, perdeu a eleição e culpou a prorrogação. É o \"eu pedi, mas não era pra me darem\" mais caro da história da República. Do outro lado, Lula fecha o quarto mandato e já está naquele ponto em que o Planalto devia cobrar IPTU dele.",
     "s": [
       [
@@ -36,7 +36,7 @@
       "st": "yes",
       "stl": "Defendeu a saída",
       "q": "Se meu irmão não vencer, sou a favor de que ele deixe o país.",
-      "p": "Disse em 23/10, no programa americano Louder with Crowder, que a derrota deixaria Flávio exposto a processos. A fala veio depois de Lula dizer no debate da Band que Flávio perderia a imunidade. Em 27/10 chamou de mentira o rumor de que Flávio teria saído do país.",
+      "p": "Disse em 23/10, no programa americano Louder with Crowder, que a derrota deixaria Flávio exposto a processos. A fala veio depois de Lula dizer no debate da Band que Flávio perderia a imunidade. Em 27/10 chamou de mentira o rumor de que Flávio teria saído do país. Em 16/12, segundo o ND Mais, disse em entrevista ao Correio da Manhã que Flávio não vai voltar ao Brasil.",
       "s": [
         [
           "Gazeta do Povo",
@@ -53,6 +53,10 @@
         [
           "ND Mais",
           "https://ndmais.com.br/politica/eduardo-bolsonaro-nega-suposta-fuga-de-flavio-e-ironiza-elon-musk-mandou-um-foguete/"
+        ],
+        [
+          "ND Mais",
+          "https://ndmais.com.br/politica/flavio-bolsonaro-nao-vai-voltar-ao-brasil-eua-senador/"
         ]
       ],
       "r": "Conselho fraterno direto dos EUA, de quem já testou o produto e deixou avaliação cinco estrelas. E o roteiro tem coautor: foi Lula quem soltou no debate o \"você vai perder a imunidade\". Presidente que dá spoiler do próximo capítulo do adversário."
@@ -63,7 +67,7 @@
       "st": "yes",
       "stl": "Diz que pretende ficar nos EUA",
       "q": "Eu nunca falei isso.",
-      "p": "Em 26/10 disse ter sido intimado pela PF a entregar os passaportes, por ordem de Alexandre de Moraes no inquérito de lavagem que o envolve e ao advogado Willer Tomaz. Segundo ele, a decisão se baseou na fala de Eduardo, e ele nega ter falado em sair do país. Disse que vai cumprir e chamou a medida de tentativa de intimidação. Visitou o pai em Brasília na manhã do mesmo dia. Ao deixar o Senado perde o foro especial. Na terça (27), disse em vídeo que nunca pensou em sair do país. Um site argentino relatou que ele teria embarcado rumo aos EUA; Rogério Marinho e Fabio Wajngarten negam, o governo argentino diz que ele não entrou no país, e a reportagem aponta que o paradeiro não está confirmado. Ele não entregou os passaportes no prazo; os advogados dizem não ter conseguido localizá-lo, e a PF cancelou os passaportes, inclusive o diplomático, por ordem de Moraes. Fontes ligadas à PF disseram à Gazeta do Povo e aliados ao Poder360 que ele saiu rumo aos EUA, mas o Poder360 reforça que não há confirmação oficial da saída; o PT pediu ao STF a prisão preventiva dele. Ainda na terça, aliados disseram à CNN Brasil que ele deixou o país com a família rumo aos EUA, e uma fonte do governo americano disse à Reuters que ele seguia para lá. A defesa diz que o último contato foi às 16h30 de segunda. Em 28/10, a Gazeta do Povo relatou que ele foi de jatinho à Argentina e seguiu para Miami, e o Correio Braziliense, citando a BBC, que ele chegou à Flórida e foi recebido por Eduardo; fontes da PF falam em passaporte italiano. Não há confirmação oficial nem declaração dele ou da defesa sobre a viagem, e o governo argentino havia negado entrada e pedido de asilo. Na tarde de 28/10, a PF disse em nota que a decisão de Moraes não autorizava prisão nem o caracteriza como foragido, que cancelou os passaportes comum e diplomático e que não há registro oficial de saída pelos postos de migração brasileiros. Em 28/10, uma carta dele divulgada nos EUA o apresentou como \"verdadeiro presidente eleito do Brasil\" (o trecho foi trocado depois por \"líder do Brasil\"), agradeceu a Trump e a Milei e disse que vai liderar a oposição de lá, segundo o Metrópoles. A CNN Brasil informou que ele entrou em Miami com o passaporte diplomático cancelado na véspera, com base em registros da fronteira americana, e que passou antes pela Argentina com passaporte italiano, segundo suas fontes. Trump disse ter autorizado a entrada dele e não quis comentar a carta; o presidente do TSE respondeu que a eleição ocorreu \"dentro da mais absoluta normalidade\". Em 30/10, numa live de Miami, voltou a questionar o resultado sem apresentar provas, segundo o Metrópoles. Em 2/11, segundo o Metrópoles, apareceu num culto em igreja brasileira na Flórida ao lado de Eduardo, a primeira aparição pública dele nos EUA. Em 2/11, segundo a CartaCapital, a defesa recorreu ao STF para anular a ordem sobre os passaportes e afastar Moraes do inquérito; não há decisão. Em 3/11, segundo o Metrópoles, tentou votar a PEC da Segurança a distância, mas o número novo não estava cadastrado no Senado; depois da reportagem, acessou o aplicativo e votou a favor. Em 4/11, segundo o Poder360, o senador Rogério Marinho defendeu a saída como \"decisão difícil\" e citou ameaças que Flávio teria recebido; segundo a Gazeta do Povo, Flávio usa a CPAC, na Flórida, para reorganizar a oposição. Em 5/11, segundo o Poder360, discursou no jantar da CPAC em Mar-a-Lago. Em 6/11, em entrevista à Folha publicada pelo BNC Amazonas, disse não ter provas de fraude e que não vai contestar o resultado na Justiça. Em entrevista ao New York Times, segundo o Gizmodo Brasil, disse ter organizado sozinho a saída, sem ajuda de governos ou aliados, e que não revelará a rota. Em 12/11, segundo a Folha reproduzida pelo Jornal de Brasília, esteve em Washington, deu entrevista à Reuters e, em live, disse ser contra a reeleição de Hugo Motta na Câmara. Em 15/11, segundo a Terra, que cita coluna de O Globo, visitou casas num condomínio de Boca Raton, na Flórida, em busca de moradia; ele rejeita o rótulo de fugitivo. Em 16/11, segundo a CartaCapital, o deputado Alencar Santana (PT-SP) e o grupo Prerrogativas pediram ao STF a prisão preventiva dele, o bloqueio do salário e a suspensão cautelar do mandato; as alegações são dos autores e não há decisão. Segundo o Portal do Rosas, que cita entrevista ao Epoch Times, ele disse que pretende pedir residência permanente nos EUA por meios legais. Em 20/11, segundo o Estado de Minas, Moraes votou no plenário virtual da Primeira Turma do STF para manter os passaportes cancelados e a proibição de deixar o país, e disse que a ordem foi descumprida; o julgamento seguia aberto, com votos pendentes. Em 30/11, segundo o Correio Regional, a Primeira Turma rejeitou por unanimidade o recurso dele e manteve os passaportes cancelados. Em 1/12, segundo o WSCOM, que cita coluna de Lauro Jardim, ele avalia voltar ao Brasil, mas espera a eleição para a Presidência do Senado, sem data definida, e segue procurando imóvel em Boca Raton. Em 22/11, segundo o Oh!Hoje, em entrevista à Fox News disse não ter provas de fraude porque é proibido de investigar; segundo o Área VIP, disse que pretende continuar nos EUA e fazer oposição ao governo. Em 23/11, segundo o Diário do RN, a deputada democrata Pramila Jayapal disse ao ICL Notícias que o Congresso americano deve investigar, a partir de 2027, a entrada dele nos EUA; não há apuração formalmente aberta. Em 27/11, segundo O Tempo e o Metrópoles, o ministro Flávio Dino suspendeu R$ 79,3 milhões em 14 emendas que ele apresentou ao Orçamento de 2027 enquanto estava nos EUA e deu cinco dias para o Senado explicar como ele exerce o mandato fora do país. Em 28/11, segundo O Tempo, ele acusou Dino de perseguição, chamou a decisão de \"malandragem jurídica\" e disse que vai recorrer ao presidente do STF, Edson Fachin; as alegações são dele, e não há decisão sobre o recurso. Em 9/12, segundo O Tempo, o Senado informou a Dino que ele não comunicou ausência do país nem pediu licença. Em 10/12, em entrevista ao site A Investigação, em Washington, disse que pretende permanecer nos EUA, que vê como inviável voltar nas condições atuais e que recebeu mais de 2 mil ameaças de morte; o número é informado por ele e não foi verificado. Em 10/12, em live com Eduardo, disse que Moraes autorizou a quebra do sigilo telemático das filhas e da esposa, o que não tem confirmação oficial; em 11/12, em entrevista, disse que não volta e que vai liderar a oposição dos EUA. Em 14/12, segundo a CNN Brasil, Moraes disse em decisão que ele está foragido da Justiça, ao negar suspender a ação por calúnia contra Lula, e mandou a PGR avaliar um acordo de não persecução penal; a defesa diz que ele quer conhecer os termos.",
+      "p": "Em 26/10 disse ter sido intimado pela PF a entregar os passaportes, por ordem de Alexandre de Moraes no inquérito de lavagem que o envolve e ao advogado Willer Tomaz. Segundo ele, a decisão se baseou na fala de Eduardo, e ele nega ter falado em sair do país. Disse que vai cumprir e chamou a medida de tentativa de intimidação. Visitou o pai em Brasília na manhã do mesmo dia. Ao deixar o Senado perde o foro especial. Na terça (27), disse em vídeo que nunca pensou em sair do país. Um site argentino relatou que ele teria embarcado rumo aos EUA; Rogério Marinho e Fabio Wajngarten negam, o governo argentino diz que ele não entrou no país, e a reportagem aponta que o paradeiro não está confirmado. Ele não entregou os passaportes no prazo; os advogados dizem não ter conseguido localizá-lo, e a PF cancelou os passaportes, inclusive o diplomático, por ordem de Moraes. Fontes ligadas à PF disseram à Gazeta do Povo e aliados ao Poder360 que ele saiu rumo aos EUA, mas o Poder360 reforça que não há confirmação oficial da saída; o PT pediu ao STF a prisão preventiva dele. Ainda na terça, aliados disseram à CNN Brasil que ele deixou o país com a família rumo aos EUA, e uma fonte do governo americano disse à Reuters que ele seguia para lá. A defesa diz que o último contato foi às 16h30 de segunda. Em 28/10, a Gazeta do Povo relatou que ele foi de jatinho à Argentina e seguiu para Miami, e o Correio Braziliense, citando a BBC, que ele chegou à Flórida e foi recebido por Eduardo; fontes da PF falam em passaporte italiano. Não há confirmação oficial nem declaração dele ou da defesa sobre a viagem, e o governo argentino havia negado entrada e pedido de asilo. Na tarde de 28/10, a PF disse em nota que a decisão de Moraes não autorizava prisão nem o caracteriza como foragido, que cancelou os passaportes comum e diplomático e que não há registro oficial de saída pelos postos de migração brasileiros. Em 28/10, uma carta dele divulgada nos EUA o apresentou como \"verdadeiro presidente eleito do Brasil\" (o trecho foi trocado depois por \"líder do Brasil\"), agradeceu a Trump e a Milei e disse que vai liderar a oposição de lá, segundo o Metrópoles. A CNN Brasil informou que ele entrou em Miami com o passaporte diplomático cancelado na véspera, com base em registros da fronteira americana, e que passou antes pela Argentina com passaporte italiano, segundo suas fontes. Trump disse ter autorizado a entrada dele e não quis comentar a carta; o presidente do TSE respondeu que a eleição ocorreu \"dentro da mais absoluta normalidade\". Em 30/10, numa live de Miami, voltou a questionar o resultado sem apresentar provas, segundo o Metrópoles. Em 2/11, segundo o Metrópoles, apareceu num culto em igreja brasileira na Flórida ao lado de Eduardo, a primeira aparição pública dele nos EUA. Em 2/11, segundo a CartaCapital, a defesa recorreu ao STF para anular a ordem sobre os passaportes e afastar Moraes do inquérito; não há decisão. Em 3/11, segundo o Metrópoles, tentou votar a PEC da Segurança a distância, mas o número novo não estava cadastrado no Senado; depois da reportagem, acessou o aplicativo e votou a favor. Em 4/11, segundo o Poder360, o senador Rogério Marinho defendeu a saída como \"decisão difícil\" e citou ameaças que Flávio teria recebido; segundo a Gazeta do Povo, Flávio usa a CPAC, na Flórida, para reorganizar a oposição. Em 5/11, segundo o Poder360, discursou no jantar da CPAC em Mar-a-Lago. Em 6/11, em entrevista à Folha publicada pelo BNC Amazonas, disse não ter provas de fraude e que não vai contestar o resultado na Justiça. Em entrevista ao New York Times, segundo o Gizmodo Brasil, disse ter organizado sozinho a saída, sem ajuda de governos ou aliados, e que não revelará a rota. Em 12/11, segundo a Folha reproduzida pelo Jornal de Brasília, esteve em Washington, deu entrevista à Reuters e, em live, disse ser contra a reeleição de Hugo Motta na Câmara. Em 15/11, segundo a Terra, que cita coluna de O Globo, visitou casas num condomínio de Boca Raton, na Flórida, em busca de moradia; ele rejeita o rótulo de fugitivo. Em 16/11, segundo a CartaCapital, o deputado Alencar Santana (PT-SP) e o grupo Prerrogativas pediram ao STF a prisão preventiva dele, o bloqueio do salário e a suspensão cautelar do mandato; as alegações são dos autores e não há decisão. Segundo o Portal do Rosas, que cita entrevista ao Epoch Times, ele disse que pretende pedir residência permanente nos EUA por meios legais. Em 20/11, segundo o Estado de Minas, Moraes votou no plenário virtual da Primeira Turma do STF para manter os passaportes cancelados e a proibição de deixar o país, e disse que a ordem foi descumprida; o julgamento seguia aberto, com votos pendentes. Em 30/11, segundo o Correio Regional, a Primeira Turma rejeitou por unanimidade o recurso dele e manteve os passaportes cancelados. Em 1/12, segundo o WSCOM, que cita coluna de Lauro Jardim, ele avalia voltar ao Brasil, mas espera a eleição para a Presidência do Senado, sem data definida, e segue procurando imóvel em Boca Raton. Em 22/11, segundo o Oh!Hoje, em entrevista à Fox News disse não ter provas de fraude porque é proibido de investigar; segundo o Área VIP, disse que pretende continuar nos EUA e fazer oposição ao governo. Em 23/11, segundo o Diário do RN, a deputada democrata Pramila Jayapal disse ao ICL Notícias que o Congresso americano deve investigar, a partir de 2027, a entrada dele nos EUA; não há apuração formalmente aberta. Em 27/11, segundo O Tempo e o Metrópoles, o ministro Flávio Dino suspendeu R$ 79,3 milhões em 14 emendas que ele apresentou ao Orçamento de 2027 enquanto estava nos EUA e deu cinco dias para o Senado explicar como ele exerce o mandato fora do país. Em 28/11, segundo O Tempo, ele acusou Dino de perseguição, chamou a decisão de \"malandragem jurídica\" e disse que vai recorrer ao presidente do STF, Edson Fachin; as alegações são dele, e não há decisão sobre o recurso. Em 9/12, segundo O Tempo, o Senado informou a Dino que ele não comunicou ausência do país nem pediu licença. Em 10/12, em entrevista ao site A Investigação, em Washington, disse que pretende permanecer nos EUA, que vê como inviável voltar nas condições atuais e que recebeu mais de 2 mil ameaças de morte; o número é informado por ele e não foi verificado. Em 10/12, em live com Eduardo, disse que Moraes autorizou a quebra do sigilo telemático das filhas e da esposa, o que não tem confirmação oficial; em 11/12, em entrevista, disse que não volta e que vai liderar a oposição dos EUA. Em 14/12, segundo a CNN Brasil, Moraes disse em decisão que ele está foragido da Justiça, ao negar suspender a ação por calúnia contra Lula, e mandou a PGR avaliar um acordo de não persecução penal; a defesa diz que ele quer conhecer os termos. Em 16/12, segundo o ND Mais, Eduardo disse em entrevista ao Correio da Manhã que ele não vai voltar ao Brasil \"devido à clara perseguição que existe\".",
       "s": [
         [
           "Exame",
@@ -248,6 +252,10 @@
         [
           "CNN Brasil",
           "https://www.cnnbrasil.com.br/politica/moraes-nega-pedido-de-flavio-para-suspender-acao-por-calunia-a-lula/"
+        ],
+        [
+          "ND Mais",
+          "https://ndmais.com.br/politica/flavio-bolsonaro-nao-vai-voltar-ao-brasil-eua-senador/"
         ]
       ],
       "r": "\"Eu nunca falei isso\" deu lugar a uma carta que fala bastante. Do exílio autodeclarado, o \"verdadeiro presidente eleito\" virou \"líder do Brasil\" em poucas horas: o único cargo da República que se muda no corretor."
@@ -282,6 +290,79 @@
     }
   ],
   "news": [
+    {
+      "d": "2026-12-17",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "Eduardo Braga",
+        "Flávio Dino",
+        "Edson Fachin"
+      ],
+      "h": "Relator deixa as 14 emendas de Flávio, de R$ 79,4 milhões, fora do parecer do Orçamento de 2027",
+      "p": "Segundo o Metrópoles, o senador Eduardo Braga (MDB-AM) se baseou na suspensão determinada por Dino em novembro; a defesa de Flávio recorreu a Fachin para tentar derrubá-la.",
+      "r": "Catorze emendas entraram, nenhuma passou pela portaria. O Orçamento virou balada com lista, e a apelação foi direto pro gerente.",
+      "src": "Metrópoles",
+      "u": "https://www.metropoles.com/brasil/relator-do-orcamento-exclui-r-794-milhoes-em-emendas-de-flavio-bolsonaro"
+    },
+    {
+      "d": "2026-12-17",
+      "g": "Flávio e campanha",
+      "who": [
+        "Jair Bolsonaro",
+        "Flávio Bolsonaro",
+        "Alexandre de Moraes"
+      ],
+      "h": "Defesa de Jair Bolsonaro, em pedido assinado também por Flávio, quer reduzir a pena dele para 22 anos e 1 mês",
+      "p": "Segundo a Folhapress, no Estado de Minas, o pedido foi dirigido a Moraes na madrugada de quinta (17), depois de o STF validar a Lei da Dosimetria; a pena atual é de 27 anos e 3 meses.",
+      "r": "Depois de tanto discurso contra Moraes, o destinatário do pedido é Moraes. Nada aproxima tanto duas partes quanto o protocolo.",
+      "src": "Estado de Minas",
+      "u": "https://www.em.com.br/politica/2026/12/7555946-defesa-de-bolsonaro-pede-reducao-de-pena-por-trama-golpista-apos-stf-validar-dosimetria.html"
+    },
+    {
+      "d": "2026-12-17",
+      "g": "Música",
+      "who": [
+        "Gusttavo Lima",
+        "Marrone",
+        "Leonardo",
+        "Zezé Di Camargo",
+        "Randolfe Rodrigues",
+        "Magno Malta"
+      ],
+      "h": "No Senado, ataque de Magno Malta à verba da cultura é respondido com lista de dinheiro público pago a sertanejos",
+      "p": "Segundo o Estado de Minas, na noite de quarta (16) Randolfe Rodrigues (PT-AP) citou nomes como Gusttavo Lima, Bruno e Marrone, Leonardo e Zezé Di Camargo e Luciano; os valores são os apresentados pelo senador.",
+      "r": "O Senado descobriu um novo formato: um senador puxa o modão contra a cultura e o outro responde com o ranking das mais tocadas em planilha.",
+      "src": "Estado de Minas",
+      "u": "https://www.em.com.br/politica/2026/12/7555854-senador-do-pl-critica-mamatorio-da-cultura-e-lider-do-governo-rebate.html"
+    },
+    {
+      "d": "2026-12-16",
+      "g": "Flávio e campanha",
+      "who": [
+        "Eduardo Bolsonaro",
+        "Flávio Bolsonaro"
+      ],
+      "h": "Eduardo diz que Flávio não vai voltar ao Brasil e fala em perseguição",
+      "p": "Segundo o ND Mais, em entrevista a Paulo Cappelli, do Correio da Manhã, ele disse: \"Flávio não vai voltar ao Brasil devido à clara perseguição que existe.\"",
+      "r": "Flávio nem precisa mais convocar coletiva: o serviço de anúncio de planos pessoais foi terceirizado pro irmão.",
+      "src": "ND Mais",
+      "u": "https://ndmais.com.br/politica/flavio-bolsonaro-nao-vai-voltar-ao-brasil-eua-senador/"
+    },
+    {
+      "d": "2026-12-16",
+      "g": "Flávio e campanha",
+      "who": [
+        "Eduardo Bolsonaro",
+        "Nikolas Ferreira",
+        "Flávio Bolsonaro"
+      ],
+      "h": "Eduardo se diz \"decepcionado\" com Nikolas e reclama da demora dele para entrar na campanha de Flávio",
+      "p": "Segundo o BNews, em entrevista na terça (15) ele afirmou que esperava muito mais engajamento do deputado na candidatura do irmão.",
+      "r": "A eleição acabou em outubro e a DR de engajamento segue em dezembro. No ritmo atual, o segundo turno da mágoa vai até 2030.",
+      "src": "BNews",
+      "u": "https://www.bnews.com.br/noticias/politica/eduardo-bolsonaro-diz-estar-decepcionado-com-nikolas-ferreira-esperava-muito-mais.html"
+    },
     {
       "d": "2026-12-15",
       "g": "Flávio e campanha",
@@ -379,6 +460,20 @@
       "src": "Tribuna do Sertão",
       "u": "https://www.tribunadosertao.com.br/politica/2026/12/12/1043178-flavio-bolsonaro-esta-isolado-e-familia-perde-influencia-diz-financial-times",
       "r": "Isolado, segundo o Financial Times, mas com live, entrevista e nota pública toda semana. Pelo visto o isolamento é de convidado, não de microfone."
+    },
+    {
+      "d": "2026-12-11",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "Lula",
+        "Geraldo Alckmin"
+      ],
+      "h": "Flávio diz ter entrado no TSE com ação para cassar a chapa de Lula e cita quase R$ 100 bilhões em créditos",
+      "p": "Segundo a TV Sim Brasil, a ação questiona 35 medidas provisórias e decretos; as alegações são dele, e não há decisão do TSE.",
+      "r": "Disse que não ia contestar na Justiça e acabou anunciando ação na Justiça. A temporada 2 sempre desrespeita o final da temporada 1.",
+      "src": "TV Sim Brasil",
+      "u": "https://tvsimbrasil.com.br/brasil/eleicoes-2026/noticia/2026/12/11/flavio-cita-quase-100-bi-tentar-cassar-chapa-lula-tse"
     },
     {
       "d": "2026-12-11",
@@ -743,85 +838,6 @@
       "src": "Imirante",
       "u": "https://m.imirante.com/noticias/brasil/2026/11/27/ipolitica-fuga-flavio-completa-mes-avancos-investigacao",
       "r": "Prometeu levar o roteiro para o túmulo e, um mês depois, o segredo segue guardado. Em Brasília, onde tudo vaza, é o único sigilo que ainda tem prazo de validade longo."
-    },
-    {
-      "d": "2026-11-25",
-      "g": "Flávio e campanha",
-      "who": [
-        "Flávio Bolsonaro",
-        "Duda Lima",
-        "PL"
-      ],
-      "h": "Campanha de Flávio fechou as contas com dívida de R$ 5,5 milhões com a agência de publicidade, e o caixa tinha cerca de R$ 82 mil",
-      "p": "Segundo o BNews, com base na prestação de contas final ao TSE, a agência foi contratada por R$ 23,6 milhões e recebeu R$ 18,1 milhões; o PL pode assumir a dívida, e Flávio e o partido não responderam aos pedidos de comentário.",
-      "src": "BNews",
-      "u": "https://www.bnews.com.br/noticias/politica/flavio-bolsonaro-deixa-divida-milionaria-com-marqueteiro-apos-ida-aos-eua.html",
-      "r": "Gastou R$ 18 milhões em propaganda e ainda ficou devendo R$ 5,5 milhões: o único slogan que colou foi \"depois eu pago\". O caixa de R$ 82 mil mal cobre o café da reunião para decidir quem assume a conta."
-    },
-    {
-      "d": "2026-11-23",
-      "g": "Flávio e campanha",
-      "who": [
-        "Flávio Bolsonaro",
-        "Pramila Jayapal"
-      ],
-      "h": "Deputada democrata diz que o Congresso dos EUA vai investigar, a partir de 2027, a entrada de Flávio no país",
-      "p": "Segundo o Diário do RN, que relata entrevista dela ao ICL Notícias, a apuração depende da nova legislatura e ainda não foi formalmente aberta.",
-      "src": "Diário do RN",
-      "u": "https://diariodorn.com.br/com-maioria-no-congresso-democratas-abrirao-inquerito-sobre-flavio-bolsonaro-nos-eua/",
-      "r": "Mudou de país e a agenda de audiências o acompanhou: já tem compromisso marcado para 2027. Oposição internacional também vem com calendário parlamentar."
-    },
-    {
-      "d": "2026-11-23",
-      "g": "Flávio e campanha",
-      "who": [
-        "Flávio Bolsonaro"
-      ],
-      "h": "Em entrevista à Fox News, Flávio diz não ter provas de fraude porque é \"proibido de investigar\" e defende voto impresso",
-      "p": "Segundo o Oh!Hoje, ele não apontou qual decisão o impediria de investigar e voltou a criticar a urna eletrônica; a fala foi divulgada no domingo (22).",
-      "src": "Oh!Hoje",
-      "u": "https://ohoje.com/2026/11/23/flavio-bolsonaro-diz-que-nao-apresentou-provas-de-fraude-eleitoral-porque-seria-impedido-de-investigar/",
-      "r": "Sem provas porque é \"proibido de investigar\": a tese que só fecha porque ninguém pode conferir a conta. Pelo menos pediu o comprovante impresso, que é o recibo da derrota em papel."
-    },
-    {
-      "d": "2026-11-23",
-      "g": "Flávio e campanha",
-      "who": [
-        "Flávio Bolsonaro",
-        "Tarcísio de Freitas"
-      ],
-      "h": "Flávio diz que o \"problema bom\" da direita é ter muitos craques para 2030",
-      "p": "Segundo o Blog do BG, ao comentar nomes como o de Tarcísio de Freitas, ele afirmou que o campo tem várias opções para a eleição seguinte.",
-      "src": "Blog do BG",
-      "u": "https://www.blogdobgpb.com.br/2026/11/23/flavio-bolsonaro-diz-que-problema-bom-da-direita-e-ter-muitos-craques-para-2030/",
-      "r": "Muitos craques para 2030, diz quem perdeu o jogo de 2026 e já escala o time da próxima. O banco de reservas agradece a confiança, e o técnico segue em outro fuso."
-    },
-    {
-      "d": "2026-11-22",
-      "g": "Flávio e campanha",
-      "who": [
-        "Flávio Bolsonaro",
-        "Jair Bolsonaro"
-      ],
-      "h": "Ao marcar um ano da prisão de Jair Bolsonaro, Flávio publica mensagem e pede que os apoiadores não desistam",
-      "p": "Segundo o Área VIP, ele chamou a prisão de injusta; a mesma reportagem diz que ele pretende ficar nos EUA e fazer oposição ao governo Lula.",
-      "src": "Área VIP",
-      "u": "https://www.areavip.com.br/noticias/politica/ao-completar-1-ano-da-prisao-de-jair-bolsonaro-flavio-publica-mensagem-e-faz-pedido-aos-apoiadores/",
-      "r": "\"Não vamos desistir\", avisa Flávio, direto dos EUA. Resistência com fuso diferente é novidade no manual da oposição."
-    },
-    {
-      "d": "2026-11-20",
-      "g": "Flávio e campanha",
-      "who": [
-        "Flávio Bolsonaro",
-        "Alexandre de Moraes",
-        "Willer Tomaz"
-      ],
-      "h": "Moraes vota no STF para manter cancelados os passaportes de Flávio e proibido o contato com o advogado Willer Tomaz",
-      "p": "Segundo o Estado de Minas e o ND Mais, o julgamento é no plenário virtual da Primeira Turma e segue aberto até 30/11, com votos de Dino, Zanin e Cármen Lúcia pendentes; o voto de Moraes ainda não é decisão final.",
-      "src": "Estado de Minas",
-      "u": "https://www.em.com.br/politica/2026/11/7541832-stf-moraes-vota-para-manter-passaporte-de-flavio-bolsonaro-retido.html",
-      "r": "O plenário é virtual, o senador vota por aplicativo e o passaporte está cancelado: a política brasileira finalmente aderiu ao home office."
     }
   ]
 }
