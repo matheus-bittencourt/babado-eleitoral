@@ -1,7 +1,47 @@
 {
-  "updated": "2026-12-15T12:22:46-03:00",
-  "updated_label": "15/12/2026, 12h",
+  "updated": "2026-12-16T21:11:51-03:00",
+  "updated_label": "16/12/2026, 21h",
   "news": [
+    {
+      "d": "2026-12-16",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Congresso",
+        "Eduardo Braga"
+      ],
+      "h": "Congresso marca para quinta (17) a votação do Orçamento de 2027 e de 36 vetos de Lula",
+      "p": "Segundo a TV Sim Brasil, a sessão conjunta é às 12h, inclui a LDO e vetos a reajustes de servidores do Judiciário, do Senado, do TCU e do MPU.",
+      "r": "Orçamento de quase R$ 7,5 trilhões, LDO e 36 vetos no mesmo dia. É o amigo secreto de Brasília: todo mundo chega com lista e o governo torce para não tirar o Congresso.",
+      "src": "TV Sim Brasil",
+      "u": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/16/congresso-vota-orcamento-2027-36-vetos-servidores-quinta"
+    },
+    {
+      "d": "2026-12-15",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Xi Jinping"
+      ],
+      "h": "Lula e Xi conversam por cerca de 30 minutos no G20 em Miami, sem anúncio de novos acordos",
+      "p": "Segundo a IstoÉ, os temas incluíram comércio, minerais críticos, inteligência artificial e saúde, e Lula disse que pretende ir à cúpula do Brics na China em 2027.",
+      "r": "Meia hora, minerais, IA, saúde e nenhum acordo novo. Foi a versão presidencial do \"vamos marcar alguma coisa\", já com o \"te vejo em 2027\" incluído.",
+      "src": "IstoÉ",
+      "u": "https://istoe.com.br/lula-xi-jinping-comercio-tecnologia-g20-miami"
+    },
+    {
+      "d": "2026-12-14",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Neto Carletto"
+      ],
+      "h": "Comissão de Orçamento corta em R$ 6,9 bilhões o ganho que a Fazenda esperava do ajuste fiscal",
+      "p": "Segundo o Metrópoles, a previsão com o pacote caiu de R$ 22 bilhões para R$ 15,1 bilhões em 2027, por mudanças do Congresso e estimativas mais conservadoras do relator de receitas.",
+      "r": "A Fazenda pediu R$ 22 bilhões e o Congresso respondeu com a versão da Shopee. O ajuste fiscal entrou no provador e saiu dois números menor.",
+      "src": "Metrópoles",
+      "u": "https://www.metropoles.com/brasil/orcamento-2027-comissao-reduz-previsao-de-ganhos-com-ajuste-fiscal-de-lula"
+    },
     {
       "d": "2026-12-13",
       "g": "Lula e governo",
@@ -506,47 +546,6 @@
       "src": "CNN Brasil",
       "u": "https://cnnbrasil.com.br/politica/lula-participa-de-corrida-do-mec-e-fala-em-investimento-acima-de-20-do-pib",
       "r": "O presidente foi correr e prometeu investir mais de 20% do PIB: a meta é ambiciosa, mas pelo menos esta maratona o governo já sabe que termina em Brasília."
-    },
-    {
-      "d": "2026-11-28",
-      "g": "Lula e governo",
-      "who": [
-        "Lula",
-        "Geraldo Alckmin",
-        "Camilo Santana"
-      ],
-      "h": "Alckmin aceita comandar o novo Ministério da Segurança Pública, dizem aliados ao jornal O Globo",
-      "p": "Segundo a Exame, que cita o jornal, o anúncio oficial é esperado na próxima semana, junto com o de Camilo Santana na Casa Civil; o Planalto não confirmou e não há nomeação publicada.",
-      "src": "Exame",
-      "u": "https://exame.com/brasil/alckmin-aceita-comandar-o-novo-ministerio-da-seguranca-publica-diz-jornal/",
-      "r": "Cotado para a Fazenda, depois para quatro pastas sem pedir nenhuma, o vice enfim achou uma que serve. Falta só o Diário Oficial, que no Planalto é sempre o último a saber."
-    },
-    {
-      "d": "2026-11-26",
-      "g": "Lula e governo",
-      "who": [
-        "Lula",
-        "Luiz Carlos Trabuco",
-        "Dario Durigan"
-      ],
-      "h": "Trabuco aceita convite de Lula e será o ministro da Fazenda, primeiro nome confirmado do quarto mandato",
-      "p": "Segundo a CNN Brasil, o governo informou em nota que o presidente do conselho do Bradesco aceitou na quinta (26); ele sucede Dario Durigan, e o restante da Esplanada ainda não foi anunciado.",
-      "src": "CNN Brasil",
-      "u": "https://www.cnnbrasil.com.br/politica/trabuco-na-fazenda-marca-inicio-de-composicao-do-novo-governo-lula/",
-      "r": "O PT passou a campanha apontando o dedo para a Faria Lima e agora vai buscar o ministro lá dentro. Chama-se pragmatismo: é como o banqueiro vira \"parceiro do povo\" assim que o crachá muda."
-    },
-    {
-      "d": "2026-11-26",
-      "g": "Lula e governo",
-      "who": [
-        "Lula",
-        "PT"
-      ],
-      "h": "Reforma ministerial de Lula já reúne onze aliados derrotados na disputa por cargos, diz reportagem",
-      "p": "Segundo o título da TV Sim Brasil, o número vem da reportagem; nenhum nome foi anunciado oficialmente.",
-      "src": "TV Sim Brasil",
-      "u": "https://tvsimbrasil.com.br/brasil/eleicoes-2026/noticia/2026/11/26/reforma-ministerial-lula-reune-aliados-derrotados-disputa",
-      "r": "Perdeu na urna e já está na fila da Esplanada: no PT, derrota também é currículo. Onze candidatos e a promessa de 40 pastas, para ninguém sair do jogo sem crachá."
     }
   ]
 }

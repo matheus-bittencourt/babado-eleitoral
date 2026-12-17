@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T12:22:46-03:00",
-  "updated_label": "15/12/2026, 12h",
+  "updated": "2026-12-16T21:11:51-03:00",
+  "updated_label": "16/12/2026, 21h",
   "result": {
     "lula": 51.79,
     "flavio": 48.21,
@@ -283,6 +283,21 @@
   ],
   "news": [
     {
+      "d": "2026-12-15",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "Eduardo Bolsonaro",
+        "Valdemar Costa Neto",
+        "Rogério Marinho"
+      ],
+      "h": "Flávio e Eduardo deixam a briga pelo comando do PL para depois das eleições no Congresso, dizem aliados",
+      "p": "Segundo a Agência O Globo, na Tribuna do Sertão, o acerto saiu da reunião com Valdemar em Miami; as eleições das Mesas estão previstas para fevereiro de 2027, e a nota do partido não cita a sucessão.",
+      "src": "Tribuna do Sertão",
+      "u": "https://www.tribunadosertao.com.br/poder-e-governo/2026/12/15/1044997-flavio-e-eduardo-decidem-adiar-discussao-sobre-comando-do-pl-para-apos-eleicoes-no-congresso-afirmam-aliados",
+      "r": "Trégua com data marcada: primeiro eles brigam pelo Congresso, depois pelo partido. É a primeira guerra interna com cronograma e senha de atendimento."
+    },
+    {
       "d": "2026-12-14",
       "g": "Flávio e campanha",
       "who": [
@@ -292,9 +307,9 @@
       ],
       "h": "Moraes mantém a ação por calúnia contra Lula, diz que Flávio está foragido e manda a PGR avaliar acordo",
       "p": "Segundo a CNN Brasil e a CartaCapital, a defesa queria suspender o processo e anular a notificação por edital para ser intimada em Miami; o acordo depende da PGR, da concordância dele e de homologação, e a defesa diz que ele quer conhecer os termos. A denúncia ainda não é condenação.",
-      "r": "Pediu para ser intimado em Miami e ouviu que o endereço que vale é o do edital. Em compensação, o interesse em \"conhecer os termos\" do acordo chegou bem mais rápido que o recibo de entrega.",
       "src": "CNN Brasil",
-      "u": "https://www.cnnbrasil.com.br/politica/moraes-nega-pedido-de-flavio-para-suspender-acao-por-calunia-a-lula/"
+      "u": "https://www.cnnbrasil.com.br/politica/moraes-nega-pedido-de-flavio-para-suspender-acao-por-calunia-a-lula/",
+      "r": "Pediu para ser intimado em Miami e ouviu que o endereço que vale é o do edital. Em compensação, o interesse em \"conhecer os termos\" do acordo chegou bem mais rápido que o recibo de entrega."
     },
     {
       "d": "2026-12-14",
@@ -306,9 +321,9 @@
       ],
       "h": "Flávio publica mensagem enigmática em meio ao racha entre aliados de Bolsonaro",
       "p": "Segundo O Antagonista, a publicação veio durante a briga que opõe Eduardo à deputada estadual Ana Campagnolo, que Eduardo quer ver fora do PL.",
-      "r": "Mais um recado sem destinatário: na família, o bolsonarismo funciona por indireta, e quem se der por achado que responda no comentário.",
       "src": "O Antagonista",
-      "u": "https://oantagonista.com.br/brasil/flavio-publica-mensagem-enigmatica-em-meio-a-racha-entre-aliados-de-bolsonaro/"
+      "u": "https://oantagonista.com.br/brasil/flavio-publica-mensagem-enigmatica-em-meio-a-racha-entre-aliados-de-bolsonaro/",
+      "r": "Mais um recado sem destinatário: na família, o bolsonarismo funciona por indireta, e quem se der por achado que responda no comentário."
     },
     {
       "d": "2026-12-13",
@@ -320,9 +335,24 @@
       ],
       "h": "Flávio chama de \"extremamente positiva e produtiva\" a conversa com Valdemar, mas a disputa pelo comando do PL continua",
       "p": "Segundo o Correio Braziliense, depois do encontro em Miami os irmãos Bolsonaro querem o comando da Fundação Álvaro Valle e um partido alinhado ao pai, e Valdemar quer manter o controle da sigla.",
-      "r": "Reunião \"extremamente positiva e produtiva\" que termina com cada lado querendo o controle: no PL, o consenso é que alguém precisa ceder, e que seja o outro.",
       "src": "Correio Braziliense",
-      "u": "https://www.correiobraziliense.com.br/politica/2026/12/7553561-cla-bolsonaro-luta-para-manter-controle-do-pl.html"
+      "u": "https://www.correiobraziliense.com.br/politica/2026/12/7553561-cla-bolsonaro-luta-para-manter-controle-do-pl.html",
+      "r": "Reunião \"extremamente positiva e produtiva\" que termina com cada lado querendo o controle: no PL, o consenso é que alguém precisa ceder, e que seja o outro."
+    },
+    {
+      "d": "2026-12-12",
+      "g": "Flávio e campanha",
+      "who": [
+        "Eduardo Bolsonaro",
+        "Ana Campagnolo",
+        "Valdemar Costa Neto",
+        "Flávio Bolsonaro"
+      ],
+      "h": "Eduardo confirma que pediu a Valdemar a expulsão de Ana Campagnolo do PL",
+      "p": "Segundo O Antagonista, o estopim foi uma publicação dela que contestou uma fala de Flávio sobre a força do bolsonarismo; o pedido passará pelo Conselho de Ética, e a deputada acusa os filhos de Bolsonaro de tentar tirá-la do partido.",
+      "src": "O Antagonista",
+      "u": "https://oantagonista.com.br/brasil/eduardo-bolsonaro-confirma-pedido-de-expulsao-de-ana-campagnolo-do-pl/",
+      "r": "A eleição era contra o PT, mas o mata-mata ficou dentro do PL. Discordou de uma fala sobre a força do bolsonarismo e ganhou uma demonstração prática."
     },
     {
       "d": "2026-12-12",
@@ -333,9 +363,22 @@
       ],
       "h": "Michelle responde a Flávio: \"Continuo cuidando e amando o meu marido. Minha aliança é com ele.\"",
       "p": "Segundo a Gazeta Brasil, a resposta veio num comentário no Instagram, depois de ele dizer que ela \"não é tão jairzista assim\" por não apoiar Rogério Marinho ao Senado.",
-      "r": "Flávio aplicou a prova de jairzismo e Michelle respondeu nos comentários. A reunião de família agora precisa de moderador e botão de denunciar.",
       "src": "Gazeta Brasil",
-      "u": "https://gazetabrasil.com.br/politica/2026/12/12/michelle-bolsonaro-responde-a-flavio-apos-ser-chamada-de-nao-tao-jairzista/"
+      "u": "https://gazetabrasil.com.br/politica/2026/12/12/michelle-bolsonaro-responde-a-flavio-apos-ser-chamada-de-nao-tao-jairzista/",
+      "r": "Flávio aplicou a prova de jairzismo e Michelle respondeu nos comentários. A reunião de família agora precisa de moderador e botão de denunciar."
+    },
+    {
+      "d": "2026-12-12",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "Eduardo Bolsonaro"
+      ],
+      "h": "Financial Times diz que Flávio está isolado e que a família perde influência, segundo a Tribuna do Sertão",
+      "p": "A reportagem da Tribuna do Sertão resume a análise do jornal britânico; a leitura de isolamento é do jornal.",
+      "src": "Tribuna do Sertão",
+      "u": "https://www.tribunadosertao.com.br/politica/2026/12/12/1043178-flavio-bolsonaro-esta-isolado-e-familia-perde-influencia-diz-financial-times",
+      "r": "Isolado, segundo o Financial Times, mas com live, entrevista e nota pública toda semana. Pelo visto o isolamento é de convidado, não de microfone."
     },
     {
       "d": "2026-12-11",
@@ -348,22 +391,9 @@
       ],
       "h": "Flávio pede a Fachin que libere os R$ 79,3 milhões em emendas suspensas por Dino e que o caso seja sorteado de novo",
       "p": "Segundo o Metrópoles, o pedido foi feito na quarta (9); a defesa diz que a petição do deputado Alencar Santana chegou a Dino de forma indevida, e não há decisão de Fachin.",
-      "r": "De Miami, Flávio pede as emendas de volta e um novo sorteio de relator. É a Mega-Sena do Supremo: se o número não agradou, pede para rodar o globo outra vez.",
       "src": "Metrópoles",
-      "u": "https://www.metropoles.com/colunas/grande-angular/flavio-aciona-fachin-para-tentar-desbloquear-r-79-milhoes-em-emendas"
-    },
-    {
-      "d": "2026-12-12",
-      "g": "Flávio e campanha",
-      "who": [
-        "Flávio Bolsonaro",
-        "Eduardo Bolsonaro"
-      ],
-      "h": "Financial Times diz que Flávio está isolado e que a família perde influência, segundo a Tribuna do Sertão",
-      "p": "A reportagem da Tribuna do Sertão resume a análise do jornal britânico; a leitura de isolamento é do jornal.",
-      "r": "Isolado, segundo o Financial Times, mas com live, entrevista e nota pública toda semana. Pelo visto o isolamento é de convidado, não de microfone.",
-      "src": "Tribuna do Sertão",
-      "u": "https://www.tribunadosertao.com.br/politica/2026/12/12/1043178-flavio-bolsonaro-esta-isolado-e-familia-perde-influencia-diz-financial-times"
+      "u": "https://www.metropoles.com/colunas/grande-angular/flavio-aciona-fachin-para-tentar-desbloquear-r-79-milhoes-em-emendas",
+      "r": "De Miami, Flávio pede as emendas de volta e um novo sorteio de relator. É a Mega-Sena do Supremo: se o número não agradou, pede para rodar o globo outra vez."
     },
     {
       "d": "2026-12-11",
@@ -375,9 +405,9 @@
       ],
       "h": "Flávio diz que Michelle \"não é tão jairzista assim\" por não apoiar Rogério Marinho ao Senado",
       "p": "Segundo o Metrópoles, em entrevista a Claudio Dantas ele chamou a posição da madrasta de incoerência e preferiu deixar o pai conduzir a situação; a eleição da Presidência do Senado é em fevereiro de 2027.",
-      "r": "Criou o jairzômetro, e a régua é o voto no Marinho. A direita que prometia unir o país ainda está na fase de medir quem é jairzista o bastante.",
       "src": "Metrópoles",
-      "u": "https://www.metropoles.com/brasil/flavio-critica-michelle-por-nao-apoiar-marinho-nao-e-tao-jairista-assim"
+      "u": "https://www.metropoles.com/brasil/flavio-critica-michelle-por-nao-apoiar-marinho-nao-e-tao-jairista-assim",
+      "r": "Criou o jairzômetro, e a régua é o voto no Marinho. A direita que prometia unir o país ainda está na fase de medir quem é jairzista o bastante."
     },
     {
       "d": "2026-12-11",
@@ -389,9 +419,9 @@
       ],
       "h": "Nos EUA, Flávio e Eduardo pedem a Valdemar o comando da Fundação Álvaro Valle, do PL",
       "p": "Segundo o SBT News, o encontro foi na sexta (11), em meio à crise com Nikolas Ferreira; os irmãos querem mais bolsonaristas nas instâncias do partido, e não há resposta pública de Valdemar sobre o pedido.",
-      "r": "Reunião nos EUA para pedir a fundação de formação política do PL. A primeira matéria do curso deve ser Como Liderar o Partido à Distância.",
       "src": "SBT News",
-      "u": "https://sbtnews.sbt.com.br/noticia/politica/nos-eua-flavio-e-eduardo-pedem-para-comandar-fundacao-do-pl"
+      "u": "https://sbtnews.sbt.com.br/noticia/politica/nos-eua-flavio-e-eduardo-pedem-para-comandar-fundacao-do-pl",
+      "r": "Reunião nos EUA para pedir a fundação de formação política do PL. A primeira matéria do curso deve ser Como Liderar o Partido à Distância."
     },
     {
       "d": "2026-12-11",
@@ -402,9 +432,9 @@
       ],
       "h": "Flávio diz que Valdemar toca o PL de forma \"unipessoal\" e que \"do jeito que está, está ruim\"",
       "p": "Segundo o Agora RN, em entrevista a Augusto Nunes ele disse querer uma conversa franca com o presidente do PL sobre rumos e sucessão do partido, sem querer abrir disputa.",
-      "r": "Quer uma conversa \"muito franca\" com Valdemar, o mesmo que atravessou o continente para tentar trazê-lo de volta. A franqueza vai precisar de bom sinal de internet.",
       "src": "Agora RN",
-      "u": "https://agorarn.com.br/politica/flavio-bolsonaro-critica-comando-valdemar-pl-situacao-esta-ruim/"
+      "u": "https://agorarn.com.br/politica/flavio-bolsonaro-critica-comando-valdemar-pl-situacao-esta-ruim/",
+      "r": "Quer uma conversa \"muito franca\" com Valdemar, o mesmo que atravessou o continente para tentar trazê-lo de volta. A franqueza vai precisar de bom sinal de internet."
     },
     {
       "d": "2026-12-11",
@@ -415,9 +445,9 @@
       ],
       "h": "Flávio descarta voltar ao Brasil e diz que vai liderar a oposição dos EUA: \"quem quiser me seguir, que siga\"",
       "p": "Segundo A Crítica, a fala veio em entrevista a Claudio Dantas, enquanto Valdemar estava nos EUA para convencê-lo a voltar; o resultado da reunião marcada para sexta (11) não foi confirmado.",
-      "r": "Convite para seguir o líder com a ressalva de que o líder não passa por aqui. O \"siga-me\" agora vem com fuso horário.",
       "src": "A Crítica",
-      "u": "https://acritica.net/politica/flavio-descarta-retorno-brasil-valdemar/"
+      "u": "https://acritica.net/politica/flavio-descarta-retorno-brasil-valdemar/",
+      "r": "Convite para seguir o líder com a ressalva de que o líder não passa por aqui. O \"siga-me\" agora vem com fuso horário."
     },
     {
       "d": "2026-12-11",
@@ -428,9 +458,9 @@
       ],
       "h": "Em live, Flávio diz que Moraes autorizou a quebra de sigilo telemático de suas filhas e da esposa; não há confirmação oficial",
       "p": "Segundo o Brasil 247, que relata a fala dele, o caso corre sob sigilo e o advogado diz ter visto uma decisão de acesso, mas ainda sem acesso integral aos autos; Flávio chamou a apuração de perseguição política.",
-      "r": "Falar de um processo sob segredo de justiça numa live com chat aberto é um jeito novo de guardar sigilo: só quem estiver assistindo fica sabendo.",
       "src": "Brasil 247",
-      "u": "https://www.brasil247.com/brasil/flavio-bolsonaro-acusa-moraes-de-ordenar-quebra-de-sigilo-de-suas-filhas/"
+      "u": "https://www.brasil247.com/brasil/flavio-bolsonaro-acusa-moraes-de-ordenar-quebra-de-sigilo-de-suas-filhas/",
+      "r": "Falar de um processo sob segredo de justiça numa live com chat aberto é um jeito novo de guardar sigilo: só quem estiver assistindo fica sabendo."
     },
     {
       "d": "2026-12-10",
@@ -440,9 +470,9 @@
       ],
       "h": "Flávio diz que pretende ficar nos EUA e vê como inviável voltar ao Brasil nas condições atuais",
       "p": "Em entrevista ao site A Investigação, em Washington, ele afirmou ter recebido mais de 2 mil ameaças de morte; o número é informado por ele e não foi verificado.",
-      "r": "\"Condições atuais\" é a expressão preferida de quem não quer marcar data. O calendário de 2027 já pode ser impresso sem esse compromisso.",
       "src": "A Investigação",
-      "u": "https://www.ainvestigacao.com/p/exclusivo-flavio-bolsonaro-descarta"
+      "u": "https://www.ainvestigacao.com/p/exclusivo-flavio-bolsonaro-descarta",
+      "r": "\"Condições atuais\" é a expressão preferida de quem não quer marcar data. O calendário de 2027 já pode ser impresso sem esse compromisso."
     },
     {
       "d": "2026-12-10",
@@ -453,9 +483,9 @@
       ],
       "h": "Nikolas descarta sair do PL e diz que os ataques só param quando ele for \"escravo deles\"",
       "p": "Segundo a Tribuna do Sertão, em entrevista à CNN ele disse que a briga é de um lado só há anos e rejeitou deixar o partido, como Eduardo havia sugerido.",
-      "r": "Ficar num lugar onde, segundo ele, os ataques não vão parar é o espírito de grupo de família: todo mundo reclama e ninguém sai primeiro.",
       "src": "Tribuna do Sertão",
-      "u": "https://www.tribunadosertao.com.br/politica/2026/12/10/1042207-nikolas-reage-a-eduardo-e-diz-que-nao-saira-do-pl-so-vao-parar-quando-eu-for-escravo-deles"
+      "u": "https://www.tribunadosertao.com.br/politica/2026/12/10/1042207-nikolas-reage-a-eduardo-e-diz-que-nao-saira-do-pl-so-vao-parar-quando-eu-for-escravo-deles",
+      "r": "Ficar num lugar onde, segundo ele, os ataques não vão parar é o espírito de grupo de família: todo mundo reclama e ninguém sai primeiro."
     },
     {
       "d": "2026-12-10",
@@ -466,9 +496,9 @@
       ],
       "h": "Flávio recomenda arquivar projeto que criminaliza o domínio territorial por facções e milícias",
       "p": "Segundo O Liberal, com o Estadão Conteúdo, ele argumenta que uma lei de 2026 já trata do tema; o projeto, do senador Rogério Carvalho (PT-SE), ficou mais de 500 dias sem parecer.",
-      "r": "Mais de 500 dias esperando um parecer para ouvir que o assunto já está resolvido. O projeto envelheceu na gaveta e saiu com recomendação de voltar para ela.",
       "src": "O Liberal",
-      "u": "https://www.oliberal.com/politica/flavio-bolsonaro-recomenda-arquivamento-do-projeto-que-pune-milicias-1.1203331"
+      "u": "https://www.oliberal.com/politica/flavio-bolsonaro-recomenda-arquivamento-do-projeto-que-pune-milicias-1.1203331",
+      "r": "Mais de 500 dias esperando um parecer para ouvir que o assunto já está resolvido. O projeto envelheceu na gaveta e saiu com recomendação de voltar para ela."
     },
     {
       "d": "2026-12-09",
@@ -481,9 +511,9 @@
       ],
       "h": "Valdemar defende Nikolas, vai aos EUA e quer convencer Flávio a voltar ao Brasil",
       "p": "Segundo a Gazeta do Povo, o presidente do PL chamou o deputado de \"fenômeno que tem que ser preservado\" e disse que Flávio é \"dono de 60 milhões de votos\".",
-      "r": "Valdemar vai de avião resolver briga que explodiu na internet. Leva na mala um fenômeno para preservar, 60 milhões de votos para lembrar e muita saliva.",
       "src": "Gazeta do Povo",
-      "u": "https://www.gazetadopovo.com.br/republica/valdemar-defende-nikolas-briga-eduardo-cobra-volta-flavio-bolsonaro/"
+      "u": "https://www.gazetadopovo.com.br/republica/valdemar-defende-nikolas-briga-eduardo-cobra-volta-flavio-bolsonaro/",
+      "r": "Valdemar vai de avião resolver briga que explodiu na internet. Leva na mala um fenômeno para preservar, 60 milhões de votos para lembrar e muita saliva."
     },
     {
       "d": "2026-12-09",
@@ -494,9 +524,9 @@
       ],
       "h": "Senado informa a Dino que Flávio não comunicou ausência do país nem pediu licença",
       "p": "Segundo O Tempo, a Casa confirmou a suspensão das 14 emendas, de R$ 79,3 milhões, e informou que ele registrou presença remota em dez sessões entre 28/10 e 2/12.",
-      "r": "Dez presenças pelo sistema remoto e nenhum aviso de viagem nos registros. Para marcar ponto, o aplicativo; para avisar que saiu, pelo visto faltou botão.",
       "src": "O Tempo",
-      "u": "https://www.otempo.com.br/politica/congresso/2026/12/9/senado-informa-a-dino-que-flavio-bolsonaro-nao-comunicou-ausencia-do-pais"
+      "u": "https://www.otempo.com.br/politica/congresso/2026/12/9/senado-informa-a-dino-que-flavio-bolsonaro-nao-comunicou-ausencia-do-pais",
+      "r": "Dez presenças pelo sistema remoto e nenhum aviso de viagem nos registros. Para marcar ponto, o aplicativo; para avisar que saiu, pelo visto faltou botão."
     },
     {
       "d": "2026-12-09",
@@ -508,9 +538,9 @@
       ],
       "h": "TSE julga de sexta (11) a 17/12 pedido de Flávio para multar a UNE por publicação na campanha",
       "p": "Segundo a TV Sim Brasil, o relator, Nunes Marques, mandou remover o post em outubro porque pessoa jurídica não pode fazer propaganda eleitoral na internet.",
-      "r": "A eleição acabou em outubro, mas o post segue em campanha e ainda vai a plenário. O segundo turno do Instagram é sempre em dezembro.",
       "src": "TV Sim Brasil",
-      "u": "https://tvsimbrasil.com.br/brasil/eleicoes-2026/noticia/2026/12/09/tse-julga-acao-flavio-bolsonaro-contra-une-vorcaro"
+      "u": "https://tvsimbrasil.com.br/brasil/eleicoes-2026/noticia/2026/12/09/tse-julga-acao-flavio-bolsonaro-contra-une-vorcaro",
+      "r": "A eleição acabou em outubro, mas o post segue em campanha e ainda vai a plenário. O segundo turno do Instagram é sempre em dezembro."
     },
     {
       "d": "2026-12-07",
@@ -521,9 +551,9 @@
       ],
       "h": "Eduardo diz que Nikolas deveria sair do PL e sobe o tom da briga no partido",
       "p": "Segundo o Estado de Minas, Eduardo escreveu no X que o deputado sairia \"se tivesse dignidade\", depois de Nikolas republicar um vídeo da deputada estadual Ana Campagnolo, criticada pela família.",
-      "r": "A oposição ao governo vai muito bem, obrigado: está ocupadíssima fazendo oposição a si mesma. Começou com um \"boa sorte\" ao ministro e já chegou na porta de saída.",
       "src": "Estado de Minas",
-      "u": "https://www.em.com.br/politica/2026/12/7550691-eduardo-bolsonaro-diz-que-nikolas-deveria-sair-do-pl-se-tivesse-dignidade.html"
+      "u": "https://www.em.com.br/politica/2026/12/7550691-eduardo-bolsonaro-diz-que-nikolas-deveria-sair-do-pl-se-tivesse-dignidade.html",
+      "r": "A oposição ao governo vai muito bem, obrigado: está ocupadíssima fazendo oposição a si mesma. Começou com um \"boa sorte\" ao ministro e já chegou na porta de saída."
     },
     {
       "d": "2026-12-07",
@@ -534,9 +564,9 @@
       ],
       "h": "Valdemar vai a Miami nesta semana para conversar com Eduardo em meio ao racha no PL",
       "p": "Segundo a coluna de Igor Gadelha, no Metrópoles, o encontro ocorre enquanto a ala ideológica critica a cúpula do partido por abrir diálogo com o governo Lula.",
-      "r": "O PL inaugurou a DR internacional. Quando a reunião de pacificação do partido exige passaporte, a paz já está cotada em dólar.",
       "src": "Metrópoles",
-      "u": "https://metropoles.com/colunas/igor-gadelha/valdemar-viaja-aos-eua-para-encontrar-eduardo"
+      "u": "https://metropoles.com/colunas/igor-gadelha/valdemar-viaja-aos-eua-para-encontrar-eduardo",
+      "r": "O PL inaugurou a DR internacional. Quando a reunião de pacificação do partido exige passaporte, a paz já está cotada em dólar."
     },
     {
       "d": "2026-12-07",
@@ -546,9 +576,9 @@
       ],
       "h": "Em \"textão enigmático\", Flávio cobra lealdade e fala em \"traíras\" sem citar nomes",
       "p": "Segundo o Diário do Grande ABC, o texto publicado no domingo (6) critica quem se diz de direita mas rejeita o bolsonarismo; seguidores o associaram a Nikolas Ferreira e a Tarcísio de Freitas.",
-      "r": "Enigma tão difícil que os seguidores resolveram antes do café. Indireta com título de indireta é o equivalente político do status de WhatsApp às três da manhã.",
       "src": "Diário do Grande ABC",
-      "u": "https://www.dgabc.com.br/Noticia/4372795/flavio-bolsonaro-cobra-lealdade-e-critica-afastamento-do-bolsonarismo"
+      "u": "https://www.dgabc.com.br/Noticia/4372795/flavio-bolsonaro-cobra-lealdade-e-critica-afastamento-do-bolsonarismo",
+      "r": "Enigma tão difícil que os seguidores resolveram antes do café. Indireta com título de indireta é o equivalente político do status de WhatsApp às três da manhã."
     },
     {
       "d": "2026-12-05",
@@ -732,6 +762,19 @@
       "d": "2026-11-23",
       "g": "Flávio e campanha",
       "who": [
+        "Flávio Bolsonaro",
+        "Pramila Jayapal"
+      ],
+      "h": "Deputada democrata diz que o Congresso dos EUA vai investigar, a partir de 2027, a entrada de Flávio no país",
+      "p": "Segundo o Diário do RN, que relata entrevista dela ao ICL Notícias, a apuração depende da nova legislatura e ainda não foi formalmente aberta.",
+      "src": "Diário do RN",
+      "u": "https://diariodorn.com.br/com-maioria-no-congresso-democratas-abrirao-inquerito-sobre-flavio-bolsonaro-nos-eua/",
+      "r": "Mudou de país e a agenda de audiências o acompanhou: já tem compromisso marcado para 2027. Oposição internacional também vem com calendário parlamentar."
+    },
+    {
+      "d": "2026-11-23",
+      "g": "Flávio e campanha",
+      "who": [
         "Flávio Bolsonaro"
       ],
       "h": "Em entrevista à Fox News, Flávio diz não ter provas de fraude porque é \"proibido de investigar\" e defende voto impresso",
@@ -752,19 +795,6 @@
       "src": "Blog do BG",
       "u": "https://www.blogdobgpb.com.br/2026/11/23/flavio-bolsonaro-diz-que-problema-bom-da-direita-e-ter-muitos-craques-para-2030/",
       "r": "Muitos craques para 2030, diz quem perdeu o jogo de 2026 e já escala o time da próxima. O banco de reservas agradece a confiança, e o técnico segue em outro fuso."
-    },
-    {
-      "d": "2026-11-23",
-      "g": "Flávio e campanha",
-      "who": [
-        "Flávio Bolsonaro",
-        "Pramila Jayapal"
-      ],
-      "h": "Deputada democrata diz que o Congresso dos EUA vai investigar, a partir de 2027, a entrada de Flávio no país",
-      "p": "Segundo o Diário do RN, que relata entrevista dela ao ICL Notícias, a apuração depende da nova legislatura e ainda não foi formalmente aberta.",
-      "src": "Diário do RN",
-      "u": "https://diariodorn.com.br/com-maioria-no-congresso-democratas-abrirao-inquerito-sobre-flavio-bolsonaro-nos-eua/",
-      "r": "Mudou de país e a agenda de audiências o acompanhou: já tem compromisso marcado para 2027. Oposição internacional também vem com calendário parlamentar."
     },
     {
       "d": "2026-11-22",
@@ -792,33 +822,6 @@
       "src": "Estado de Minas",
       "u": "https://www.em.com.br/politica/2026/11/7541832-stf-moraes-vota-para-manter-passaporte-de-flavio-bolsonaro-retido.html",
       "r": "O plenário é virtual, o senador vota por aplicativo e o passaporte está cancelado: a política brasileira finalmente aderiu ao home office."
-    },
-    {
-      "d": "2026-11-19",
-      "g": "Flávio e campanha",
-      "who": [
-        "Flávio Bolsonaro",
-        "Eduardo Bolsonaro"
-      ],
-      "h": "Audiência de Flávio nas redes diminuiu e aproxima a trajetória dele da de Eduardo nos EUA, diz reportagem",
-      "p": "Segundo a TV Sim Brasil, o alcance das publicações de Flávio caiu desde a chegada à Flórida; a leitura sobre a comparação com Eduardo é da reportagem.",
-      "src": "TV Sim Brasil",
-      "u": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/11/19/audiencia-flavio-bolsonaro-minguou-aproxima-rota-eduardo-eua",
-      "r": "Mudou de país, mudou de público: lá fora o povo some do feed e só sobra o irmão. Na política de influenciador, o algoritmo também não reconhece mandato."
-    },
-    {
-      "d": "2026-11-19",
-      "g": "Flávio e campanha",
-      "who": [
-        "Nikolas Ferreira",
-        "Hugo Motta",
-        "Valdemar Costa Neto"
-      ],
-      "h": "Aliados de Nikolas dizem não acreditar que ele vá deixar o PL e veem a ameaça como pressão interna",
-      "p": "Segundo o NC News, a ameaça de sair do partido caso o PL apoie a reeleição de Hugo Motta é lida por aliados como estratégia de pressão; a decisão da bancada ainda não saiu.",
-      "src": "NC News",
-      "u": "https://ncnews.com.br/2026/11/19/aliados-nikolas-ferreira-nao-acreditam-saida-pl-hugo-motta/",
-      "r": "Aliados dizem que a ameaça de Nikolas é só pressão. Ameaçar sair do partido e ninguém acreditar é o equivalente político de gritar \"eu vou embora\" e ficar parado na porta."
     }
   ]
 }
