@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-18T18:53:07-03:00",
- "updated_label": "18/12/2026, 18h",
+ "updated": "2026-12-19T10:04:45-03:00",
+ "updated_label": "19/12/2026, 10h",
  "news": [
+  {
+   "d": "2026-12-18",
+   "g": "TV e cinema",
+   "who": [
+    "Wagner Moura",
+    "Angélica",
+    "Camila Pitanga",
+    "Taís Araujo",
+    "Paula Lavigne",
+    "Marina Silva",
+    "Lula"
+   ],
+   "h": "Artistas que fizeram campanha por Lula gravam vídeos para pedir a volta de Marina Silva ao Meio Ambiente",
+   "p": "Segundo o Estado de Minas, a iniciativa tem articulação de Paula Lavigne e Alessandra Orofino; o PT enviou a Lula documento em que pede o comando da pasta, e Marina diz que a decisão é só de Lula.",
+   "r": "Votaram, fizeram campanha e agora cobram em vídeo, com a delicadeza de quem entrega o convite de casamento já com a lista de presentes. O PT também quer o ministério, e o presidente tem dois grupos de cobradores e uma só cadeira.",
+   "src": "Estado de Minas",
+   "u": "https://www.em.com.br/politica/2026/12/7556564-artistas-se-unem-em-campanha-por-marina-silva-no-comando-do-meio-ambiente.html"
+  },
   {
    "d": "2026-12-18",
    "g": "Lula e governo",
@@ -539,21 +557,6 @@
    "src": "O Tempo",
    "u": "https://www.otempo.com.br/politica/governo/2026/12/2/lula-adia-indicacao-de-substituto-de-barroso-no-stf-para-2027",
    "r": "A cadeira vai passar o réveillon vazia. Ficou para 2027, esse ano mágico em que Brasília promete resolver tudo."
-  },
-  {
-   "d": "2026-12-01",
-   "g": "Lula e governo",
-   "who": [
-    "Lula",
-    "Valdemar Costa Neto",
-    "Edinho Silva",
-    "PT"
-   ],
-   "h": "PT resiste a remarcar o encontro de Lula com Valdemar depois do embate sobre anistia",
-   "p": "Segundo o Metrópoles, Valdemar quer discutir anistia aos presos do 8 de Janeiro, pauta que o PT considera \"inegociável\"; o presidente do PL cancelou a reunião e diz que o partido segue na oposição.",
-   "src": "Metrópoles",
-   "u": "https://www.metropoles.com/brasil/pt-resiste-a-reuniao-de-lula-e-valdemar-apos-embate-sobre-anistia",
-   "r": "Um quer conversar, o outro não quer remarcar e todo mundo jura firmeza. É o café mais comentado que ninguém tomou."
   }
  ]
 }
