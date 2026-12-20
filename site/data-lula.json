@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-19T10:04:45-03:00",
- "updated_label": "19/12/2026, 10h",
+ "updated": "2026-12-20T10:02:47-03:00",
+ "updated_label": "20/12/2026, 10h",
  "news": [
+  {
+   "d": "2026-12-18",
+   "g": "Lula e governo",
+   "who": [
+    "Lula",
+    "Luiz Carlos Trabuco"
+   ],
+   "h": "Ao lado de Trabuco, Lula diz que ninguém pode gastar mais do que ganha e defende o ajuste fiscal",
+   "p": "Segundo o ND Mais, na ExpoCatadores, em São Paulo, ele negou estar fazendo cortes e disse que, se errar na conta, quem paga é o povo; Trabuco deve assumir a Fazenda em janeiro.",
+   "r": "Metalúrgico e banqueiro na mesma frase: o governo ganhou slogan de dupla sertaneja, e agora o PT precisa decorar a segunda voz.",
+   "src": "ND Mais",
+   "u": "https://ndmais.com.br/politica/lula-reage-criticas-por-escolha-de-trabuco/"
+  },
   {
    "d": "2026-12-18",
    "g": "TV e cinema",
@@ -544,19 +557,6 @@
    "src": "Forbes Brasil",
    "u": "https://forbes.com.br/geral/2026/12/lula-diz-que-deve-anunciar-novos-ministros-na-proxima-semana/",
    "r": "Começa semana que vem e vai demorar: Lula entregou o anúncio e o aviso de atraso no mesmo pacote. Cotado que espere sentado."
-  },
-  {
-   "d": "2026-12-02",
-   "g": "Lula e governo",
-   "who": [
-    "Lula",
-    "Davi Alcolumbre"
-   ],
-   "h": "Lula deixa para 2027 a indicação do substituto de Barroso no STF, depois de reunião com Alcolumbre",
-   "p": "Segundo O Tempo e o Metrópoles, Alcolumbre disse que sugeriu o adiamento pelo pouco tempo até o recesso de 23 de dezembro, e que Lula aceitou.",
-   "src": "O Tempo",
-   "u": "https://www.otempo.com.br/politica/governo/2026/12/2/lula-adia-indicacao-de-substituto-de-barroso-no-stf-para-2027",
-   "r": "A cadeira vai passar o réveillon vazia. Ficou para 2027, esse ano mágico em que Brasília promete resolver tudo."
   }
  ]
 }

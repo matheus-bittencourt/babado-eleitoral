@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T10:04:45-03:00",
- "updated_label": "19/12/2026, 10h",
+ "updated": "2026-12-20T10:02:47-03:00",
+ "updated_label": "20/12/2026, 10h",
  "result": {
   "lula": 51.79,
   "flavio": 48.21,
@@ -290,6 +290,18 @@
   }
  ],
  "news": [
+  {
+   "d": "2026-12-20",
+   "g": "Flávio e campanha",
+   "who": [
+    "Flávio Bolsonaro"
+   ],
+   "h": "Flávio recebe ao menos R$ 31 mil em Super Chat nas lives feitas nos EUA",
+   "p": "Segundo a TV Sim Brasil, o valor soma seis lives desde que ele foi para os EUA; parte das doações veio com mensagens que contestam o resultado da eleição.",
+   "r": "Oposição de longe com receita de Super Chat: seis lives, R$ 31 mil e a convicção de que o resultado ainda merece mais um episódio.",
+   "src": "TV Sim Brasil",
+   "u": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/20/flavio-bolsonaro-recebe-31-mil-super-chat-eua"
+  },
   {
    "d": "2026-12-18",
    "g": "Flávio e campanha",
@@ -825,20 +837,6 @@
    "src": "O Tempo",
    "u": "https://www.otempo.com.br/politica/congresso/2026/11/28/flavio-bolsonaro-acusa-dino-de-perseguicao-e-reage-a-suspensao-de-r-79-3-milhoes-em-emendas",
    "r": "Reclamou de \"malandragem jurídica\" e prometeu bater na porta de Fachin: emenda enviada de Miami, queixa enviada de Miami. O gabinete a distância já tem até serviço de atendimento ao recurso."
-  },
-  {
-   "d": "2026-11-27",
-   "g": "Flávio e campanha",
-   "who": [
-    "Flávio Bolsonaro",
-    "Flávio Dino",
-    "Alencar Santana"
-   ],
-   "h": "Dino suspende R$ 79,3 milhões em emendas de Flávio ao Orçamento de 2027 e cobra explicações do Senado",
-   "p": "Segundo O Tempo e o Metrópoles, a decisão atendeu em parte a um pedido do deputado Alencar Santana e se refere a 14 emendas apresentadas enquanto Flávio estava nos EUA; o Senado tem cinco dias para explicar como ele exerce o mandato fora do país.",
-   "src": "O Tempo",
-   "u": "https://www.otempo.com.br/politica/judiciario/2026/11/27/dino-bloqueia-indicacao-de-emendas-de-flavio-bolsonaro-ao-orcamento-de-2027",
-   "r": "Mandou 14 emendas direto de Miami e agora o Orçamento de 2027 pede o comprovante de residência. Gabinete a distância funciona até a hora em que alguém pergunta onde fica o gabinete."
   }
  ]
 }
