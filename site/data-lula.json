@@ -1,562 +1,562 @@
 {
- "updated": "2026-12-20T10:02:47-03:00",
- "updated_label": "20/12/2026, 10h",
- "news": [
-  {
-   "d": "2026-12-18",
-   "g": "Lula e governo",
-   "who": [
-    "Lula",
-    "Luiz Carlos Trabuco"
-   ],
-   "h": "Ao lado de Trabuco, Lula diz que ninguém pode gastar mais do que ganha e defende o ajuste fiscal",
-   "p": "Segundo o ND Mais, na ExpoCatadores, em São Paulo, ele negou estar fazendo cortes e disse que, se errar na conta, quem paga é o povo; Trabuco deve assumir a Fazenda em janeiro.",
-   "r": "Metalúrgico e banqueiro na mesma frase: o governo ganhou slogan de dupla sertaneja, e agora o PT precisa decorar a segunda voz.",
-   "src": "ND Mais",
-   "u": "https://ndmais.com.br/politica/lula-reage-criticas-por-escolha-de-trabuco/"
-  },
-  {
-   "d": "2026-12-18",
-   "g": "TV e cinema",
-   "who": [
-    "Wagner Moura",
-    "Angélica",
-    "Camila Pitanga",
-    "Taís Araujo",
-    "Paula Lavigne",
-    "Marina Silva",
-    "Lula"
-   ],
-   "h": "Artistas que fizeram campanha por Lula gravam vídeos para pedir a volta de Marina Silva ao Meio Ambiente",
-   "p": "Segundo o Estado de Minas, a iniciativa tem articulação de Paula Lavigne e Alessandra Orofino; o PT enviou a Lula documento em que pede o comando da pasta, e Marina diz que a decisão é só de Lula.",
-   "r": "Votaram, fizeram campanha e agora cobram em vídeo, com a delicadeza de quem entrega o convite de casamento já com a lista de presentes. O PT também quer o ministério, e o presidente tem dois grupos de cobradores e uma só cadeira.",
-   "src": "Estado de Minas",
-   "u": "https://www.em.com.br/politica/2026/12/7556564-artistas-se-unem-em-campanha-por-marina-silva-no-comando-do-meio-ambiente.html"
-  },
-  {
-   "d": "2026-12-18",
-   "g": "Lula e governo",
-   "who": [
-    "Lula",
-    "Alexandre Padilha",
-    "Luiz Carlos Trabuco",
-    "Márcio Elias Rosa"
-   ],
-   "h": "Lula mantém Padilha na Saúde, confirma Trabuco na Fazenda e diz ter 99% da equipe fechada",
-   "p": "Segundo O Povo, a reportagem também cita o aliado de Alckmin escolhido para a Defesa; o percentual é declaração do presidente.",
-   "r": "Noventa e nove por cento do ministério fechado. O 1% que falta deve ser aquele que o Centrão quer e ninguém quer ceder.",
-   "src": "O Povo",
-   "u": "https://mais.opovo.com.br/jornal/politica/2026/12/18/lula-confirma-aliado-de-alckmin-na-defesa-e-mantem-petista-na-saude.html"
-  },
-  {
-   "d": "2026-12-17",
-   "g": "Lula e governo",
-   "who": [
-    "Lula",
-    "Márcio Elias Rosa",
-    "José Múcio",
-    "Geraldo Alckmin"
-   ],
-   "h": "Lula confirma Márcio Elias Rosa, aliado de Alckmin, como ministro da Defesa a partir de janeiro",
-   "p": "Segundo o InfoMoney, ele comanda hoje o MDIC e substituirá José Múcio, que já havia comunicado a saída; é o terceiro nome confirmado para o próximo governo.",
-   "r": "Três ministros confirmados em quase dois meses. Lula está montando o governo como série de streaming: um episódio por vez, pra ninguém cancelar a assinatura.",
-   "src": "InfoMoney",
-   "u": "https://www.infomoney.com.br/politica/lula-confirma-marcio-elias-rosa-como-novo-ministro-da-defesa/"
-  },
-  {
-   "d": "2026-12-16",
-   "g": "Lula e governo",
-   "who": [
-    "Lula",
-    "Donald Trump"
-   ],
-   "h": "Brasil é o único a não endossar a declaração do G20 de Miami, e Lula confronta Trump na pauta climática",
-   "p": "Segundo o Washington Post, Lula rejeitou o texto da cúpula presidida por Trump, criticado por deixar de lado a crise do clima.",
-   "r": "Foi até Miami pra não assinar. É a versão diplomática de ir à festa só pra dizer na porta que a festa está péssima.",
-   "src": "The Washington Post",
-   "u": "https://www.washingtonpost.com/world/2026/12/16/brazil-rejects-g-20-declaration-lula-confronts-trump-climate-policy/"
-  },
-  {
-   "d": "2026-12-16",
-   "g": "Lula e governo",
-   "who": [
-    "Lula",
-    "Congresso",
-    "Eduardo Braga"
-   ],
-   "h": "Congresso marca para quinta (17) a votação do Orçamento de 2027 e de 36 vetos de Lula",
-   "p": "Segundo a TV Sim Brasil, a sessão conjunta é às 12h, inclui a LDO e vetos a reajustes de servidores do Judiciário, do Senado, do TCU e do MPU.",
-   "r": "Orçamento de quase R$ 7,5 trilhões, LDO e 36 vetos no mesmo dia. É o amigo secreto de Brasília: todo mundo chega com lista e o governo torce para não tirar o Congresso.",
-   "src": "TV Sim Brasil",
-   "u": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/16/congresso-vota-orcamento-2027-36-vetos-servidores-quinta"
-  },
-  {
-   "d": "2026-12-15",
-   "g": "Lula e governo",
-   "who": [
-    "Lula",
-    "Xi Jinping"
-   ],
-   "h": "Lula e Xi conversam por cerca de 30 minutos no G20 em Miami, sem anúncio de novos acordos",
-   "p": "Segundo a IstoÉ, os temas incluíram comércio, minerais críticos, inteligência artificial e saúde, e Lula disse que pretende ir à cúpula do Brics na China em 2027.",
-   "r": "Meia hora, minerais, IA, saúde e nenhum acordo novo. Foi a versão presidencial do \"vamos marcar alguma coisa\", já com o \"te vejo em 2027\" incluído.",
-   "src": "IstoÉ",
-   "u": "https://istoe.com.br/lula-xi-jinping-comercio-tecnologia-g20-miami"
-  },
-  {
-   "d": "2026-12-14",
-   "g": "Lula e governo",
-   "who": [
-    "Lula",
-    "Neto Carletto"
-   ],
-   "h": "Comissão de Orçamento corta em R$ 6,9 bilhões o ganho que a Fazenda esperava do ajuste fiscal",
-   "p": "Segundo o Metrópoles, a previsão com o pacote caiu de R$ 22 bilhões para R$ 15,1 bilhões em 2027, por mudanças do Congresso e estimativas mais conservadoras do relator de receitas.",
-   "r": "A Fazenda pediu R$ 22 bilhões e o Congresso respondeu com a versão da Shopee. O ajuste fiscal entrou no provador e saiu dois números menor.",
-   "src": "Metrópoles",
-   "u": "https://www.metropoles.com/brasil/orcamento-2027-comissao-reduz-previsao-de-ganhos-com-ajuste-fiscal-de-lula"
-  },
-  {
-   "d": "2026-12-13",
-   "g": "Música",
-   "who": [
-    "Zeca Pagodinho",
-    "Jão",
-    "Daniela Mercury",
-    "Roger Waters",
-    "Janja"
-   ],
-   "h": "Festa da posse de Lula chega a 38 atrações, com Zeca Pagodinho, Jão, Daniela Mercury e Roger Waters",
-   "p": "Segundo o Só Notícia Boa, a lista foi divulgada por Janja e ampliada pelo governo; os shows serão gratuitos, na Esplanada, em 5 de janeiro.",
-   "r": "Trinta e oito atrações e só três ministros confirmados. As prioridades do quarto mandato já têm line-up.",
-   "src": "Só Notícia Boa",
-   "u": "https://www.sonoticiaboa.com.br/2026/12/13/posse-de-lula-2027-shows-artistas-confirmados"
-  },
-  {
-   "d": "2026-12-13",
-   "g": "Lula e governo",
-   "who": [
-    "Lula",
-    "Geraldo Alckmin",
-    "Xi Jinping",
-    "Claudia Sheinbaum",
-    "Mark Carney"
-   ],
-   "h": "Lula chega a Miami para o G20 e Alckmin assume a Presidência; agenda tem Xi, Sheinbaum e Carney",
-   "p": "Segundo o Terra e a CNN Brasil, a cúpula é no Trump National Doral, na segunda (14) e na terça (15); Lula escreveu que Alckmin assume até o retorno.",
-   "r": "Lula pousa em Miami para conversar com Xi, Sheinbaum e Carney no quintal de Trump, e Alckmin segura a cadeira em Brasília. Multilateralismo raiz: muita reunião, e o anfitrião fica de fora da lista.",
-   "src": "Terra",
-   "u": "https://www.terra.com.br/noticias/brasil/politica/lula-chega-a-miami-para-cupula-do-g20-e-reunioes-com-xi-carney-e-sheinbaum,3d594909b0da7e52eb043c75fa3e4d3b44pxk7e8.html"
-  },
-  {
-   "d": "2026-12-13",
-   "g": "Lula e governo",
-   "who": [
-    "Lula",
-    "Donald Trump"
-   ],
-   "h": "Governo divulga documento com críticas à condução dos EUA na presidência do G20 e Lula desembarca em Miami",
-   "p": "Segundo o TMC, o texto foi divulgado no sábado (12), um dia antes da chegada de Lula à cúpula organizada pelos americanos.",
-   "r": "Aceitou o convite, atravessou o continente e levou na mala o relatório de avaliação do anfitrião. Educação diplomática: chega, cumprimenta e já entrega o boletim.",
-   "src": "TMC",
-   "u": "https://tmc.com.br/politica/lula-desembarca-em-miami-para-cupula-do-g20-em-meio-a-criticas-aos-eua/"
-  },
-  {
-   "d": "2026-12-13",
-   "g": "Lula e governo",
-   "who": [
-    "Lula",
-    "Xi Jinping",
-    "Donald Trump"
-   ],
-   "h": "Lula viaja neste domingo (13) a Miami para o G20, com reunião prevista com Xi Jinping e nenhuma formalizada com Trump",
-   "p": "Segundo o Times Brasil, a cúpula é na segunda (14) e na terça (15), há um encontro marcado com Sheinbaum e Carney e a volta está prevista para a madrugada de quarta (16).",
-   "r": "O G20 caiu logo na cidade onde mora o adversário. Miami vai precisar de rodízio: um dia para o presidente, outro para o \"presidente eleito\" por conta própria.",
-   "src": "Times Brasil",
-   "u": "https://timesbrasil.com.br/brasil/lula-viaja-aos-eua-para-cupula-do-g20-e-preve-reunioes-com-china-mexico-e-canada/"
-  },
-  {
-   "d": "2026-12-12",
-   "g": "Lula e governo",
-   "who": [
-    "Lula",
-    "André Janones"
-   ],
-   "h": "Lula adia o anúncio dos ministros para depois do G20",
-   "p": "Segundo O Povo, com a Agência Estado, ele disse na live de sábado (12) que alguns nomes já estão certos e outros ainda precisam ser discutidos.",
-   "r": "A live prometia um ministério e entregou um \"semana que vem\". O Centrão separou o sábado inteiro para assistir a um trailer.",
-   "src": "O Povo",
-   "u": "https://www.opovo.com.br/noticias/politica/2026/12/12/lula-adia-anuncio-de-ministros-para-depois-da-viagem-ao-g-20.html"
-  },
-  {
-   "d": "2026-12-12",
-   "g": "Lula e governo",
-   "who": [
-    "Lula"
-   ],
-   "h": "Lula promete afastar de imediato ministro denunciado por corrupção e anuncia projeto contra supersalários",
-   "p": "Segundo a Agenda do Poder, ele disse que a regra vale para nomes de qualquer partido e que os ministros serão anunciados depois da viagem aos EUA.",
-   "r": "O governo novo ainda nem divulgou o elenco e já publicou o regulamento de eliminação. Agora é ver quem lê até o fim antes de assinar.",
-   "src": "Agenda do Poder",
-   "u": "https://agendadopoder.com.br/lula-promete-tolerancia-zero-a-corrupcao-e-afastamento-imediato-de-ministros-denunciados/"
-  },
-  {
-   "d": "2026-12-12",
-   "g": "Lula e governo",
-   "who": [
-    "Lula",
-    "Isnaldo Bulhões",
-    "Gilberto Kassab",
-    "MDB"
-   ],
-   "h": "Lula acerta Bulhões (MDB) para a articulação política e avança com o Centrão, apura a Jovem Pan",
-   "p": "Kassab aparece entre os nomes já escolhidos, para Cidades; não há anúncio oficial. Na live, Lula avisou aos partidos: \"se não vai entregar não participa\".",
-   "r": "\"Se não vai entregar não participa\", avisou Lula. O Centrão ouviu \"entregar\" e já quis saber o endereço e o número de pastas.",
-   "src": "Jovem Pan",
-   "u": "https://jovempan.com.br/politica/apos-acerto-com-kassab-lula-fecha-com-bulhoes-para-a-sri-e-avanca-nas-negociacoes-com-o-centrao/"
-  },
-  {
-   "d": "2026-12-12",
-   "g": "Música",
-   "who": [
-    "Janja",
-    "Lula"
-   ],
-   "h": "Janja diz que artistas não cobrarão cachê na posse e brinca que Lula pagaria o show com o cartão de crédito",
-   "p": "Segundo o ND Mais, na live de sábado (12) ela disse esperar 500 mil pessoas na Esplanada; a estrutura terá cooperação entre o Ministério da Cultura e o governo do DF.",
-   "r": "Show sem cachê e conta imaginária no cartão do presidente: o quarto mandato já estreou o parcelamento sem juros. A Fazenda que confira a fatura.",
-   "src": "ND Mais",
-   "u": "https://ndmais.com.br/politica/lula-pergunta-janja-como-vai-pagar-show-posse-cartao-credito/"
-  },
-  {
-   "d": "2026-12-12",
-   "g": "Lula e governo",
-   "who": [
-    "Lula",
-    "André Janones",
-    "Gilberto Kassab"
-   ],
-   "h": "Lula faz live com Janones neste sábado (12) para anunciar cerca de dez ministros, dizem reportagens",
-   "p": "Segundo A Crítica, o MDB deve ficar com a articulação política e Kassab com Cidades; outros relatos citam Camilo Santana na Casa Civil e Rui Costa em Minas e Energia, e os nomes não estavam oficializados na publicação.",
-   "r": "Dez ministros numa transmissão só, num sábado de manhã. O Centrão, que esperava de sininho ligado, agora precisa de internet boa.",
-   "src": "A Crítica",
-   "u": "https://acritica.net/nacional/lula-anuncia-ministros-sabado-12-mdb-sri-kassab-cidades/"
-  },
-  {
-   "d": "2026-12-11",
-   "g": "Lula e governo",
-   "who": [
-    "Lula",
-    "Centrão"
-   ],
-   "h": "Lula negocia até 11 ministérios com cinco partidos do Centrão, e só dois nomes estão confirmados",
-   "p": "Segundo a Transmissão Política, Trabuco (Fazenda) e Alckmin (Segurança Pública) estão anunciados; os PT seriam anunciados no sábado (12) e os de partidos aliados depois da volta do G20, em Miami, e a lista é de bastidores.",
-   "r": "Dois ministros anunciados e 28 na fila: o governo mais disputado do país ainda está na fase em que todo mundo \"deve\" ser ministro. Lula tem a caneta e o Centrão, a agenda.",
-   "src": "Transmissão Política",
-   "u": "https://transmissaopolitica.com.br/politica-nacional/2026/12/11/ministros-quarto-governo-lula-2027/"
-  },
-  {
-   "d": "2026-12-10",
-   "g": "Lula e governo",
-   "who": [
-    "Lula",
-    "Geraldo Alckmin",
-    "TSE"
-   ],
-   "h": "TSE diploma Lula e Alckmin, e o presidente chama a vitória de \"revolução democrática\"",
-   "p": "Segundo a Agência Brasil, a cerimônia de quinta (10) habilita a chapa a tomar posse em 5 de janeiro; Lula falou de improviso e relembrou a própria trajetória.",
-   "r": "Quarto diploma e discurso de improviso. Quem já fez isso três vezes não precisa de cola; quem assiste é que precisa de cadeira confortável.",
-   "src": "Agência Brasil",
-   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-alckmin-sao-diplomados-para-novo-mandato-presidencial"
-  },
-  {
-   "d": "2026-12-10",
-   "g": "Lula e governo",
-   "who": [
-    "Lula",
-    "Congresso"
-   ],
-   "h": "Na diplomação, Lula fala em proposta sobre supersalários e critica os fundos eleitoral e partidário",
-   "p": "Segundo o A Notícia do Vale, ele defendeu também as reformas política e do Judiciário.",
-   "r": "Supersalário, fundo de partido e duas reformas no mesmo discurso. O Congresso vai receber o pacote com o carinho reservado a boleto.",
-   "src": "A Notícia do Vale",
-   "u": "https://anoticiadovale.com/2026/12/10/em-ato-de-diplomacao-lula-da-recado-sobre-reformas-e-supersalarios/"
-  },
-  {
-   "d": "2026-12-10",
-   "g": "Lula e governo",
-   "who": [
-    "Lula",
-    "Eduardo Braga"
-   ],
-   "h": "Governo pede reforço de R$ 26,7 bilhões no Orçamento de 2027, com R$ 16,7 bilhões para o Bolsa Família",
-   "p": "Segundo a TV Sim Brasil, o piso do benefício vai de R$ 600 para R$ 691; o relator, senador Eduardo Braga, decide se acata o pedido e espera votar o texto até 17/12.",
-   "r": "O quarto mandato nem começou e já está pedindo aumento de limite. O relator ganhou de fim de ano o papel de gerente do banco.",
-   "src": "TV Sim Brasil",
-   "u": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/10/governo-pede-reforco-orcamento-2027-bolsa-familia"
-  },
-  {
-   "d": "2026-12-09",
-   "g": "Lula e governo",
-   "who": [
-    "Janja"
-   ],
-   "h": "Janja busca montadoras para ajudar a financiar a festa da posse de Lula",
-   "p": "Segundo a Tribuna do Sertão, a ideia é levantar recursos privados para o evento de 5 de janeiro; o valor não foi divulgado.",
-   "r": "Posse com apoio de montadora: só falta sortear um carro popular no intervalo entre o show e o discurso.",
-   "src": "Tribuna do Sertão",
-   "u": "https://www.tribunadosertao.com.br/poder-e-governo/2026/12/09/1040812-janja-busca-montadoras-para-financiar-festa-de-posse-de-lula"
-  },
-  {
-   "d": "2026-12-09",
-   "g": "Lula e governo",
-   "who": [
-    "Lula",
-    "Camilo Santana",
-    "Isnaldo Bulhões Jr."
-   ],
-   "h": "Lula prepara live no sábado (12) para anunciar até dez ministros, a maioria do PT",
-   "p": "Segundo a Agência O Globo, na Tribuna do Sertão, Camilo Santana é dado como certo na Casa Civil e o MDB deve ficar com a articulação política; os nomes não foram confirmados.",
-   "r": "Até dez ministros numa live só, com a maioria da casa. Os aliados vão assistir contando quantas cadeiras sobraram.",
-   "src": "Tribuna do Sertão",
-   "u": "https://www.tribunadosertao.com.br/poder-e-governo/2026/12/09/1041163-lula-vai-anunciar-novos-ministros-do-pt-em-live-no-sabado"
-  },
-  {
-   "d": "2026-12-09",
-   "g": "Lula e governo",
-   "who": [
-    "Janja",
-    "Geraldo Alckmin",
-    "Lula"
-   ],
-   "h": "Em evento sem Lula, Janja cobra mulheres no STF, e Alckmin lê o discurso do presidente",
-   "p": "Segundo O Tempo, Lula era esperado nos 300 dias do pacto contra o feminicídio, no Planalto, e a Presidência não explicou a ausência.",
-   "r": "Pedido de mulher no Supremo feito justamente no evento a que o dono da caneta faltou. Pelo menos o discurso dele compareceu.",
-   "src": "O Tempo",
-   "u": "https://www.otempo.com.br/politica/governo/2026/12/9/em-evento-sem-lula-janja-endossa-pressao-por-indicacao-de-mulher-ao-stf"
-  },
-  {
-   "d": "2026-12-09",
-   "g": "Música",
-   "who": [
-    "Roger Waters",
-    "Daniela Mercury",
-    "Jão",
-    "Liniker"
-   ],
-   "h": "Artistas vão cantar sem cachê na posse de Lula, e a Embratur busca patrocínio privado para os custos",
-   "p": "Segundo o BPMoney, o governo informou que nenhum artista receberá cachê no evento de 5 de janeiro; a chamada a empresas deve cobrir despesas como logística.",
-   "r": "Cachê zero, mas logística não aceita amor à democracia como pagamento. Está aberta a temporada de caça ao patrocinador.",
-   "src": "BPMoney",
-   "u": "https://bpmoney.com.br/politica/governo/artistas-nao-recebem-cache-shows-posse-lula-patrocinio-embratur/"
-  },
-  {
-   "d": "2026-12-07",
-   "g": "Lula e governo",
-   "who": [
-    "Lula",
-    "Luiz Carlos Trabuco",
-    "Dario Durigan",
-    "Bruno Moretti"
-   ],
-   "h": "Lula reúne Trabuco e a equipe econômica antes do anúncio da nova etapa do ajuste fiscal",
-   "p": "Segundo a Agência O Globo, na Tribuna do Sertão, estavam em estudo alta de tributo sobre bancos, imposto mínimo para grandes produtores rurais e um freio nos gastos se a dívida subir.",
-   "r": "A eleição acabou e a calculadora saiu da gaveta. Mal passou a festa e já tem reunião para explicar quem paga o buffet.",
-   "src": "Tribuna do Sertão",
-   "u": "https://tribunadosertao.com.br/poder-e-governo/2026/12/07/1038696-lula-se-reune-com-trabuco-e-equipe-economica-para-discutir-nova-etapa-do-pacote-fiscal"
-  },
-  {
-   "d": "2026-12-07",
-   "g": "Lula e governo",
-   "who": [
-    "Lula",
-    "Emmanuel Macron",
-    "Donald Trump"
-   ],
-   "h": "Lula chama de \"asneira\" a fala de Macron sobre a carne brasileira e critica coalizão militar de Trump",
-   "p": "Segundo o Jornal Opinião, com base na IstoÉ Dinheiro, as falas foram na live de domingo (6), em que ele também disse que Trump quer ser \"imperador do mundo\".",
-   "r": "Numa live só, Lula atendeu a França e os Estados Unidos. O Itamaraty agora acompanha o domingo do presidente de capacete.",
-   "src": "Jornal Opinião",
-   "u": "https://jornalopiniao.net/lula-critica-paises-da-america-latina-e-rebate-macron-sobre-carne/"
-  },
-  {
-   "d": "2026-12-07",
-   "g": "Música",
-   "who": [
-    "PT",
-    "Daniela Mercury",
-    "Roger Waters",
-    "BaianaSystem",
-    "Fresno"
-   ],
-   "h": "PT lança o slogan \"Lula tetra, eu fui\" e divulga atrações da festa da posse",
-   "p": "Segundo o GCMais, a lista para 5 de janeiro inclui Roger Waters, Daniela Mercury, Chico César, Igor Kannário, Fresno e BaianaSystem.",
-   "r": "O slogan já vem no passado, para quem quiser a camiseta antes do show. É a primeira posse com cara de line-up de festival e pulseirinha imaginária.",
-   "src": "GCMais",
-   "u": "https://gcmais.com.br/noticias/2026/12/07/lula-tetra-eu-fui-pt-divulga-slogan-e-shows-da-posse-em-brasilia"
-  },
-  {
-   "d": "2026-12-07",
-   "g": "Lula e governo",
-   "who": [
-    "Lula",
-    "Geraldo Alckmin",
-    "TSE"
-   ],
-   "h": "TSE marca para quinta (10) a diplomação de Lula e Alckmin",
-   "p": "Segundo A Crítica, a sessão solene será às 17h, em Brasília; o presidente disse que no domingo (13) viaja aos EUA para o G20.",
-   "r": "Vem aí o diploma de número quatro. Já dá para montar uma parede, e a oposição ainda discutindo quem segue quem no Instagram.",
-   "src": "A Crítica",
-   "u": "https://acritica.net/politica/agenda-lula-segunda-7-dezembro-alvorada-diplomacao-tse-quinta-10/"
-  },
-  {
-   "d": "2026-12-06",
-   "g": "Lula e governo",
-   "who": [
-    "Lula",
-    "André Janones"
-   ],
-   "h": "Lula derruba copo d'água em live enquanto Janones pede um ministro para anunciar ao vivo",
-   "p": "Segundo o Mix Vale, o presidente topou guardar um anúncio para uma transmissão, sem dizer qual pasta nem quando.",
-   "r": "Ministério com anúncio exclusivo em live: só falta o cupom de desconto. O copo, coitado, foi o primeiro a cair na reforma.",
-   "src": "Mix Vale",
-   "u": "https://www.mixvale.com.br/2026/12/06/lula-derruba-copo-dagua-e-se-molha-durante-live-com-andre-janones/"
-  },
-  {
-   "d": "2026-12-06",
-   "g": "Lula e governo",
-   "who": [
-    "Lula",
-    "André Janones"
-   ],
-   "h": "Lula diz que vai começar a \"montar o governo de verdade\" e que tem o mês inteiro",
-   "p": "Segundo O Tempo, ele afirmou na live de domingo que antes precisa conversar com o PT e os partidos aliados.",
-   "r": "Se agora vem o governo de verdade, os aliados querem saber se o cargo prometido no rascunho ainda vale.",
-   "src": "O Tempo",
-   "u": "https://www.otempo.com.br/politica/governo/2026/12/6/lula-diz-que-anunciara-novos-ministros-nesta-semana-e-conversara-com-partidos-aliados"
-  },
-  {
-   "d": "2026-12-05",
-   "g": "Música",
-   "who": [
-    "Anitta",
-    "Bad Bunny",
-    "Ariana Grande"
-   ],
-   "h": "Posse de Lula no Roblox, criada por um adolescente de 16 anos, divulga shows de Anitta, Bad Bunny e Ariana Grande; nenhum deles participa",
-   "p": "Segundo O Tempo, a cerimônia virtual dura seis dias a partir de sábado (5), e Anitta aparece na programação de domingo (6); os cantores não participam oficialmente, e a posse real é em 5 de janeiro, em Brasília.",
-   "src": "O Tempo",
-   "u": "https://www.otempo.com.br/tecnologia-e-games/2026/12/5/lula-tera-posse-no-roblox-com-shows-de-anitta-bad-bunny-e-ariana-grande",
-   "r": "O line-up mais fácil de fechar da história: ninguém pediu cachê, camarim nem rider, porque ninguém vai aparecer."
-  },
-  {
-   "d": "2026-12-05",
-   "g": "Lula e governo",
-   "who": [
-    "Lula"
-   ],
-   "h": "Lula faz cirurgia nas pálpebras e retira lesão do braço em São Paulo, e o Planalto diz que ele volta à agenda na segunda (7)",
-   "p": "Segundo reportagens e o boletim do Sírio-Libanês, os procedimentos ocorreram sem intercorrências; o hospital não detalhou o motivo da cirurgia nas pálpebras.",
-   "src": "Gazeta do Paraná",
-   "u": "https://gazetadoparana.com.br/publico/lula-passa-por-cirurgia-nas-palpebras-e-retirada-de-lesao-no-braco",
-   "r": "Sábado no hospital, domingo em live, segunda no Planalto. O recesso do quarto mandato começou e já foi cancelado."
-  },
-  {
-   "d": "2026-12-05",
-   "g": "Lula e governo",
-   "who": [
-    "Lula",
-    "André Janones"
-   ],
-   "h": "Lula marca live para domingo (6), às 11h, e a expectativa é de anúncio de ministros do quarto mandato",
-   "p": "Segundo o Agora Litoral, o deputado André Janones divulgou a transmissão no canal Exército do Lula; os nomes ainda não estavam confirmados.",
-   "src": "Agora Litoral",
-   "u": "https://agoralitoral.com.br/2026/12/05/lula-fara-live-neste-domingo-sob-expectativa-de-anunciar-ministros/",
-   "r": "Ministério anunciado em live de domingo: falta só o Diário Oficial ganhar chat e botão de inscrever-se. O Centrão aguarda de sininho ligado."
-  },
-  {
-   "d": "2026-12-05",
-   "g": "Lula e governo",
-   "who": [
-    "Lula",
-    "Mercosul"
-   ],
-   "h": "Na cúpula do Mercosul, Lula diz que nenhuma grande potência vai ajudar a América do Sul e cobra união do bloco",
-   "p": "Segundo o Rdnews, no discurso de sexta (4), em Montevidéu, ele citou China e EUA, disse ter ficado muito feliz por vencer a Presidência pela quarta vez e criticou pressões para flexibilizar o bloco.",
-   "src": "Rdnews",
-   "u": "https://www.rdnews.com.br/nacional/nem-xi-nem-trump-nem-ninguem-vai-ajudar-a-america-do-sul-diz-lula/253082",
-   "r": "Nem Xi, nem Trump, avisou Lula: o Mercosul vai ter que se virar em grupo. Quem já fez trabalho em grupo sabe o tamanho do desafio."
-  },
-  {
-   "d": "2026-12-04",
-   "g": "Música",
-   "who": [
-    "Roger Waters",
-    "Conib"
-   ],
-   "h": "Governo confirma Roger Waters na posse, e Conib critica o convite",
-   "p": "Segundo a TV Sim Brasil, a confederação citou manifestações que considera antissemitas do músico; governo e artista não tinham respondido até a publicação.",
-   "r": "A festa nem começou e o line-up já rendeu nota de repúdio. No governo, até a playlist precisa de articulação política.",
-   "src": "TV Sim Brasil",
-   "u": "https://tvsimbrasil.com.br/df/brasilia/pop/noticia/2026/12/04/roger-waters-confirmado-posse-lula-conib-critica"
-  },
-  {
-   "d": "2026-12-04",
-   "g": "Lula e governo",
-   "who": [
-    "Lula",
-    "Mulheres Negras Decidem"
-   ],
-   "h": "Lula diz que defensores de uma ministra negra no STF não podem ter pressa, e movimento reage",
-   "p": "Segundo texto do Estadão reproduzido pela Gazeta de Dourados, ele afirmou em Montevidéu que terá quatro indicações no novo mandato; o Mulheres Negras Decidem respondeu citando 135 anos de ausência na Corte.",
-   "src": "Gazeta de Dourados",
-   "u": "https://www.agazetadedourados.com.br/noticias/brasil/lula-diz-que-apoiadores-de-ministra-negra-para-o-stf-nao-podem-ter-pressa-movimento-reage/04/12/2026/",
-   "r": "Pedir calma a quem fala em 135 anos de espera é de uma ousadia rara. Se paciência desse vaga, o tribunal já estava lotado."
-  },
-  {
-   "d": "2026-12-04",
-   "g": "Música",
-   "who": [
-    "Janja",
-    "Roger Waters",
-    "Daniela Mercury",
-    "Jão",
-    "Liniker"
-   ],
-   "h": "Janja comemora a primeira leva de artistas confirmados para a festa da posse de Lula",
-   "p": "Segundo o Jornal Razão, a lista divulgada com o PT tem Roger Waters, Liniker, Daniela Mercury, Jão, Teresa Cristina, Diogo Nogueira e Fresno, para 5 de janeiro, em Brasília.",
-   "src": "Jornal Razão",
-   "u": "https://jornalrazao.com/politica/janja-artistas-posse-lula-5-de-janeiro-roger-waters",
-   "r": "Primeira leva já tem do Roger Waters ao Diogo Nogueira. A escalação do festival saiu com mais gente confirmada que a Esplanada."
-  },
-  {
-   "d": "2026-12-03",
-   "g": "Lula e governo",
-   "who": [
-    "Lula",
-    "Geraldo Alckmin",
-    "Davi Alcolumbre",
-    "Hugo Motta"
-   ],
-   "h": "Congresso promulga a emenda da segurança pública, e Lula assina a medida que cria o ministério para Alckmin",
-   "p": "Segundo a Agência Senado, o Ministério da Segurança Pública deve começar a funcionar em 2027, sob o comando do vice-presidente.",
-   "src": "Agência Senado",
-   "u": "https://www12.senado.leg.br/noticias/materias/2026/12/03/promulgada-emenda-da-seguranca-publica-e-lula-cria-ministerio-para-a-area",
-   "r": "Alckmin vai ganhar ministério novo e continuar vice. Em Brasília, acumular função rende solenidade com discurso e tudo."
-  },
-  {
-   "d": "2026-12-03",
-   "g": "Lula e governo",
-   "who": [
-    "Lula",
-    "Rui Costa",
-    "Mauro Vieira"
-   ],
-   "h": "Lula diz que começa a escolher novos ministros na semana que vem e avisa que \"vai demorar\"",
-   "p": "Segundo a Forbes Brasil, com a Reuters, fontes indicam Rui Costa em Minas e Energia e Mauro Vieira mantido no Itamaraty; os dois nomes não foram anunciados oficialmente.",
-   "src": "Forbes Brasil",
-   "u": "https://forbes.com.br/geral/2026/12/lula-diz-que-deve-anunciar-novos-ministros-na-proxima-semana/",
-   "r": "Começa semana que vem e vai demorar: Lula entregou o anúncio e o aviso de atraso no mesmo pacote. Cotado que espere sentado."
-  }
- ]
+  "updated": "2026-12-22T17:44:58-03:00",
+  "updated_label": "22/12/2026, 17h",
+  "news": [
+    {
+      "d": "2026-12-22",
+      "g": "Lula e governo",
+      "who": [
+        "Lula"
+      ],
+      "h": "Lula tem oito ministros definidos e 31 pastas ainda sem nome a nove dias do fim do ano",
+      "p": "Segundo o NSC Total, a contagem é do levantamento do veículo; a posse do quarto mandato é em 5 de janeiro de 2027.",
+      "r": "Oito de 39 pastas e o Natal chegando: sem transição, mas com fila de espera. Quem disse que reeleição não tem suspense?",
+      "src": "NSC Total",
+      "u": "https://www.nsctotal.com.br/politica/lula-define-oito-ministros-e-outras-31-pastas-estao-sem-nome-escolhido-a-nove-dias-de-acabar-o-ano"
+    },
+    {
+      "d": "2026-12-20",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Audo Faleiro",
+        "Mauro Vieira",
+        "Esther Dweck",
+        "Luiz Marinho",
+        "Margareth Menezes"
+      ],
+      "h": "Lula escolhe Audo Faleiro para o Itamaraty e mantém Dweck, Marinho e Margareth Menezes",
+      "p": "Segundo O Povo, o anúncio veio em transmissão ao vivo com o deputado André Janones; Faleiro substitui Mauro Vieira.",
+      "r": "Ministério anunciado em live com deputado: o Diário Oficial já pode ir pensando em fazer stories.",
+      "src": "O Povo",
+      "u": "https://mais.opovo.com.br/jornal/politica/2026/12/20/lula-confirma-permanencia-de-tres-ministros-e-troca-no-itamaraty.html"
+    },
+    {
+      "d": "2026-12-18",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Luiz Carlos Trabuco"
+      ],
+      "h": "Ao lado de Trabuco, Lula diz que ninguém pode gastar mais do que ganha e defende o ajuste fiscal",
+      "p": "Segundo o ND Mais, na ExpoCatadores, em São Paulo, ele negou estar fazendo cortes e disse que, se errar na conta, quem paga é o povo; Trabuco deve assumir a Fazenda em janeiro.",
+      "r": "Metalúrgico e banqueiro na mesma frase: o governo ganhou slogan de dupla sertaneja, e agora o PT precisa decorar a segunda voz.",
+      "src": "ND Mais",
+      "u": "https://ndmais.com.br/politica/lula-reage-criticas-por-escolha-de-trabuco/"
+    },
+    {
+      "d": "2026-12-18",
+      "g": "TV e cinema",
+      "who": [
+        "Wagner Moura",
+        "Angélica",
+        "Camila Pitanga",
+        "Taís Araujo",
+        "Paula Lavigne",
+        "Marina Silva",
+        "Lula"
+      ],
+      "h": "Artistas que fizeram campanha por Lula gravam vídeos para pedir a volta de Marina Silva ao Meio Ambiente",
+      "p": "Segundo o Estado de Minas, a iniciativa tem articulação de Paula Lavigne e Alessandra Orofino; o PT enviou a Lula documento em que pede o comando da pasta, e Marina diz que a decisão é só de Lula.",
+      "r": "Votaram, fizeram campanha e agora cobram em vídeo, com a delicadeza de quem entrega o convite de casamento já com a lista de presentes. O PT também quer o ministério, e o presidente tem dois grupos de cobradores e uma só cadeira.",
+      "src": "Estado de Minas",
+      "u": "https://www.em.com.br/politica/2026/12/7556564-artistas-se-unem-em-campanha-por-marina-silva-no-comando-do-meio-ambiente.html"
+    },
+    {
+      "d": "2026-12-18",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Alexandre Padilha",
+        "Luiz Carlos Trabuco",
+        "Márcio Elias Rosa"
+      ],
+      "h": "Lula mantém Padilha na Saúde, confirma Trabuco na Fazenda e diz ter 99% da equipe fechada",
+      "p": "Segundo O Povo, a reportagem também cita o aliado de Alckmin escolhido para a Defesa; o percentual é declaração do presidente.",
+      "r": "Noventa e nove por cento do ministério fechado. O 1% que falta deve ser aquele que o Centrão quer e ninguém quer ceder.",
+      "src": "O Povo",
+      "u": "https://mais.opovo.com.br/jornal/politica/2026/12/18/lula-confirma-aliado-de-alckmin-na-defesa-e-mantem-petista-na-saude.html"
+    },
+    {
+      "d": "2026-12-17",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Márcio Elias Rosa",
+        "José Múcio",
+        "Geraldo Alckmin"
+      ],
+      "h": "Lula confirma Márcio Elias Rosa, aliado de Alckmin, como ministro da Defesa a partir de janeiro",
+      "p": "Segundo o InfoMoney, ele comanda hoje o MDIC e substituirá José Múcio, que já havia comunicado a saída; é o terceiro nome confirmado para o próximo governo.",
+      "r": "Três ministros confirmados em quase dois meses. Lula está montando o governo como série de streaming: um episódio por vez, pra ninguém cancelar a assinatura.",
+      "src": "InfoMoney",
+      "u": "https://www.infomoney.com.br/politica/lula-confirma-marcio-elias-rosa-como-novo-ministro-da-defesa/"
+    },
+    {
+      "d": "2026-12-16",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Donald Trump"
+      ],
+      "h": "Brasil é o único a não endossar a declaração do G20 de Miami, e Lula confronta Trump na pauta climática",
+      "p": "Segundo o Washington Post, Lula rejeitou o texto da cúpula presidida por Trump, criticado por deixar de lado a crise do clima.",
+      "r": "Foi até Miami pra não assinar. É a versão diplomática de ir à festa só pra dizer na porta que a festa está péssima.",
+      "src": "The Washington Post",
+      "u": "https://www.washingtonpost.com/world/2026/12/16/brazil-rejects-g-20-declaration-lula-confronts-trump-climate-policy/"
+    },
+    {
+      "d": "2026-12-16",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Congresso",
+        "Eduardo Braga"
+      ],
+      "h": "Congresso marca para quinta (17) a votação do Orçamento de 2027 e de 36 vetos de Lula",
+      "p": "Segundo a TV Sim Brasil, a sessão conjunta é às 12h, inclui a LDO e vetos a reajustes de servidores do Judiciário, do Senado, do TCU e do MPU.",
+      "r": "Orçamento de quase R$ 7,5 trilhões, LDO e 36 vetos no mesmo dia. É o amigo secreto de Brasília: todo mundo chega com lista e o governo torce para não tirar o Congresso.",
+      "src": "TV Sim Brasil",
+      "u": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/16/congresso-vota-orcamento-2027-36-vetos-servidores-quinta"
+    },
+    {
+      "d": "2026-12-15",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Xi Jinping"
+      ],
+      "h": "Lula e Xi conversam por cerca de 30 minutos no G20 em Miami, sem anúncio de novos acordos",
+      "p": "Segundo a IstoÉ, os temas incluíram comércio, minerais críticos, inteligência artificial e saúde, e Lula disse que pretende ir à cúpula do Brics na China em 2027.",
+      "r": "Meia hora, minerais, IA, saúde e nenhum acordo novo. Foi a versão presidencial do \"vamos marcar alguma coisa\", já com o \"te vejo em 2027\" incluído.",
+      "src": "IstoÉ",
+      "u": "https://istoe.com.br/lula-xi-jinping-comercio-tecnologia-g20-miami"
+    },
+    {
+      "d": "2026-12-14",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Neto Carletto"
+      ],
+      "h": "Comissão de Orçamento corta em R$ 6,9 bilhões o ganho que a Fazenda esperava do ajuste fiscal",
+      "p": "Segundo o Metrópoles, a previsão com o pacote caiu de R$ 22 bilhões para R$ 15,1 bilhões em 2027, por mudanças do Congresso e estimativas mais conservadoras do relator de receitas.",
+      "r": "A Fazenda pediu R$ 22 bilhões e o Congresso respondeu com a versão da Shopee. O ajuste fiscal entrou no provador e saiu dois números menor.",
+      "src": "Metrópoles",
+      "u": "https://www.metropoles.com/brasil/orcamento-2027-comissao-reduz-previsao-de-ganhos-com-ajuste-fiscal-de-lula"
+    },
+    {
+      "d": "2026-12-13",
+      "g": "Música",
+      "who": [
+        "Zeca Pagodinho",
+        "Jão",
+        "Daniela Mercury",
+        "Roger Waters",
+        "Janja"
+      ],
+      "h": "Festa da posse de Lula chega a 38 atrações, com Zeca Pagodinho, Jão, Daniela Mercury e Roger Waters",
+      "p": "Segundo o Só Notícia Boa, a lista foi divulgada por Janja e ampliada pelo governo; os shows serão gratuitos, na Esplanada, em 5 de janeiro.",
+      "r": "Trinta e oito atrações e só três ministros confirmados. As prioridades do quarto mandato já têm line-up.",
+      "src": "Só Notícia Boa",
+      "u": "https://www.sonoticiaboa.com.br/2026/12/13/posse-de-lula-2027-shows-artistas-confirmados"
+    },
+    {
+      "d": "2026-12-13",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Geraldo Alckmin",
+        "Xi Jinping",
+        "Claudia Sheinbaum",
+        "Mark Carney"
+      ],
+      "h": "Lula chega a Miami para o G20 e Alckmin assume a Presidência; agenda tem Xi, Sheinbaum e Carney",
+      "p": "Segundo o Terra e a CNN Brasil, a cúpula é no Trump National Doral, na segunda (14) e na terça (15); Lula escreveu que Alckmin assume até o retorno.",
+      "r": "Lula pousa em Miami para conversar com Xi, Sheinbaum e Carney no quintal de Trump, e Alckmin segura a cadeira em Brasília. Multilateralismo raiz: muita reunião, e o anfitrião fica de fora da lista.",
+      "src": "Terra",
+      "u": "https://www.terra.com.br/noticias/brasil/politica/lula-chega-a-miami-para-cupula-do-g20-e-reunioes-com-xi-carney-e-sheinbaum,3d594909b0da7e52eb043c75fa3e4d3b44pxk7e8.html"
+    },
+    {
+      "d": "2026-12-13",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Donald Trump"
+      ],
+      "h": "Governo divulga documento com críticas à condução dos EUA na presidência do G20 e Lula desembarca em Miami",
+      "p": "Segundo o TMC, o texto foi divulgado no sábado (12), um dia antes da chegada de Lula à cúpula organizada pelos americanos.",
+      "r": "Aceitou o convite, atravessou o continente e levou na mala o relatório de avaliação do anfitrião. Educação diplomática: chega, cumprimenta e já entrega o boletim.",
+      "src": "TMC",
+      "u": "https://tmc.com.br/politica/lula-desembarca-em-miami-para-cupula-do-g20-em-meio-a-criticas-aos-eua/"
+    },
+    {
+      "d": "2026-12-13",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Xi Jinping",
+        "Donald Trump"
+      ],
+      "h": "Lula viaja neste domingo (13) a Miami para o G20, com reunião prevista com Xi Jinping e nenhuma formalizada com Trump",
+      "p": "Segundo o Times Brasil, a cúpula é na segunda (14) e na terça (15), há um encontro marcado com Sheinbaum e Carney e a volta está prevista para a madrugada de quarta (16).",
+      "r": "O G20 caiu logo na cidade onde mora o adversário. Miami vai precisar de rodízio: um dia para o presidente, outro para o \"presidente eleito\" por conta própria.",
+      "src": "Times Brasil",
+      "u": "https://timesbrasil.com.br/brasil/lula-viaja-aos-eua-para-cupula-do-g20-e-preve-reunioes-com-china-mexico-e-canada/"
+    },
+    {
+      "d": "2026-12-12",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "André Janones"
+      ],
+      "h": "Lula adia o anúncio dos ministros para depois do G20",
+      "p": "Segundo O Povo, com a Agência Estado, ele disse na live de sábado (12) que alguns nomes já estão certos e outros ainda precisam ser discutidos.",
+      "r": "A live prometia um ministério e entregou um \"semana que vem\". O Centrão separou o sábado inteiro para assistir a um trailer.",
+      "src": "O Povo",
+      "u": "https://www.opovo.com.br/noticias/politica/2026/12/12/lula-adia-anuncio-de-ministros-para-depois-da-viagem-ao-g-20.html"
+    },
+    {
+      "d": "2026-12-12",
+      "g": "Lula e governo",
+      "who": [
+        "Lula"
+      ],
+      "h": "Lula promete afastar de imediato ministro denunciado por corrupção e anuncia projeto contra supersalários",
+      "p": "Segundo a Agenda do Poder, ele disse que a regra vale para nomes de qualquer partido e que os ministros serão anunciados depois da viagem aos EUA.",
+      "r": "O governo novo ainda nem divulgou o elenco e já publicou o regulamento de eliminação. Agora é ver quem lê até o fim antes de assinar.",
+      "src": "Agenda do Poder",
+      "u": "https://agendadopoder.com.br/lula-promete-tolerancia-zero-a-corrupcao-e-afastamento-imediato-de-ministros-denunciados/"
+    },
+    {
+      "d": "2026-12-12",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Isnaldo Bulhões",
+        "Gilberto Kassab",
+        "MDB"
+      ],
+      "h": "Lula acerta Bulhões (MDB) para a articulação política e avança com o Centrão, apura a Jovem Pan",
+      "p": "Kassab aparece entre os nomes já escolhidos, para Cidades; não há anúncio oficial. Na live, Lula avisou aos partidos: \"se não vai entregar não participa\".",
+      "r": "\"Se não vai entregar não participa\", avisou Lula. O Centrão ouviu \"entregar\" e já quis saber o endereço e o número de pastas.",
+      "src": "Jovem Pan",
+      "u": "https://jovempan.com.br/politica/apos-acerto-com-kassab-lula-fecha-com-bulhoes-para-a-sri-e-avanca-nas-negociacoes-com-o-centrao/"
+    },
+    {
+      "d": "2026-12-12",
+      "g": "Música",
+      "who": [
+        "Janja",
+        "Lula"
+      ],
+      "h": "Janja diz que artistas não cobrarão cachê na posse e brinca que Lula pagaria o show com o cartão de crédito",
+      "p": "Segundo o ND Mais, na live de sábado (12) ela disse esperar 500 mil pessoas na Esplanada; a estrutura terá cooperação entre o Ministério da Cultura e o governo do DF.",
+      "r": "Show sem cachê e conta imaginária no cartão do presidente: o quarto mandato já estreou o parcelamento sem juros. A Fazenda que confira a fatura.",
+      "src": "ND Mais",
+      "u": "https://ndmais.com.br/politica/lula-pergunta-janja-como-vai-pagar-show-posse-cartao-credito/"
+    },
+    {
+      "d": "2026-12-12",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "André Janones",
+        "Gilberto Kassab"
+      ],
+      "h": "Lula faz live com Janones neste sábado (12) para anunciar cerca de dez ministros, dizem reportagens",
+      "p": "Segundo A Crítica, o MDB deve ficar com a articulação política e Kassab com Cidades; outros relatos citam Camilo Santana na Casa Civil e Rui Costa em Minas e Energia, e os nomes não estavam oficializados na publicação.",
+      "r": "Dez ministros numa transmissão só, num sábado de manhã. O Centrão, que esperava de sininho ligado, agora precisa de internet boa.",
+      "src": "A Crítica",
+      "u": "https://acritica.net/nacional/lula-anuncia-ministros-sabado-12-mdb-sri-kassab-cidades/"
+    },
+    {
+      "d": "2026-12-11",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Centrão"
+      ],
+      "h": "Lula negocia até 11 ministérios com cinco partidos do Centrão, e só dois nomes estão confirmados",
+      "p": "Segundo a Transmissão Política, Trabuco (Fazenda) e Alckmin (Segurança Pública) estão anunciados; os PT seriam anunciados no sábado (12) e os de partidos aliados depois da volta do G20, em Miami, e a lista é de bastidores.",
+      "r": "Dois ministros anunciados e 28 na fila: o governo mais disputado do país ainda está na fase em que todo mundo \"deve\" ser ministro. Lula tem a caneta e o Centrão, a agenda.",
+      "src": "Transmissão Política",
+      "u": "https://transmissaopolitica.com.br/politica-nacional/2026/12/11/ministros-quarto-governo-lula-2027/"
+    },
+    {
+      "d": "2026-12-10",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Geraldo Alckmin",
+        "TSE"
+      ],
+      "h": "TSE diploma Lula e Alckmin, e o presidente chama a vitória de \"revolução democrática\"",
+      "p": "Segundo a Agência Brasil, a cerimônia de quinta (10) habilita a chapa a tomar posse em 5 de janeiro; Lula falou de improviso e relembrou a própria trajetória.",
+      "r": "Quarto diploma e discurso de improviso. Quem já fez isso três vezes não precisa de cola; quem assiste é que precisa de cadeira confortável.",
+      "src": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-alckmin-sao-diplomados-para-novo-mandato-presidencial"
+    },
+    {
+      "d": "2026-12-10",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Congresso"
+      ],
+      "h": "Na diplomação, Lula fala em proposta sobre supersalários e critica os fundos eleitoral e partidário",
+      "p": "Segundo o A Notícia do Vale, ele defendeu também as reformas política e do Judiciário.",
+      "r": "Supersalário, fundo de partido e duas reformas no mesmo discurso. O Congresso vai receber o pacote com o carinho reservado a boleto.",
+      "src": "A Notícia do Vale",
+      "u": "https://anoticiadovale.com/2026/12/10/em-ato-de-diplomacao-lula-da-recado-sobre-reformas-e-supersalarios/"
+    },
+    {
+      "d": "2026-12-10",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Eduardo Braga"
+      ],
+      "h": "Governo pede reforço de R$ 26,7 bilhões no Orçamento de 2027, com R$ 16,7 bilhões para o Bolsa Família",
+      "p": "Segundo a TV Sim Brasil, o piso do benefício vai de R$ 600 para R$ 691; o relator, senador Eduardo Braga, decide se acata o pedido e espera votar o texto até 17/12.",
+      "r": "O quarto mandato nem começou e já está pedindo aumento de limite. O relator ganhou de fim de ano o papel de gerente do banco.",
+      "src": "TV Sim Brasil",
+      "u": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/10/governo-pede-reforco-orcamento-2027-bolsa-familia"
+    },
+    {
+      "d": "2026-12-09",
+      "g": "Lula e governo",
+      "who": [
+        "Janja"
+      ],
+      "h": "Janja busca montadoras para ajudar a financiar a festa da posse de Lula",
+      "p": "Segundo a Tribuna do Sertão, a ideia é levantar recursos privados para o evento de 5 de janeiro; o valor não foi divulgado.",
+      "r": "Posse com apoio de montadora: só falta sortear um carro popular no intervalo entre o show e o discurso.",
+      "src": "Tribuna do Sertão",
+      "u": "https://www.tribunadosertao.com.br/poder-e-governo/2026/12/09/1040812-janja-busca-montadoras-para-financiar-festa-de-posse-de-lula"
+    },
+    {
+      "d": "2026-12-09",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Camilo Santana",
+        "Isnaldo Bulhões Jr."
+      ],
+      "h": "Lula prepara live no sábado (12) para anunciar até dez ministros, a maioria do PT",
+      "p": "Segundo a Agência O Globo, na Tribuna do Sertão, Camilo Santana é dado como certo na Casa Civil e o MDB deve ficar com a articulação política; os nomes não foram confirmados.",
+      "r": "Até dez ministros numa live só, com a maioria da casa. Os aliados vão assistir contando quantas cadeiras sobraram.",
+      "src": "Tribuna do Sertão",
+      "u": "https://www.tribunadosertao.com.br/poder-e-governo/2026/12/09/1041163-lula-vai-anunciar-novos-ministros-do-pt-em-live-no-sabado"
+    },
+    {
+      "d": "2026-12-09",
+      "g": "Lula e governo",
+      "who": [
+        "Janja",
+        "Geraldo Alckmin",
+        "Lula"
+      ],
+      "h": "Em evento sem Lula, Janja cobra mulheres no STF, e Alckmin lê o discurso do presidente",
+      "p": "Segundo O Tempo, Lula era esperado nos 300 dias do pacto contra o feminicídio, no Planalto, e a Presidência não explicou a ausência.",
+      "r": "Pedido de mulher no Supremo feito justamente no evento a que o dono da caneta faltou. Pelo menos o discurso dele compareceu.",
+      "src": "O Tempo",
+      "u": "https://www.otempo.com.br/politica/governo/2026/12/9/em-evento-sem-lula-janja-endossa-pressao-por-indicacao-de-mulher-ao-stf"
+    },
+    {
+      "d": "2026-12-09",
+      "g": "Música",
+      "who": [
+        "Roger Waters",
+        "Daniela Mercury",
+        "Jão",
+        "Liniker"
+      ],
+      "h": "Artistas vão cantar sem cachê na posse de Lula, e a Embratur busca patrocínio privado para os custos",
+      "p": "Segundo o BPMoney, o governo informou que nenhum artista receberá cachê no evento de 5 de janeiro; a chamada a empresas deve cobrir despesas como logística.",
+      "r": "Cachê zero, mas logística não aceita amor à democracia como pagamento. Está aberta a temporada de caça ao patrocinador.",
+      "src": "BPMoney",
+      "u": "https://bpmoney.com.br/politica/governo/artistas-nao-recebem-cache-shows-posse-lula-patrocinio-embratur/"
+    },
+    {
+      "d": "2026-12-07",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Luiz Carlos Trabuco",
+        "Dario Durigan",
+        "Bruno Moretti"
+      ],
+      "h": "Lula reúne Trabuco e a equipe econômica antes do anúncio da nova etapa do ajuste fiscal",
+      "p": "Segundo a Agência O Globo, na Tribuna do Sertão, estavam em estudo alta de tributo sobre bancos, imposto mínimo para grandes produtores rurais e um freio nos gastos se a dívida subir.",
+      "r": "A eleição acabou e a calculadora saiu da gaveta. Mal passou a festa e já tem reunião para explicar quem paga o buffet.",
+      "src": "Tribuna do Sertão",
+      "u": "https://tribunadosertao.com.br/poder-e-governo/2026/12/07/1038696-lula-se-reune-com-trabuco-e-equipe-economica-para-discutir-nova-etapa-do-pacote-fiscal"
+    },
+    {
+      "d": "2026-12-07",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Emmanuel Macron",
+        "Donald Trump"
+      ],
+      "h": "Lula chama de \"asneira\" a fala de Macron sobre a carne brasileira e critica coalizão militar de Trump",
+      "p": "Segundo o Jornal Opinião, com base na IstoÉ Dinheiro, as falas foram na live de domingo (6), em que ele também disse que Trump quer ser \"imperador do mundo\".",
+      "r": "Numa live só, Lula atendeu a França e os Estados Unidos. O Itamaraty agora acompanha o domingo do presidente de capacete.",
+      "src": "Jornal Opinião",
+      "u": "https://jornalopiniao.net/lula-critica-paises-da-america-latina-e-rebate-macron-sobre-carne/"
+    },
+    {
+      "d": "2026-12-07",
+      "g": "Música",
+      "who": [
+        "PT",
+        "Daniela Mercury",
+        "Roger Waters",
+        "BaianaSystem",
+        "Fresno"
+      ],
+      "h": "PT lança o slogan \"Lula tetra, eu fui\" e divulga atrações da festa da posse",
+      "p": "Segundo o GCMais, a lista para 5 de janeiro inclui Roger Waters, Daniela Mercury, Chico César, Igor Kannário, Fresno e BaianaSystem.",
+      "r": "O slogan já vem no passado, para quem quiser a camiseta antes do show. É a primeira posse com cara de line-up de festival e pulseirinha imaginária.",
+      "src": "GCMais",
+      "u": "https://gcmais.com.br/noticias/2026/12/07/lula-tetra-eu-fui-pt-divulga-slogan-e-shows-da-posse-em-brasilia"
+    },
+    {
+      "d": "2026-12-07",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Geraldo Alckmin",
+        "TSE"
+      ],
+      "h": "TSE marca para quinta (10) a diplomação de Lula e Alckmin",
+      "p": "Segundo A Crítica, a sessão solene será às 17h, em Brasília; o presidente disse que no domingo (13) viaja aos EUA para o G20.",
+      "r": "Vem aí o diploma de número quatro. Já dá para montar uma parede, e a oposição ainda discutindo quem segue quem no Instagram.",
+      "src": "A Crítica",
+      "u": "https://acritica.net/politica/agenda-lula-segunda-7-dezembro-alvorada-diplomacao-tse-quinta-10/"
+    },
+    {
+      "d": "2026-12-06",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "André Janones"
+      ],
+      "h": "Lula derruba copo d'água em live enquanto Janones pede um ministro para anunciar ao vivo",
+      "p": "Segundo o Mix Vale, o presidente topou guardar um anúncio para uma transmissão, sem dizer qual pasta nem quando.",
+      "r": "Ministério com anúncio exclusivo em live: só falta o cupom de desconto. O copo, coitado, foi o primeiro a cair na reforma.",
+      "src": "Mix Vale",
+      "u": "https://www.mixvale.com.br/2026/12/06/lula-derruba-copo-dagua-e-se-molha-durante-live-com-andre-janones/"
+    },
+    {
+      "d": "2026-12-06",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "André Janones"
+      ],
+      "h": "Lula diz que vai começar a \"montar o governo de verdade\" e que tem o mês inteiro",
+      "p": "Segundo O Tempo, ele afirmou na live de domingo que antes precisa conversar com o PT e os partidos aliados.",
+      "r": "Se agora vem o governo de verdade, os aliados querem saber se o cargo prometido no rascunho ainda vale.",
+      "src": "O Tempo",
+      "u": "https://www.otempo.com.br/politica/governo/2026/12/6/lula-diz-que-anunciara-novos-ministros-nesta-semana-e-conversara-com-partidos-aliados"
+    },
+    {
+      "d": "2026-12-05",
+      "g": "Música",
+      "who": [
+        "Anitta",
+        "Bad Bunny",
+        "Ariana Grande"
+      ],
+      "h": "Posse de Lula no Roblox, criada por um adolescente de 16 anos, divulga shows de Anitta, Bad Bunny e Ariana Grande; nenhum deles participa",
+      "p": "Segundo O Tempo, a cerimônia virtual dura seis dias a partir de sábado (5), e Anitta aparece na programação de domingo (6); os cantores não participam oficialmente, e a posse real é em 5 de janeiro, em Brasília.",
+      "src": "O Tempo",
+      "u": "https://www.otempo.com.br/tecnologia-e-games/2026/12/5/lula-tera-posse-no-roblox-com-shows-de-anitta-bad-bunny-e-ariana-grande",
+      "r": "O line-up mais fácil de fechar da história: ninguém pediu cachê, camarim nem rider, porque ninguém vai aparecer."
+    },
+    {
+      "d": "2026-12-05",
+      "g": "Lula e governo",
+      "who": [
+        "Lula"
+      ],
+      "h": "Lula faz cirurgia nas pálpebras e retira lesão do braço em São Paulo, e o Planalto diz que ele volta à agenda na segunda (7)",
+      "p": "Segundo reportagens e o boletim do Sírio-Libanês, os procedimentos ocorreram sem intercorrências; o hospital não detalhou o motivo da cirurgia nas pálpebras.",
+      "src": "Gazeta do Paraná",
+      "u": "https://gazetadoparana.com.br/publico/lula-passa-por-cirurgia-nas-palpebras-e-retirada-de-lesao-no-braco",
+      "r": "Sábado no hospital, domingo em live, segunda no Planalto. O recesso do quarto mandato começou e já foi cancelado."
+    },
+    {
+      "d": "2026-12-05",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "André Janones"
+      ],
+      "h": "Lula marca live para domingo (6), às 11h, e a expectativa é de anúncio de ministros do quarto mandato",
+      "p": "Segundo o Agora Litoral, o deputado André Janones divulgou a transmissão no canal Exército do Lula; os nomes ainda não estavam confirmados.",
+      "src": "Agora Litoral",
+      "u": "https://agoralitoral.com.br/2026/12/05/lula-fara-live-neste-domingo-sob-expectativa-de-anunciar-ministros/",
+      "r": "Ministério anunciado em live de domingo: falta só o Diário Oficial ganhar chat e botão de inscrever-se. O Centrão aguarda de sininho ligado."
+    },
+    {
+      "d": "2026-12-05",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Mercosul"
+      ],
+      "h": "Na cúpula do Mercosul, Lula diz que nenhuma grande potência vai ajudar a América do Sul e cobra união do bloco",
+      "p": "Segundo o Rdnews, no discurso de sexta (4), em Montevidéu, ele citou China e EUA, disse ter ficado muito feliz por vencer a Presidência pela quarta vez e criticou pressões para flexibilizar o bloco.",
+      "src": "Rdnews",
+      "u": "https://www.rdnews.com.br/nacional/nem-xi-nem-trump-nem-ninguem-vai-ajudar-a-america-do-sul-diz-lula/253082",
+      "r": "Nem Xi, nem Trump, avisou Lula: o Mercosul vai ter que se virar em grupo. Quem já fez trabalho em grupo sabe o tamanho do desafio."
+    },
+    {
+      "d": "2026-12-04",
+      "g": "Música",
+      "who": [
+        "Roger Waters",
+        "Conib"
+      ],
+      "h": "Governo confirma Roger Waters na posse, e Conib critica o convite",
+      "p": "Segundo a TV Sim Brasil, a confederação citou manifestações que considera antissemitas do músico; governo e artista não tinham respondido até a publicação.",
+      "r": "A festa nem começou e o line-up já rendeu nota de repúdio. No governo, até a playlist precisa de articulação política.",
+      "src": "TV Sim Brasil",
+      "u": "https://tvsimbrasil.com.br/df/brasilia/pop/noticia/2026/12/04/roger-waters-confirmado-posse-lula-conib-critica"
+    },
+    {
+      "d": "2026-12-04",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Mulheres Negras Decidem"
+      ],
+      "h": "Lula diz que defensores de uma ministra negra no STF não podem ter pressa, e movimento reage",
+      "p": "Segundo texto do Estadão reproduzido pela Gazeta de Dourados, ele afirmou em Montevidéu que terá quatro indicações no novo mandato; o Mulheres Negras Decidem respondeu citando 135 anos de ausência na Corte.",
+      "src": "Gazeta de Dourados",
+      "u": "https://www.agazetadedourados.com.br/noticias/brasil/lula-diz-que-apoiadores-de-ministra-negra-para-o-stf-nao-podem-ter-pressa-movimento-reage/04/12/2026/",
+      "r": "Pedir calma a quem fala em 135 anos de espera é de uma ousadia rara. Se paciência desse vaga, o tribunal já estava lotado."
+    },
+    {
+      "d": "2026-12-04",
+      "g": "Música",
+      "who": [
+        "Janja",
+        "Roger Waters",
+        "Daniela Mercury",
+        "Jão",
+        "Liniker"
+      ],
+      "h": "Janja comemora a primeira leva de artistas confirmados para a festa da posse de Lula",
+      "p": "Segundo o Jornal Razão, a lista divulgada com o PT tem Roger Waters, Liniker, Daniela Mercury, Jão, Teresa Cristina, Diogo Nogueira e Fresno, para 5 de janeiro, em Brasília.",
+      "src": "Jornal Razão",
+      "u": "https://jornalrazao.com/politica/janja-artistas-posse-lula-5-de-janeiro-roger-waters",
+      "r": "Primeira leva já tem do Roger Waters ao Diogo Nogueira. A escalação do festival saiu com mais gente confirmada que a Esplanada."
+    }
+  ]
 }

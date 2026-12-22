@@ -1,842 +1,847 @@
 {
- "updated": "2026-12-20T10:02:47-03:00",
- "updated_label": "20/12/2026, 10h",
- "result": {
-  "lula": 51.79,
-  "flavio": 48.21,
-  "fact": "Flávio disse no domingo (25) que não reconhece o resultado e que vai pedir a anulação da eleição, por causa da prorrogação de duas horas da votação. O presidente do TSE afirmou ter \"absoluta segurança\" no processo, e o TSE chamou de falsa a alegação de que fiscais do PL foram retirados da sala de apuração. Na segunda (26), o Metrópoles informou que aliados e a equipe jurídica deixaram de falar em anulação e miram a cassação da chapa de Lula e Alckmin no TSE, por suposto abuso de poder; o próprio Flávio disse que vai pedir a cassação e segue sem reconhecer o resultado. No mesmo dia, o PL, partido dele, reconheceu o resultado proclamado pelo TSE, mas pediu esclarecimentos sobre o processo. Na quarta (28), depois da carta de Flávio, o presidente do TSE disse que a eleição transcorreu \"dentro da mais absoluta normalidade\". Nenhuma reportagem confirma pedido de anulação protocolado. Na sexta (6), em entrevista à Folha, Flávio admitiu não ter provas de fraude e disse que não vai contestar o resultado na Justiça; a estratégia jurídica dele mira o uso da máquina pública. Em 5/11, segundo a SBT News, o corregedor do TSE admitiu ações dele e do Novo contra a chapa por suposto abuso de poder, com cinco dias para a defesa. Na quinta (12), em live, Flávio voltou a dizer que o PL quer pedir a anulação da chapa de Lula e Alckmin por suposto abuso de poder econômico, segundo a Folha reproduzida pelo Jornal de Brasília. Em dezembro, Flávio disse ter protocolado no TSE uma ação de investigação eleitoral (AIJE) que pede a cassação da chapa, citando 35 medidas provisórias e decretos e quase R$ 100 bilhões em créditos extraordinários, segundo a TV Sim Brasil; as alegações são dele, e não há decisão do TSE.",
-  "r": "Pediu prorrogação, ganhou prorrogação, perdeu a eleição e culpou a prorrogação. É o \"eu pedi, mas não era pra me darem\" mais caro da história da República. Do outro lado, Lula fecha o quarto mandato e já está naquele ponto em que o Planalto devia cobrar IPTU dele.",
-  "s": [
-   [
-    "InfoMoney",
-    "https://www.infomoney.com.br/politica/ao-vivo-eleicoes-segundo-turno-2026/"
-   ],
-   [
-    "Gazeta do Povo",
-    "https://www.gazetadopovo.com.br/eleicoes/2026/flavio-bolsonaro-pronunciamento-anulacao-eleicao/"
-   ],
-   [
-    "Terra",
-    "https://www.terra.com.br/noticias/eleicoes/pl-reconhece-resultado-da-eleicao-que-reelegeu-lula-apesar-de-flavio-contestar-derrota,b586497e727ee98d227fcef86c40c292ywvhtrkr.html"
-   ],
-   [
-    "BNC Amazonas",
-    "https://bncamazonas.com.br/poder/nao-tenho-provas-admite-flavio-ao-insistir-em-questionar-urnas"
-   ],
-   [
-    "SBT News",
-    "https://sbtnews.sbt.com.br/noticia/politica/tse-admite-acoes-contra-lula-alckmin-por-abuso-de-poder"
-   ]
+  "updated": "2026-12-22T17:44:58-03:00",
+  "updated_label": "22/12/2026, 17h",
+  "result": {
+    "lula": 51.79,
+    "flavio": 48.21,
+    "fact": "Flávio disse no domingo (25) que não reconhece o resultado e que vai pedir a anulação da eleição, por causa da prorrogação de duas horas da votação. O presidente do TSE afirmou ter \"absoluta segurança\" no processo, e o TSE chamou de falsa a alegação de que fiscais do PL foram retirados da sala de apuração. Na segunda (26), o Metrópoles informou que aliados e a equipe jurídica deixaram de falar em anulação e miram a cassação da chapa de Lula e Alckmin no TSE, por suposto abuso de poder; o próprio Flávio disse que vai pedir a cassação e segue sem reconhecer o resultado. No mesmo dia, o PL, partido dele, reconheceu o resultado proclamado pelo TSE, mas pediu esclarecimentos sobre o processo. Na quarta (28), depois da carta de Flávio, o presidente do TSE disse que a eleição transcorreu \"dentro da mais absoluta normalidade\". Nenhuma reportagem confirma pedido de anulação protocolado. Na sexta (6), em entrevista à Folha, Flávio admitiu não ter provas de fraude e disse que não vai contestar o resultado na Justiça; a estratégia jurídica dele mira o uso da máquina pública. Em 5/11, segundo a SBT News, o corregedor do TSE admitiu ações dele e do Novo contra a chapa por suposto abuso de poder, com cinco dias para a defesa. Na quinta (12), em live, Flávio voltou a dizer que o PL quer pedir a anulação da chapa de Lula e Alckmin por suposto abuso de poder econômico, segundo a Folha reproduzida pelo Jornal de Brasília. Em dezembro, Flávio disse ter protocolado no TSE uma ação de investigação eleitoral (AIJE) que pede a cassação da chapa, citando 35 medidas provisórias e decretos e quase R$ 100 bilhões em créditos extraordinários, segundo a TV Sim Brasil; as alegações são dele, e não há decisão do TSE.",
+    "r": "Pediu prorrogação, ganhou prorrogação, perdeu a eleição e culpou a prorrogação. É o \"eu pedi, mas não era pra me darem\" mais caro da história da República. Do outro lado, Lula fecha o quarto mandato e já está naquele ponto em que o Planalto devia cobrar IPTU dele.",
+    "s": [
+      [
+        "InfoMoney",
+        "https://www.infomoney.com.br/politica/ao-vivo-eleicoes-segundo-turno-2026/"
+      ],
+      [
+        "Gazeta do Povo",
+        "https://www.gazetadopovo.com.br/eleicoes/2026/flavio-bolsonaro-pronunciamento-anulacao-eleicao/"
+      ],
+      [
+        "Terra",
+        "https://www.terra.com.br/noticias/eleicoes/pl-reconhece-resultado-da-eleicao-que-reelegeu-lula-apesar-de-flavio-contestar-derrota,b586497e727ee98d227fcef86c40c292ywvhtrkr.html"
+      ],
+      [
+        "BNC Amazonas",
+        "https://bncamazonas.com.br/poder/nao-tenho-provas-admite-flavio-ao-insistir-em-questionar-urnas"
+      ],
+      [
+        "SBT News",
+        "https://sbtnews.sbt.com.br/noticia/politica/tse-admite-acoes-contra-lula-alckmin-por-abuso-de-poder"
+      ]
+    ]
+  },
+  "exits": [
+    {
+      "n": "Eduardo Bolsonaro",
+      "role": "Irmão de Flávio, ex-deputado; mora nos EUA desde 2025",
+      "st": "yes",
+      "stl": "Defendeu a saída",
+      "q": "Se meu irmão não vencer, sou a favor de que ele deixe o país.",
+      "p": "Disse em 23/10, no programa americano Louder with Crowder, que a derrota deixaria Flávio exposto a processos. A fala veio depois de Lula dizer no debate da Band que Flávio perderia a imunidade. Em 27/10 chamou de mentira o rumor de que Flávio teria saído do país. Em 16/12, segundo o ND Mais, disse em entrevista ao Correio da Manhã que Flávio não vai voltar ao Brasil.",
+      "s": [
+        [
+          "Gazeta do Povo",
+          "https://www.gazetadopovo.com.br/eleicoes/2026/eduardo-bolsonaro-defende-que-flavio-deixe-o-brasil-se-for-derrotado-por-lula/"
+        ],
+        [
+          "CNN Brasil",
+          "https://www.cnnbrasil.com.br/eleicoes/eduardo-defende-saida-de-flavio-bolsonaro-do-pais-em-caso-de-derrota/"
+        ],
+        [
+          "SBT News",
+          "https://sbtnews.sbt.com.br/noticia/eleicoes/flavio-deve-deixar-o-brasil-se-perder-diz-eduardo-bolsonaro-1"
+        ],
+        [
+          "ND Mais",
+          "https://ndmais.com.br/politica/eduardo-bolsonaro-nega-suposta-fuga-de-flavio-e-ironiza-elon-musk-mandou-um-foguete/"
+        ],
+        [
+          "ND Mais",
+          "https://ndmais.com.br/politica/flavio-bolsonaro-nao-vai-voltar-ao-brasil-eua-senador/"
+        ]
+      ],
+      "r": "Conselho fraterno direto dos EUA, de quem já testou o produto e deixou avaliação cinco estrelas. E o roteiro tem coautor: foi Lula quem soltou no debate o \"você vai perder a imunidade\". Presidente que dá spoiler do próximo capítulo do adversário."
+    },
+    {
+      "n": "Flávio Bolsonaro",
+      "role": "Candidato derrotado; senador até 31/01/2027",
+      "st": "yes",
+      "stl": "Diz que pretende ficar nos EUA",
+      "q": "Eu nunca falei isso.",
+      "p": "Em 26/10 disse ter sido intimado pela PF a entregar os passaportes, por ordem de Alexandre de Moraes no inquérito de lavagem que o envolve e ao advogado Willer Tomaz. Segundo ele, a decisão se baseou na fala de Eduardo, e ele nega ter falado em sair do país. Disse que vai cumprir e chamou a medida de tentativa de intimidação. Visitou o pai em Brasília na manhã do mesmo dia. Ao deixar o Senado perde o foro especial. Na terça (27), disse em vídeo que nunca pensou em sair do país. Um site argentino relatou que ele teria embarcado rumo aos EUA; Rogério Marinho e Fabio Wajngarten negam, o governo argentino diz que ele não entrou no país, e a reportagem aponta que o paradeiro não está confirmado. Ele não entregou os passaportes no prazo; os advogados dizem não ter conseguido localizá-lo, e a PF cancelou os passaportes, inclusive o diplomático, por ordem de Moraes. Fontes ligadas à PF disseram à Gazeta do Povo e aliados ao Poder360 que ele saiu rumo aos EUA, mas o Poder360 reforça que não há confirmação oficial da saída; o PT pediu ao STF a prisão preventiva dele. Ainda na terça, aliados disseram à CNN Brasil que ele deixou o país com a família rumo aos EUA, e uma fonte do governo americano disse à Reuters que ele seguia para lá. A defesa diz que o último contato foi às 16h30 de segunda. Em 28/10, a Gazeta do Povo relatou que ele foi de jatinho à Argentina e seguiu para Miami, e o Correio Braziliense, citando a BBC, que ele chegou à Flórida e foi recebido por Eduardo; fontes da PF falam em passaporte italiano. Não há confirmação oficial nem declaração dele ou da defesa sobre a viagem, e o governo argentino havia negado entrada e pedido de asilo. Na tarde de 28/10, a PF disse em nota que a decisão de Moraes não autorizava prisão nem o caracteriza como foragido, que cancelou os passaportes comum e diplomático e que não há registro oficial de saída pelos postos de migração brasileiros. Em 28/10, uma carta dele divulgada nos EUA o apresentou como \"verdadeiro presidente eleito do Brasil\" (o trecho foi trocado depois por \"líder do Brasil\"), agradeceu a Trump e a Milei e disse que vai liderar a oposição de lá, segundo o Metrópoles. A CNN Brasil informou que ele entrou em Miami com o passaporte diplomático cancelado na véspera, com base em registros da fronteira americana, e que passou antes pela Argentina com passaporte italiano, segundo suas fontes. Trump disse ter autorizado a entrada dele e não quis comentar a carta; o presidente do TSE respondeu que a eleição ocorreu \"dentro da mais absoluta normalidade\". Em 30/10, numa live de Miami, voltou a questionar o resultado sem apresentar provas, segundo o Metrópoles. Em 2/11, segundo o Metrópoles, apareceu num culto em igreja brasileira na Flórida ao lado de Eduardo, a primeira aparição pública dele nos EUA. Em 2/11, segundo a CartaCapital, a defesa recorreu ao STF para anular a ordem sobre os passaportes e afastar Moraes do inquérito; não há decisão. Em 3/11, segundo o Metrópoles, tentou votar a PEC da Segurança a distância, mas o número novo não estava cadastrado no Senado; depois da reportagem, acessou o aplicativo e votou a favor. Em 4/11, segundo o Poder360, o senador Rogério Marinho defendeu a saída como \"decisão difícil\" e citou ameaças que Flávio teria recebido; segundo a Gazeta do Povo, Flávio usa a CPAC, na Flórida, para reorganizar a oposição. Em 5/11, segundo o Poder360, discursou no jantar da CPAC em Mar-a-Lago. Em 6/11, em entrevista à Folha publicada pelo BNC Amazonas, disse não ter provas de fraude e que não vai contestar o resultado na Justiça. Em entrevista ao New York Times, segundo o Gizmodo Brasil, disse ter organizado sozinho a saída, sem ajuda de governos ou aliados, e que não revelará a rota. Em 12/11, segundo a Folha reproduzida pelo Jornal de Brasília, esteve em Washington, deu entrevista à Reuters e, em live, disse ser contra a reeleição de Hugo Motta na Câmara. Em 15/11, segundo a Terra, que cita coluna de O Globo, visitou casas num condomínio de Boca Raton, na Flórida, em busca de moradia; ele rejeita o rótulo de fugitivo. Em 16/11, segundo a CartaCapital, o deputado Alencar Santana (PT-SP) e o grupo Prerrogativas pediram ao STF a prisão preventiva dele, o bloqueio do salário e a suspensão cautelar do mandato; as alegações são dos autores e não há decisão. Segundo o Portal do Rosas, que cita entrevista ao Epoch Times, ele disse que pretende pedir residência permanente nos EUA por meios legais. Em 20/11, segundo o Estado de Minas, Moraes votou no plenário virtual da Primeira Turma do STF para manter os passaportes cancelados e a proibição de deixar o país, e disse que a ordem foi descumprida; o julgamento seguia aberto, com votos pendentes. Em 30/11, segundo o Correio Regional, a Primeira Turma rejeitou por unanimidade o recurso dele e manteve os passaportes cancelados. Em 1/12, segundo o WSCOM, que cita coluna de Lauro Jardim, ele avalia voltar ao Brasil, mas espera a eleição para a Presidência do Senado, sem data definida, e segue procurando imóvel em Boca Raton. Em 22/11, segundo o Oh!Hoje, em entrevista à Fox News disse não ter provas de fraude porque é proibido de investigar; segundo o Área VIP, disse que pretende continuar nos EUA e fazer oposição ao governo. Em 23/11, segundo o Diário do RN, a deputada democrata Pramila Jayapal disse ao ICL Notícias que o Congresso americano deve investigar, a partir de 2027, a entrada dele nos EUA; não há apuração formalmente aberta. Em 27/11, segundo O Tempo e o Metrópoles, o ministro Flávio Dino suspendeu R$ 79,3 milhões em 14 emendas que ele apresentou ao Orçamento de 2027 enquanto estava nos EUA e deu cinco dias para o Senado explicar como ele exerce o mandato fora do país. Em 28/11, segundo O Tempo, ele acusou Dino de perseguição, chamou a decisão de \"malandragem jurídica\" e disse que vai recorrer ao presidente do STF, Edson Fachin; as alegações são dele, e não há decisão sobre o recurso. Em 9/12, segundo O Tempo, o Senado informou a Dino que ele não comunicou ausência do país nem pediu licença. Em 10/12, em entrevista ao site A Investigação, em Washington, disse que pretende permanecer nos EUA, que vê como inviável voltar nas condições atuais e que recebeu mais de 2 mil ameaças de morte; o número é informado por ele e não foi verificado. Em 10/12, em live com Eduardo, disse que Moraes autorizou a quebra do sigilo telemático das filhas e da esposa, o que não tem confirmação oficial; em 11/12, em entrevista, disse que não volta e que vai liderar a oposição dos EUA. Em 14/12, segundo a CNN Brasil, Moraes disse em decisão que ele está foragido da Justiça, ao negar suspender a ação por calúnia contra Lula, e mandou a PGR avaliar um acordo de não persecução penal; a defesa diz que ele quer conhecer os termos. Em 16/12, segundo o ND Mais, Eduardo disse em entrevista ao Correio da Manhã que ele não vai voltar ao Brasil \"devido à clara perseguição que existe\". Em 22/12, segundo o Terra, a PF fez buscas em endereços ligados a ele e ao advogado Willer Tomaz na Operação Aposta Fugaz, em inquérito do STF sobre lavagem de dinheiro e evasão de divisas ligada a bets; reportagens dizem que os dois estão fora do país, e não há decisão nem condenação.",
+      "s": [
+        [
+          "Exame",
+          "https://exame.com/brasil/vamos-pedir-anulacao-dessas-eleicoes-diz-flavio-bolsonaro-apos-vitoria-de-lula/"
+        ],
+        [
+          "Gazeta do Povo",
+          "https://www.gazetadopovo.com.br/eleicoes/2026/derrota-e-inqueritos-pressionam-futuro-de-flavio-irmao-sugeriu-que-ele-deixe-o-pais/"
+        ],
+        [
+          "ND Mais",
+          "https://ndmais.com.br/politica/flavio-bolsonaro-viajou-para-os-eua-onde-esta/"
+        ],
+        [
+          "Congresso em Foco",
+          "https://www.congressoemfoco.com.br/noticia/128189/deputados-pedem-apreensao-do-passaporte-de-flavio-apos-derrota"
+        ],
+        [
+          "Metrópoles",
+          "https://www.metropoles.com/colunas/neila-guimaraes/flavio-visita-bolsonaro-em-dia-de-tensao-por-risco-de-perder-passaporte"
+        ],
+        [
+          "Gazeta do Povo",
+          "https://www.gazetadopovo.com.br/republica/deputados-governistas-pedem-apreensao-passaporte-flavio-bolsonaro/"
+        ],
+        [
+          "Gazeta do Povo",
+          "https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-tem-passaportes-apreendidos-e-esta-proibido-de-deixar-o-pais/"
+        ],
+        [
+          "CartaCapital",
+          "https://www.cartacapital.com.br/politica/flavio-bolsonaro-diz-que-foi-intimado-a-entregar-passaporte-e-acusa-pf-de-intimidacao/"
+        ],
+        [
+          "Metrópoles",
+          "https://www.metropoles.com/brasil/flavio-teria-deixado-o-pais-rumo-aos-eua-diz-site-argentino-aliados-negam"
+        ],
+        [
+          "Terra",
+          "https://www.terra.com.br/noticias/brasil/policia/pf-apura-se-flavio-bolsonaro-deixou-o-brasil-apos-relato-de-site-argentino,c99f6a0890e385b6591e14f88937a02ct0f4g9a2.html"
+        ],
+        [
+          "Jornal Opção",
+          "https://www.jornalopcao.com.br/brasil/flavio-bolsonaro-nao-entrega-passaporte-no-prazo-e-pf-apura-se-senador-deixou-o-brasil-882947/"
+        ],
+        [
+          "Gazeta do Povo",
+          "https://www.gazetadopovo.com.br/republica/advogados-confirmam-nao-localizaram-flavio-entregar-passaportes/"
+        ],
+        [
+          "CNN Brasil",
+          "https://www.cnnbrasil.com.br/blogs/elijonasmaia/politica/pf-cancela-passaportes-de-flavio-bolsonaro-apos-decisao-de-moraes/"
+        ],
+        [
+          "CNN Brasil",
+          "https://www.cnnbrasil.com.br/politica/o-que-se-sabe-sobre-a-saida-de-flavio-bolsonaro-do-brasil/"
+        ],
+        [
+          "CNN Brasil",
+          "https://www.cnnbrasil.com.br/politica/autoridade-dos-eua-diz-a-reuters-que-flavio-esta-a-caminho-do-pais/"
+        ],
+        [
+          "Gazeta do Povo",
+          "https://www.gazetadopovo.com.br/republica/pf-confirma-flavio-bolsonaro-deixou-brasil/"
+        ],
+        [
+          "Gazeta do Povo",
+          "https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-desembarca-nos-estados-unidos-apos-proibicao-judicial/"
+        ],
+        [
+          "Correio Braziliense",
+          "https://www.correiobraziliense.com.br/politica/2026/10/7529196-flavio-bolsonaro-teria-chegado-aos-eua-pela-florida-diz-bbc.html"
+        ],
+        [
+          "Poder360",
+          "https://www.poder360.com.br/poder-justica/leia-a-cronologia-dos-fatos-que-levaram-flavio-bolsonaro-deixar-o-brasil/"
+        ],
+        [
+          "Jornal de Brasília",
+          "https://jornaldebrasilia.com.br/noticias/politica-e-poder/pf-apontou-risco-concreto-de-flavio-bolsonaro-fugir-do-pais-ao-pedir-apreensao-de-passaporte-a-moraes/"
+        ],
+        [
+          "Poder360",
+          "https://www.poder360.com.br/poder-justica/decisao-de-moraes-nao-autorizava-prisao-de-flavio-diz-pf/"
+        ],
+        [
+          "Metrópoles",
+          "https://www.metropoles.com/mundo/em-carta-flavio-se-declara-verdadeiro-presidente-eleito-do-brasil"
+        ],
+        [
+          "CNN Brasil",
+          "https://www.cnnbrasil.com.br/internacional/flavio-bolsonaro-entrou-nos-eua-com-passaporte-diplomatico-que-pf-cancelou/"
+        ],
+        [
+          "Metrópoles",
+          "https://www.metropoles.com/mundo/em-live-nos-eua-flavio-volta-a-questionar-resultado-das-eleicoes"
+        ],
+        [
+          "Metrópoles",
+          "https://www.metropoles.com/mundo/ao-lado-de-eduardo-flavio-faz-1a-aparicao-publica-nos-eua-apos-fuga"
+        ],
+        [
+          "CartaCapital",
+          "https://www.cartacapital.com.br/justica/flavio-bolsonaro-recorre-contra-ordem-de-apreensao-de-passaportes-e-pede-impedimento-de-moraes-no-caso/"
+        ],
+        [
+          "Metrópoles",
+          "https://www.metropoles.com/colunas/igor-gadelha/flavio-tenta-votar-pec-da-seguranca-dos-eua-mas-enfrenta-problemas"
+        ],
+        [
+          "Poder360",
+          "https://www.poder360.com.br/poder-partidos-politicos/rogerio-marinho-justifica-fuga-de-flavio-bolsonaro-do-brasil/"
+        ],
+        [
+          "Gazeta do Povo",
+          "https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-articula-oposicao-internacional-contra-o-governo-lula-nos-eua/"
+        ],
+        [
+          "Poder360",
+          "https://www.poder360.com.br/poder-internacional/jantar-de-evento-conservador-com-flavio-tem-ingressos-de-ate-r-519-mil/"
+        ],
+        [
+          "Gizmodo Brasil",
+          "https://www.gizmodo.com.br/flavio-bolsonaro-diz-que-levara-para-o-tumulo-segredo-sobre-sua-saida-do-pais-74315"
+        ],
+        [
+          "BNC Amazonas",
+          "https://bncamazonas.com.br/poder/nao-tenho-provas-admite-flavio-ao-insistir-em-questionar-urnas"
+        ],
+        [
+          "CartaCapital",
+          "https://www.cartacapital.com.br/politica/acao-pede-ao-stf-prisao-e-o-bloqueio-do-salario-de-flavio-bolsonaro/"
+        ],
+        [
+          "Portal do Rosas",
+          "https://mail.portaldorosas.com.br/2026/11/16/flavio-bolsonaro-pede-que-eleitores-americanos-mantenham-republicanos-na-casa-branca-em-2028-e-diz-que-buscara-residencia-permanente-nos-eua"
+        ],
+        [
+          "Estado de Minas",
+          "https://www.em.com.br/politica/2026/11/7541832-stf-moraes-vota-para-manter-passaporte-de-flavio-bolsonaro-retido.html"
+        ],
+        [
+          "ND Mais",
+          "https://ndmais.com.br/justica/moraes-decisao-passaportes-flavio-bolsonaro-willer-tomaz/"
+        ],
+        [
+          "Oh!Hoje",
+          "https://ohoje.com/2026/11/23/flavio-bolsonaro-diz-que-nao-apresentou-provas-de-fraude-eleitoral-porque-seria-impedido-de-investigar/"
+        ],
+        [
+          "Área VIP",
+          "https://www.areavip.com.br/noticias/politica/flavio-muda-discurso-e-anuncia-vou-permanecer-nos-eua/"
+        ],
+        [
+          "Diário do RN",
+          "https://diariodorn.com.br/com-maioria-no-congresso-democratas-abrirao-inquerito-sobre-flavio-bolsonaro-nos-eua/"
+        ],
+        [
+          "O Tempo",
+          "https://www.otempo.com.br/politica/judiciario/2026/11/27/dino-bloqueia-indicacao-de-emendas-de-flavio-bolsonaro-ao-orcamento-de-2027"
+        ],
+        [
+          "O Tempo",
+          "https://www.otempo.com.br/politica/congresso/2026/11/28/flavio-bolsonaro-acusa-dino-de-perseguicao-e-reage-a-suspensao-de-r-79-3-milhoes-em-emendas"
+        ],
+        [
+          "Correio Regional",
+          "https://correioregional.net/2026/12/01/stf-mantem-por-unanimidade-cancelados-os-passaportes-de-flavio-bolsonaro/"
+        ],
+        [
+          "WSCOM",
+          "https://wscom.com.br/destaque/destaque-do-dia/2026/12/01/flavio-bolsonaro-cogita-voltar-ao-brasil-eleicao-senado/"
+        ],
+        [
+          "O Tempo",
+          "https://www.otempo.com.br/politica/congresso/2026/12/9/senado-informa-a-dino-que-flavio-bolsonaro-nao-comunicou-ausencia-do-pais"
+        ],
+        [
+          "A Investigação",
+          "https://www.ainvestigacao.com/p/exclusivo-flavio-bolsonaro-descarta"
+        ],
+        [
+          "CNN Brasil",
+          "https://www.cnnbrasil.com.br/politica/moraes-nega-pedido-de-flavio-para-suspender-acao-por-calunia-a-lula/"
+        ],
+        [
+          "Terra",
+          "https://www.terra.com.br/noticias/brasil/politica/pf-faz-buscas-contra-flavio-bolsonaro-e-willer-em-operacao-sobre-lavagem-de-dinheiro-com-bets,cb8404f8f08bbbf1e2ecdfbf2cc9e3ebakijwhb9.html"
+        ],
+        [
+          "ND Mais",
+          "https://ndmais.com.br/politica/flavio-bolsonaro-nao-vai-voltar-ao-brasil-eua-senador/"
+        ]
+      ],
+      "r": "\"Eu nunca falei isso\" deu lugar a uma carta que fala bastante. Do exílio autodeclarado, o \"verdadeiro presidente eleito\" virou \"líder do Brasil\" em poucas horas: o único cargo da República que se muda no corretor."
+    },
+    {
+      "n": "Equipe e aliados da campanha",
+      "role": "Nikolas Ferreira, Lucas Pavanato, Alexandre Ramagem e outros",
+      "st": "no",
+      "stl": "Ninguém anunciou saída",
+      "p": "No dia da votação, aliados questionaram a prorrogação antes do resultado, mas nenhum falou em deixar o país. Eduardo e Alexandre Ramagem já vivem nos EUA; Ramagem, condenado a 16 anos pelo STF, disse que só voltaria com Flávio eleito.",
+      "s": [
+        [
+          "Metro 1",
+          "https://www.metro1.com.br/noticias/eleicoes-2026/190424,aliados-de-flavio-bolsonaro-questionam-eleicao-antes-do-resultado-e-levantam-suspeitas-de-golpe"
+        ]
+      ],
+      "r": "Ninguém anunciou mudança. Também, nem precisava: a ala internacional da campanha já estava instalada lá fora antes da primeira urna abrir. É a única campanha com escritório regional em outro país."
+    },
+    {
+      "n": "Pablo Marçal",
+      "role": "Influenciador, organizou o encontro de influenciadores da campanha",
+      "st": "unk",
+      "stl": "Não confirmado",
+      "p": "Circulou nas redes que ele prometeu sair do Brasil se Lula vencesse. A afirmação veio de um perfil de notícias, sem vídeo ou fala dele, e nenhum veículo confirmou. Famosos pró-Lula reagiram com ironia.",
+      "s": [
+        [
+          "BNews",
+          "https://www.bnews.com.br/noticias/entretenimento/famosos-comemoram-suposta-promessa-de-pablo-marcal-de-deixar-o-brasil-caso-lula-venca-eleicao-conte-com-a-gente.html"
+        ]
+      ],
+      "r": "Teve famoso querendo reconhecer firma da promessa em cartório. Marçal, até agora, não reconheceu nem o vídeo, que ninguém achou. Quem já estava com a carona pro aeroporto agendada pode cancelar sem multa."
+    }
+  ],
+  "news": [
+    {
+      "d": "2026-12-22",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "Willer Tomaz",
+        "Alexandre de Moraes"
+      ],
+      "h": "PF faz a Operação Aposta Fugaz, com buscas em endereços ligados a Flávio e ao advogado Willer Tomaz",
+      "p": "Segundo o Terra, a operação foi autorizada por Moraes em inquérito sobre lavagem de dinheiro e evasão de divisas ligada a bets; reportagens dizem que os dois estão fora do país. Tomaz nega lavagem; sobre Flávio, as reportagens divergem e não há nota da defesa. Investigação não é condenação.",
+      "r": "Nome de operação digno de thriller de streaming. Pelo menos o enredo respeita o fuso: elenco espalhado por países diferentes.",
+      "src": "Terra",
+      "u": "https://www.terra.com.br/noticias/brasil/politica/pf-faz-buscas-contra-flavio-bolsonaro-e-willer-em-operacao-sobre-lavagem-de-dinheiro-com-bets,cb8404f8f08bbbf1e2ecdfbf2cc9e3ebakijwhb9.html"
+    },
+    {
+      "d": "2026-12-22",
+      "g": "Flávio e campanha",
+      "who": [
+        "Carlos Bolsonaro",
+        "Flávio Bolsonaro"
+      ],
+      "h": "Carlos Bolsonaro diz que Flávio foi abandonado por aliados depois da operação da PF",
+      "p": "Segundo o Terra, a declaração veio no mesmo dia das buscas da Operação Aposta Fugaz.",
+      "r": "Na família Bolsonaro, até o diagnóstico de abandono vem por postagem e com data certa.",
+      "src": "Terra",
+      "u": "https://terra.com.br/noticias/brasil/politica/apos-operacao-da-pf-contra-lavagem-de-dinheiro-carlos-bolsonaro-diz-que-flavio-foi-abandonado-por-aliados,efb045a144468802c11e5a3ed4fb011a63km7t7q.html"
+    },
+    {
+      "d": "2026-12-20",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro"
+      ],
+      "h": "Flávio recebe ao menos R$ 31 mil em Super Chat nas lives feitas nos EUA",
+      "p": "Segundo a TV Sim Brasil, o valor soma seis lives desde que ele foi para os EUA; parte das doações veio com mensagens que contestam o resultado da eleição.",
+      "r": "Oposição de longe com receita de Super Chat: seis lives, R$ 31 mil e a convicção de que o resultado ainda merece mais um episódio.",
+      "src": "TV Sim Brasil",
+      "u": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/20/flavio-bolsonaro-recebe-31-mil-super-chat-eua"
+    },
+    {
+      "d": "2026-12-18",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "Rogério Marinho",
+        "Deltan Dallagnol"
+      ],
+      "h": "Em live, Flávio liga o caso Dallagnol à disputa pela Presidência do Senado e aposta em Marinho",
+      "p": "Segundo O Cafezinho, ele chamou o caso de perseguição política e defendeu voto aberto na eleição do Senado; as avaliações são dele.",
+      "r": "Defende voto aberto no Senado e já contou em quem aposta. Segredo, só o da rota da viagem, que ele mesmo disse que leva para o túmulo.",
+      "src": "O Cafezinho",
+      "u": "https://www.ocafezinho.com/2026-12-18/flavio-bolsonaro-ve-perseguicao-politica-e-aposta-em-rogerio-marinho-no-senado/"
+    },
+    {
+      "d": "2026-12-17",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "Eduardo Braga",
+        "Flávio Dino",
+        "Edson Fachin"
+      ],
+      "h": "Relator deixa as 14 emendas de Flávio, de R$ 79,4 milhões, fora do parecer do Orçamento de 2027",
+      "p": "Segundo o Metrópoles, o senador Eduardo Braga (MDB-AM) se baseou na suspensão determinada por Dino em novembro; a defesa de Flávio recorreu a Fachin para tentar derrubá-la.",
+      "r": "Catorze emendas entraram, nenhuma passou pela portaria. O Orçamento virou balada com lista, e a apelação foi direto pro gerente.",
+      "src": "Metrópoles",
+      "u": "https://www.metropoles.com/brasil/relator-do-orcamento-exclui-r-794-milhoes-em-emendas-de-flavio-bolsonaro"
+    },
+    {
+      "d": "2026-12-17",
+      "g": "Flávio e campanha",
+      "who": [
+        "Jair Bolsonaro",
+        "Flávio Bolsonaro",
+        "Alexandre de Moraes"
+      ],
+      "h": "Defesa de Jair Bolsonaro, em pedido assinado também por Flávio, quer reduzir a pena dele para 22 anos e 1 mês",
+      "p": "Segundo a Folhapress, no Estado de Minas, o pedido foi dirigido a Moraes na madrugada de quinta (17), depois de o STF validar a Lei da Dosimetria; a pena atual é de 27 anos e 3 meses.",
+      "r": "Depois de tanto discurso contra Moraes, o destinatário do pedido é Moraes. Nada aproxima tanto duas partes quanto o protocolo.",
+      "src": "Estado de Minas",
+      "u": "https://www.em.com.br/politica/2026/12/7555946-defesa-de-bolsonaro-pede-reducao-de-pena-por-trama-golpista-apos-stf-validar-dosimetria.html"
+    },
+    {
+      "d": "2026-12-17",
+      "g": "Música",
+      "who": [
+        "Gusttavo Lima",
+        "Marrone",
+        "Leonardo",
+        "Zezé Di Camargo",
+        "Randolfe Rodrigues",
+        "Magno Malta"
+      ],
+      "h": "No Senado, ataque de Magno Malta à verba da cultura é respondido com lista de dinheiro público pago a sertanejos",
+      "p": "Segundo o Estado de Minas, na noite de quarta (16) Randolfe Rodrigues (PT-AP) citou nomes como Gusttavo Lima, Bruno e Marrone, Leonardo e Zezé Di Camargo e Luciano; os valores são os apresentados pelo senador.",
+      "r": "O Senado descobriu um novo formato: um senador puxa o modão contra a cultura e o outro responde com o ranking das mais tocadas em planilha.",
+      "src": "Estado de Minas",
+      "u": "https://www.em.com.br/politica/2026/12/7555854-senador-do-pl-critica-mamatorio-da-cultura-e-lider-do-governo-rebate.html"
+    },
+    {
+      "d": "2026-12-16",
+      "g": "Flávio e campanha",
+      "who": [
+        "Eduardo Bolsonaro",
+        "Flávio Bolsonaro"
+      ],
+      "h": "Eduardo diz que Flávio não vai voltar ao Brasil e fala em perseguição",
+      "p": "Segundo o ND Mais, em entrevista a Paulo Cappelli, do Correio da Manhã, ele disse: \"Flávio não vai voltar ao Brasil devido à clara perseguição que existe.\"",
+      "r": "Flávio nem precisa mais convocar coletiva: o serviço de anúncio de planos pessoais foi terceirizado pro irmão.",
+      "src": "ND Mais",
+      "u": "https://ndmais.com.br/politica/flavio-bolsonaro-nao-vai-voltar-ao-brasil-eua-senador/"
+    },
+    {
+      "d": "2026-12-16",
+      "g": "Flávio e campanha",
+      "who": [
+        "Eduardo Bolsonaro",
+        "Nikolas Ferreira",
+        "Flávio Bolsonaro"
+      ],
+      "h": "Eduardo se diz \"decepcionado\" com Nikolas e reclama da demora dele para entrar na campanha de Flávio",
+      "p": "Segundo o BNews, em entrevista na terça (15) ele afirmou que esperava muito mais engajamento do deputado na candidatura do irmão.",
+      "r": "A eleição acabou em outubro e a DR de engajamento segue em dezembro. No ritmo atual, o segundo turno da mágoa vai até 2030.",
+      "src": "BNews",
+      "u": "https://www.bnews.com.br/noticias/politica/eduardo-bolsonaro-diz-estar-decepcionado-com-nikolas-ferreira-esperava-muito-mais.html"
+    },
+    {
+      "d": "2026-12-15",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "Eduardo Bolsonaro",
+        "Valdemar Costa Neto",
+        "Rogério Marinho"
+      ],
+      "h": "Flávio e Eduardo deixam a briga pelo comando do PL para depois das eleições no Congresso, dizem aliados",
+      "p": "Segundo a Agência O Globo, na Tribuna do Sertão, o acerto saiu da reunião com Valdemar em Miami; as eleições das Mesas estão previstas para fevereiro de 2027, e a nota do partido não cita a sucessão.",
+      "src": "Tribuna do Sertão",
+      "u": "https://www.tribunadosertao.com.br/poder-e-governo/2026/12/15/1044997-flavio-e-eduardo-decidem-adiar-discussao-sobre-comando-do-pl-para-apos-eleicoes-no-congresso-afirmam-aliados",
+      "r": "Trégua com data marcada: primeiro eles brigam pelo Congresso, depois pelo partido. É a primeira guerra interna com cronograma e senha de atendimento."
+    },
+    {
+      "d": "2026-12-14",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "Alexandre de Moraes",
+        "Lula"
+      ],
+      "h": "Moraes mantém a ação por calúnia contra Lula, diz que Flávio está foragido e manda a PGR avaliar acordo",
+      "p": "Segundo a CNN Brasil e a CartaCapital, a defesa queria suspender o processo e anular a notificação por edital para ser intimada em Miami; o acordo depende da PGR, da concordância dele e de homologação, e a defesa diz que ele quer conhecer os termos. A denúncia ainda não é condenação.",
+      "src": "CNN Brasil",
+      "u": "https://www.cnnbrasil.com.br/politica/moraes-nega-pedido-de-flavio-para-suspender-acao-por-calunia-a-lula/",
+      "r": "Pediu para ser intimado em Miami e ouviu que o endereço que vale é o do edital. Em compensação, o interesse em \"conhecer os termos\" do acordo chegou bem mais rápido que o recibo de entrega."
+    },
+    {
+      "d": "2026-12-14",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "Eduardo Bolsonaro",
+        "Ana Campagnolo"
+      ],
+      "h": "Flávio publica mensagem enigmática em meio ao racha entre aliados de Bolsonaro",
+      "p": "Segundo O Antagonista, a publicação veio durante a briga que opõe Eduardo à deputada estadual Ana Campagnolo, que Eduardo quer ver fora do PL.",
+      "src": "O Antagonista",
+      "u": "https://oantagonista.com.br/brasil/flavio-publica-mensagem-enigmatica-em-meio-a-racha-entre-aliados-de-bolsonaro/",
+      "r": "Mais um recado sem destinatário: na família, o bolsonarismo funciona por indireta, e quem se der por achado que responda no comentário."
+    },
+    {
+      "d": "2026-12-13",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "Eduardo Bolsonaro",
+        "Valdemar Costa Neto"
+      ],
+      "h": "Flávio chama de \"extremamente positiva e produtiva\" a conversa com Valdemar, mas a disputa pelo comando do PL continua",
+      "p": "Segundo o Correio Braziliense, depois do encontro em Miami os irmãos Bolsonaro querem o comando da Fundação Álvaro Valle e um partido alinhado ao pai, e Valdemar quer manter o controle da sigla.",
+      "src": "Correio Braziliense",
+      "u": "https://www.correiobraziliense.com.br/politica/2026/12/7553561-cla-bolsonaro-luta-para-manter-controle-do-pl.html",
+      "r": "Reunião \"extremamente positiva e produtiva\" que termina com cada lado querendo o controle: no PL, o consenso é que alguém precisa ceder, e que seja o outro."
+    },
+    {
+      "d": "2026-12-12",
+      "g": "Flávio e campanha",
+      "who": [
+        "Eduardo Bolsonaro",
+        "Ana Campagnolo",
+        "Valdemar Costa Neto",
+        "Flávio Bolsonaro"
+      ],
+      "h": "Eduardo confirma que pediu a Valdemar a expulsão de Ana Campagnolo do PL",
+      "p": "Segundo O Antagonista, o estopim foi uma publicação dela que contestou uma fala de Flávio sobre a força do bolsonarismo; o pedido passará pelo Conselho de Ética, e a deputada acusa os filhos de Bolsonaro de tentar tirá-la do partido.",
+      "src": "O Antagonista",
+      "u": "https://oantagonista.com.br/brasil/eduardo-bolsonaro-confirma-pedido-de-expulsao-de-ana-campagnolo-do-pl/",
+      "r": "A eleição era contra o PT, mas o mata-mata ficou dentro do PL. Discordou de uma fala sobre a força do bolsonarismo e ganhou uma demonstração prática."
+    },
+    {
+      "d": "2026-12-12",
+      "g": "Flávio e campanha",
+      "who": [
+        "Michelle Bolsonaro",
+        "Flávio Bolsonaro"
+      ],
+      "h": "Michelle responde a Flávio: \"Continuo cuidando e amando o meu marido. Minha aliança é com ele.\"",
+      "p": "Segundo a Gazeta Brasil, a resposta veio num comentário no Instagram, depois de ele dizer que ela \"não é tão jairzista assim\" por não apoiar Rogério Marinho ao Senado.",
+      "src": "Gazeta Brasil",
+      "u": "https://gazetabrasil.com.br/politica/2026/12/12/michelle-bolsonaro-responde-a-flavio-apos-ser-chamada-de-nao-tao-jairzista/",
+      "r": "Flávio aplicou a prova de jairzismo e Michelle respondeu nos comentários. A reunião de família agora precisa de moderador e botão de denunciar."
+    },
+    {
+      "d": "2026-12-12",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "Eduardo Bolsonaro"
+      ],
+      "h": "Financial Times diz que Flávio está isolado e que a família perde influência, segundo a Tribuna do Sertão",
+      "p": "A reportagem da Tribuna do Sertão resume a análise do jornal britânico; a leitura de isolamento é do jornal.",
+      "src": "Tribuna do Sertão",
+      "u": "https://www.tribunadosertao.com.br/politica/2026/12/12/1043178-flavio-bolsonaro-esta-isolado-e-familia-perde-influencia-diz-financial-times",
+      "r": "Isolado, segundo o Financial Times, mas com live, entrevista e nota pública toda semana. Pelo visto o isolamento é de convidado, não de microfone."
+    },
+    {
+      "d": "2026-12-11",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "Lula",
+        "Geraldo Alckmin"
+      ],
+      "h": "Flávio diz ter entrado no TSE com ação para cassar a chapa de Lula e cita quase R$ 100 bilhões em créditos",
+      "p": "Segundo a TV Sim Brasil, a ação questiona 35 medidas provisórias e decretos; as alegações são dele, e não há decisão do TSE.",
+      "r": "Disse que não ia contestar na Justiça e acabou anunciando ação na Justiça. A temporada 2 sempre desrespeita o final da temporada 1.",
+      "src": "TV Sim Brasil",
+      "u": "https://tvsimbrasil.com.br/brasil/eleicoes-2026/noticia/2026/12/11/flavio-cita-quase-100-bi-tentar-cassar-chapa-lula-tse"
+    },
+    {
+      "d": "2026-12-11",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "Edson Fachin",
+        "Flávio Dino",
+        "Alencar Santana"
+      ],
+      "h": "Flávio pede a Fachin que libere os R$ 79,3 milhões em emendas suspensas por Dino e que o caso seja sorteado de novo",
+      "p": "Segundo o Metrópoles, o pedido foi feito na quarta (9); a defesa diz que a petição do deputado Alencar Santana chegou a Dino de forma indevida, e não há decisão de Fachin.",
+      "src": "Metrópoles",
+      "u": "https://www.metropoles.com/colunas/grande-angular/flavio-aciona-fachin-para-tentar-desbloquear-r-79-milhoes-em-emendas",
+      "r": "De Miami, Flávio pede as emendas de volta e um novo sorteio de relator. É a Mega-Sena do Supremo: se o número não agradou, pede para rodar o globo outra vez."
+    },
+    {
+      "d": "2026-12-11",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "Michelle Bolsonaro",
+        "Rogério Marinho"
+      ],
+      "h": "Flávio diz que Michelle \"não é tão jairzista assim\" por não apoiar Rogério Marinho ao Senado",
+      "p": "Segundo o Metrópoles, em entrevista a Claudio Dantas ele chamou a posição da madrasta de incoerência e preferiu deixar o pai conduzir a situação; a eleição da Presidência do Senado é em fevereiro de 2027.",
+      "src": "Metrópoles",
+      "u": "https://www.metropoles.com/brasil/flavio-critica-michelle-por-nao-apoiar-marinho-nao-e-tao-jairista-assim",
+      "r": "Criou o jairzômetro, e a régua é o voto no Marinho. A direita que prometia unir o país ainda está na fase de medir quem é jairzista o bastante."
+    },
+    {
+      "d": "2026-12-11",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "Eduardo Bolsonaro",
+        "Valdemar Costa Neto"
+      ],
+      "h": "Nos EUA, Flávio e Eduardo pedem a Valdemar o comando da Fundação Álvaro Valle, do PL",
+      "p": "Segundo o SBT News, o encontro foi na sexta (11), em meio à crise com Nikolas Ferreira; os irmãos querem mais bolsonaristas nas instâncias do partido, e não há resposta pública de Valdemar sobre o pedido.",
+      "src": "SBT News",
+      "u": "https://sbtnews.sbt.com.br/noticia/politica/nos-eua-flavio-e-eduardo-pedem-para-comandar-fundacao-do-pl",
+      "r": "Reunião nos EUA para pedir a fundação de formação política do PL. A primeira matéria do curso deve ser Como Liderar o Partido à Distância."
+    },
+    {
+      "d": "2026-12-11",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "Valdemar Costa Neto"
+      ],
+      "h": "Flávio diz que Valdemar toca o PL de forma \"unipessoal\" e que \"do jeito que está, está ruim\"",
+      "p": "Segundo o Agora RN, em entrevista a Augusto Nunes ele disse querer uma conversa franca com o presidente do PL sobre rumos e sucessão do partido, sem querer abrir disputa.",
+      "src": "Agora RN",
+      "u": "https://agorarn.com.br/politica/flavio-bolsonaro-critica-comando-valdemar-pl-situacao-esta-ruim/",
+      "r": "Quer uma conversa \"muito franca\" com Valdemar, o mesmo que atravessou o continente para tentar trazê-lo de volta. A franqueza vai precisar de bom sinal de internet."
+    },
+    {
+      "d": "2026-12-11",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "Valdemar Costa Neto"
+      ],
+      "h": "Flávio descarta voltar ao Brasil e diz que vai liderar a oposição dos EUA: \"quem quiser me seguir, que siga\"",
+      "p": "Segundo A Crítica, a fala veio em entrevista a Claudio Dantas, enquanto Valdemar estava nos EUA para convencê-lo a voltar; o resultado da reunião marcada para sexta (11) não foi confirmado.",
+      "src": "A Crítica",
+      "u": "https://acritica.net/politica/flavio-descarta-retorno-brasil-valdemar/",
+      "r": "Convite para seguir o líder com a ressalva de que o líder não passa por aqui. O \"siga-me\" agora vem com fuso horário."
+    },
+    {
+      "d": "2026-12-11",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "Alexandre de Moraes"
+      ],
+      "h": "Em live, Flávio diz que Moraes autorizou a quebra de sigilo telemático de suas filhas e da esposa; não há confirmação oficial",
+      "p": "Segundo o Brasil 247, que relata a fala dele, o caso corre sob sigilo e o advogado diz ter visto uma decisão de acesso, mas ainda sem acesso integral aos autos; Flávio chamou a apuração de perseguição política.",
+      "src": "Brasil 247",
+      "u": "https://www.brasil247.com/brasil/flavio-bolsonaro-acusa-moraes-de-ordenar-quebra-de-sigilo-de-suas-filhas/",
+      "r": "Falar de um processo sob segredo de justiça numa live com chat aberto é um jeito novo de guardar sigilo: só quem estiver assistindo fica sabendo."
+    },
+    {
+      "d": "2026-12-10",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro"
+      ],
+      "h": "Flávio diz que pretende ficar nos EUA e vê como inviável voltar ao Brasil nas condições atuais",
+      "p": "Em entrevista ao site A Investigação, em Washington, ele afirmou ter recebido mais de 2 mil ameaças de morte; o número é informado por ele e não foi verificado.",
+      "src": "A Investigação",
+      "u": "https://www.ainvestigacao.com/p/exclusivo-flavio-bolsonaro-descarta",
+      "r": "\"Condições atuais\" é a expressão preferida de quem não quer marcar data. O calendário de 2027 já pode ser impresso sem esse compromisso."
+    },
+    {
+      "d": "2026-12-10",
+      "g": "Flávio e campanha",
+      "who": [
+        "Nikolas Ferreira",
+        "Eduardo Bolsonaro"
+      ],
+      "h": "Nikolas descarta sair do PL e diz que os ataques só param quando ele for \"escravo deles\"",
+      "p": "Segundo a Tribuna do Sertão, em entrevista à CNN ele disse que a briga é de um lado só há anos e rejeitou deixar o partido, como Eduardo havia sugerido.",
+      "src": "Tribuna do Sertão",
+      "u": "https://www.tribunadosertao.com.br/politica/2026/12/10/1042207-nikolas-reage-a-eduardo-e-diz-que-nao-saira-do-pl-so-vao-parar-quando-eu-for-escravo-deles",
+      "r": "Ficar num lugar onde, segundo ele, os ataques não vão parar é o espírito de grupo de família: todo mundo reclama e ninguém sai primeiro."
+    },
+    {
+      "d": "2026-12-10",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "Rogério Carvalho"
+      ],
+      "h": "Flávio recomenda arquivar projeto que criminaliza o domínio territorial por facções e milícias",
+      "p": "Segundo O Liberal, com o Estadão Conteúdo, ele argumenta que uma lei de 2026 já trata do tema; o projeto, do senador Rogério Carvalho (PT-SE), ficou mais de 500 dias sem parecer.",
+      "src": "O Liberal",
+      "u": "https://www.oliberal.com/politica/flavio-bolsonaro-recomenda-arquivamento-do-projeto-que-pune-milicias-1.1203331",
+      "r": "Mais de 500 dias esperando um parecer para ouvir que o assunto já está resolvido. O projeto envelheceu na gaveta e saiu com recomendação de voltar para ela."
+    },
+    {
+      "d": "2026-12-09",
+      "g": "Flávio e campanha",
+      "who": [
+        "Valdemar Costa Neto",
+        "Nikolas Ferreira",
+        "Flávio Bolsonaro",
+        "Eduardo Bolsonaro"
+      ],
+      "h": "Valdemar defende Nikolas, vai aos EUA e quer convencer Flávio a voltar ao Brasil",
+      "p": "Segundo a Gazeta do Povo, o presidente do PL chamou o deputado de \"fenômeno que tem que ser preservado\" e disse que Flávio é \"dono de 60 milhões de votos\".",
+      "src": "Gazeta do Povo",
+      "u": "https://www.gazetadopovo.com.br/republica/valdemar-defende-nikolas-briga-eduardo-cobra-volta-flavio-bolsonaro/",
+      "r": "Valdemar vai de avião resolver briga que explodiu na internet. Leva na mala um fenômeno para preservar, 60 milhões de votos para lembrar e muita saliva."
+    },
+    {
+      "d": "2026-12-09",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "Flávio Dino"
+      ],
+      "h": "Senado informa a Dino que Flávio não comunicou ausência do país nem pediu licença",
+      "p": "Segundo O Tempo, a Casa confirmou a suspensão das 14 emendas, de R$ 79,3 milhões, e informou que ele registrou presença remota em dez sessões entre 28/10 e 2/12.",
+      "src": "O Tempo",
+      "u": "https://www.otempo.com.br/politica/congresso/2026/12/9/senado-informa-a-dino-que-flavio-bolsonaro-nao-comunicou-ausencia-do-pais",
+      "r": "Dez presenças pelo sistema remoto e nenhum aviso de viagem nos registros. Para marcar ponto, o aplicativo; para avisar que saiu, pelo visto faltou botão."
+    },
+    {
+      "d": "2026-12-09",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "UNE",
+        "Kassio Nunes Marques"
+      ],
+      "h": "TSE julga de sexta (11) a 17/12 pedido de Flávio para multar a UNE por publicação na campanha",
+      "p": "Segundo a TV Sim Brasil, o relator, Nunes Marques, mandou remover o post em outubro porque pessoa jurídica não pode fazer propaganda eleitoral na internet.",
+      "src": "TV Sim Brasil",
+      "u": "https://tvsimbrasil.com.br/brasil/eleicoes-2026/noticia/2026/12/09/tse-julga-acao-flavio-bolsonaro-contra-une-vorcaro",
+      "r": "A eleição acabou em outubro, mas o post segue em campanha e ainda vai a plenário. O segundo turno do Instagram é sempre em dezembro."
+    },
+    {
+      "d": "2026-12-07",
+      "g": "Flávio e campanha",
+      "who": [
+        "Eduardo Bolsonaro",
+        "Nikolas Ferreira"
+      ],
+      "h": "Eduardo diz que Nikolas deveria sair do PL e sobe o tom da briga no partido",
+      "p": "Segundo o Estado de Minas, Eduardo escreveu no X que o deputado sairia \"se tivesse dignidade\", depois de Nikolas republicar um vídeo da deputada estadual Ana Campagnolo, criticada pela família.",
+      "src": "Estado de Minas",
+      "u": "https://www.em.com.br/politica/2026/12/7550691-eduardo-bolsonaro-diz-que-nikolas-deveria-sair-do-pl-se-tivesse-dignidade.html",
+      "r": "A oposição ao governo vai muito bem, obrigado: está ocupadíssima fazendo oposição a si mesma. Começou com um \"boa sorte\" ao ministro e já chegou na porta de saída."
+    },
+    {
+      "d": "2026-12-07",
+      "g": "Flávio e campanha",
+      "who": [
+        "Valdemar Costa Neto",
+        "Eduardo Bolsonaro"
+      ],
+      "h": "Valdemar vai a Miami nesta semana para conversar com Eduardo em meio ao racha no PL",
+      "p": "Segundo a coluna de Igor Gadelha, no Metrópoles, o encontro ocorre enquanto a ala ideológica critica a cúpula do partido por abrir diálogo com o governo Lula.",
+      "src": "Metrópoles",
+      "u": "https://metropoles.com/colunas/igor-gadelha/valdemar-viaja-aos-eua-para-encontrar-eduardo",
+      "r": "O PL inaugurou a DR internacional. Quando a reunião de pacificação do partido exige passaporte, a paz já está cotada em dólar."
+    },
+    {
+      "d": "2026-12-07",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro"
+      ],
+      "h": "Em \"textão enigmático\", Flávio cobra lealdade e fala em \"traíras\" sem citar nomes",
+      "p": "Segundo o Diário do Grande ABC, o texto publicado no domingo (6) critica quem se diz de direita mas rejeita o bolsonarismo; seguidores o associaram a Nikolas Ferreira e a Tarcísio de Freitas.",
+      "src": "Diário do Grande ABC",
+      "u": "https://www.dgabc.com.br/Noticia/4372795/flavio-bolsonaro-cobra-lealdade-e-critica-afastamento-do-bolsonarismo",
+      "r": "Enigma tão difícil que os seguidores resolveram antes do café. Indireta com título de indireta é o equivalente político do status de WhatsApp às três da manhã."
+    },
+    {
+      "d": "2026-12-05",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "Eduardo Bolsonaro",
+        "Valdemar Costa Neto",
+        "Nikolas Ferreira"
+      ],
+      "h": "Filhos de Bolsonaro entram em rota de colisão com Valdemar e Nikolas depois da eleição",
+      "p": "Segundo a Tribuna do Sertão, Eduardo questionou nas redes a posição de Nikolas, que disse torcer para o Brasil dar certo \"independentemente de quem governe\", e citou a relação entre Milei e a Espanha; Flávio criticou Valdemar por dizer que o PL \"tomou um baile\".",
+      "src": "Tribuna do Sertão",
+      "u": "https://www.tribunadosertao.com.br/poder-e-governo/2026/12/05/1037612-de-indiretas-a-nikolas-a-resposta-a-valdemar-filhos-de-bolsonaro-entram-em-colisao-com-liderancas-do-pl-apos-eleicoes",
+      "r": "A oposição ao governo Lula está tão dedicada que já sobrou até para a oposição interna. Falta só combinar quem faz oposição à oposição."
+    },
+    {
+      "d": "2026-12-05",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro"
+      ],
+      "h": "Quase 100 mil seguidores deixam o Instagram de Flávio em um mês, aponta levantamento",
+      "p": "Segundo a Agenda do Poder, com dados do Social Blade, cerca de 87 mil saíram nas últimas duas semanas; os números, sozinhos, não permitem determinar o motivo.",
+      "src": "Agenda do Poder",
+      "u": "https://agendadopoder.com.br/flavio-bolsonaro-perde-quase-100-mil-seguidores-no-instagram-em-um-mes/",
+      "r": "O Social Blade conta quem saiu, mas não conta o motivo. Em tempos de racha, cada ala já pode escolher a explicação que mais lhe convém."
+    },
+    {
+      "d": "2026-12-05",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "Valdemar Costa Neto"
+      ],
+      "h": "Flávio tenta ditar os rumos do PL e bate de frente com o pragmatismo de Valdemar",
+      "p": "Segundo a CartaCapital, ele disse em live \"Ou você tá de um lado ou tá de outro\", rejeitou apoio do partido a indicações de Lula ao STF e admitiu que a tarefa é mais difícil estando nos EUA.",
+      "src": "CartaCapital",
+      "u": "https://www.cartacapital.com.br/politica/flavio-bolsonaro-quer-ditar-os-rumos-do-pl-e-bate-de-frente-com-pragmatismo-de-valdemar/",
+      "r": "Ou está de um lado ou de outro, avisa o senador, que admite que o lado de cá da chamada de vídeo complica um pouco. Comando de partido em home office tem limite."
+    },
+    {
+      "d": "2026-12-04",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "Valdemar Costa Neto",
+        "Lula"
+      ],
+      "h": "Flávio reage a Valdemar e diz que não há espaço para o PL se aproximar do governo Lula",
+      "p": "Segundo o 1News, do Correio Braziliense, em vídeos de quinta (3) ele disse que \"não tem papo com o atual governo\" e contestou a sinalização de apoio a indicações ao STF, depois de o presidente do PL falar à GloboNews em conversar com Lula.",
+      "src": "Correio Braziliense",
+      "u": "https://1news.correiobraziliense.com.br/noticia/915327/noticias/flavio-bolsonaro-reage-a-valdemar-em-live-e-dispara-o-pl-vai-apoiar-p-nenhuma-04122026",
+      "r": "Não tem papo com o governo, decretou Flávio. Já com o presidente do próprio partido tem papo de sobra, só que em formato de bronca em vídeo."
+    },
+    {
+      "d": "2026-12-04",
+      "g": "Flávio e campanha",
+      "who": [
+        "Nikolas Ferreira",
+        "Eduardo Bolsonaro",
+        "Carlos Bolsonaro",
+        "Jair Renan Bolsonaro"
+      ],
+      "h": "Nikolas deixa de seguir Eduardo, Carlos e Jair Renan no Instagram depois de indiretas",
+      "p": "Segundo O Tempo, o atrito começou quando Nikolas desejou sucesso a Trabuco, escolhido por Lula para a Fazenda; Eduardo reagiu sem citar nomes. Nikolas segue Jair, Michelle e Flávio.",
+      "src": "O Tempo",
+      "u": "https://www.otempo.com.br/politica/2026/12/4/nikolas-ferreira-deixa-de-seguir-carlos-e-eduardo-bolsonaro-apos-indiretas",
+      "r": "Um boa sorte a ministro, indiretas em série e três unfollows. A direita descobriu que o botão de deixar de seguir também faz articulação política."
+    },
+    {
+      "d": "2026-12-04",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "PL"
+      ],
+      "h": "Integrantes do PL duvidam, em reserva, que Flávio consiga liderar a direita a partir dos EUA",
+      "p": "Segundo texto da Veja reproduzido pela Prensa Mercosur, eles veem a saída do país como erro estratégico; um aliado, não identificado, disse: \"Em dois anos acaba o capital político dele\".",
+      "src": "Veja via Prensa Mercosur",
+      "u": "https://prensamercosur.org/2026/12/04/estados-unidos-a-duvida-de-aliados-sobre-a-lideranca-de-flavio-bolsonaro-nos-eua/",
+      "r": "Aliado já dá prazo de validade ao capital político, mas sem assinar embaixo. Sinceridade no partido, só no modo anônimo."
+    },
+    {
+      "d": "2026-12-01",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "Lauro Jardim"
+      ],
+      "h": "Flávio avalia voltar ao Brasil, mas diz esperar a eleição para a Presidência do Senado, segundo reportagem",
+      "p": "Segundo o WSCOM, que cita coluna de Lauro Jardim, ele ainda não definiu data e, ao mesmo tempo, mantém os planos de permanecer nos EUA e procura imóvel para alugar em Boca Raton.",
+      "src": "WSCOM",
+      "u": "https://wscom.com.br/destaque/destaque-do-dia/2026/12/01/flavio-bolsonaro-cogita-voltar-ao-brasil-eleicao-senado/",
+      "r": "Volta ao Brasil com data em aberto e aluguel na Flórida em andamento: o plano é ficar com um pé em cada lugar, e o calendário só decide depois que a eleição do Senado disser o que fazer."
+    },
+    {
+      "d": "2026-12-01",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "Alexandre de Moraes",
+        "Flávio Dino",
+        "Cristiano Zanin",
+        "Cármen Lúcia"
+      ],
+      "h": "Primeira Turma do STF rejeita por unanimidade o recurso de Flávio e mantém cancelados os passaportes dele",
+      "p": "Segundo o Correio Regional, o plenário virtual terminou em 30/11 com votos de Moraes (relator), Dino, Zanin e Cármen Lúcia; a proibição de contato com o advogado Willer Tomaz também continua. Flávio nega irregularidades, e a decisão não é condenação.",
+      "src": "Correio Regional",
+      "u": "https://correioregional.net/2026/12/01/stf-mantem-por-unanimidade-cancelados-os-passaportes-de-flavio-bolsonaro/",
+      "r": "Quatro votos a zero: o placar mais folgado que Flávio viu desde o segundo turno, só que do outro lado. Pelo menos a defesa não corre risco de ficar sem agenda."
+    }
   ]
- },
- "exits": [
-  {
-   "n": "Eduardo Bolsonaro",
-   "role": "Irmão de Flávio, ex-deputado; mora nos EUA desde 2025",
-   "st": "yes",
-   "stl": "Defendeu a saída",
-   "q": "Se meu irmão não vencer, sou a favor de que ele deixe o país.",
-   "p": "Disse em 23/10, no programa americano Louder with Crowder, que a derrota deixaria Flávio exposto a processos. A fala veio depois de Lula dizer no debate da Band que Flávio perderia a imunidade. Em 27/10 chamou de mentira o rumor de que Flávio teria saído do país. Em 16/12, segundo o ND Mais, disse em entrevista ao Correio da Manhã que Flávio não vai voltar ao Brasil.",
-   "s": [
-    [
-     "Gazeta do Povo",
-     "https://www.gazetadopovo.com.br/eleicoes/2026/eduardo-bolsonaro-defende-que-flavio-deixe-o-brasil-se-for-derrotado-por-lula/"
-    ],
-    [
-     "CNN Brasil",
-     "https://www.cnnbrasil.com.br/eleicoes/eduardo-defende-saida-de-flavio-bolsonaro-do-pais-em-caso-de-derrota/"
-    ],
-    [
-     "SBT News",
-     "https://sbtnews.sbt.com.br/noticia/eleicoes/flavio-deve-deixar-o-brasil-se-perder-diz-eduardo-bolsonaro-1"
-    ],
-    [
-     "ND Mais",
-     "https://ndmais.com.br/politica/eduardo-bolsonaro-nega-suposta-fuga-de-flavio-e-ironiza-elon-musk-mandou-um-foguete/"
-    ],
-    [
-     "ND Mais",
-     "https://ndmais.com.br/politica/flavio-bolsonaro-nao-vai-voltar-ao-brasil-eua-senador/"
-    ]
-   ],
-   "r": "Conselho fraterno direto dos EUA, de quem já testou o produto e deixou avaliação cinco estrelas. E o roteiro tem coautor: foi Lula quem soltou no debate o \"você vai perder a imunidade\". Presidente que dá spoiler do próximo capítulo do adversário."
-  },
-  {
-   "n": "Flávio Bolsonaro",
-   "role": "Candidato derrotado; senador até 31/01/2027",
-   "st": "yes",
-   "stl": "Diz que pretende ficar nos EUA",
-   "q": "Eu nunca falei isso.",
-   "p": "Em 26/10 disse ter sido intimado pela PF a entregar os passaportes, por ordem de Alexandre de Moraes no inquérito de lavagem que o envolve e ao advogado Willer Tomaz. Segundo ele, a decisão se baseou na fala de Eduardo, e ele nega ter falado em sair do país. Disse que vai cumprir e chamou a medida de tentativa de intimidação. Visitou o pai em Brasília na manhã do mesmo dia. Ao deixar o Senado perde o foro especial. Na terça (27), disse em vídeo que nunca pensou em sair do país. Um site argentino relatou que ele teria embarcado rumo aos EUA; Rogério Marinho e Fabio Wajngarten negam, o governo argentino diz que ele não entrou no país, e a reportagem aponta que o paradeiro não está confirmado. Ele não entregou os passaportes no prazo; os advogados dizem não ter conseguido localizá-lo, e a PF cancelou os passaportes, inclusive o diplomático, por ordem de Moraes. Fontes ligadas à PF disseram à Gazeta do Povo e aliados ao Poder360 que ele saiu rumo aos EUA, mas o Poder360 reforça que não há confirmação oficial da saída; o PT pediu ao STF a prisão preventiva dele. Ainda na terça, aliados disseram à CNN Brasil que ele deixou o país com a família rumo aos EUA, e uma fonte do governo americano disse à Reuters que ele seguia para lá. A defesa diz que o último contato foi às 16h30 de segunda. Em 28/10, a Gazeta do Povo relatou que ele foi de jatinho à Argentina e seguiu para Miami, e o Correio Braziliense, citando a BBC, que ele chegou à Flórida e foi recebido por Eduardo; fontes da PF falam em passaporte italiano. Não há confirmação oficial nem declaração dele ou da defesa sobre a viagem, e o governo argentino havia negado entrada e pedido de asilo. Na tarde de 28/10, a PF disse em nota que a decisão de Moraes não autorizava prisão nem o caracteriza como foragido, que cancelou os passaportes comum e diplomático e que não há registro oficial de saída pelos postos de migração brasileiros. Em 28/10, uma carta dele divulgada nos EUA o apresentou como \"verdadeiro presidente eleito do Brasil\" (o trecho foi trocado depois por \"líder do Brasil\"), agradeceu a Trump e a Milei e disse que vai liderar a oposição de lá, segundo o Metrópoles. A CNN Brasil informou que ele entrou em Miami com o passaporte diplomático cancelado na véspera, com base em registros da fronteira americana, e que passou antes pela Argentina com passaporte italiano, segundo suas fontes. Trump disse ter autorizado a entrada dele e não quis comentar a carta; o presidente do TSE respondeu que a eleição ocorreu \"dentro da mais absoluta normalidade\". Em 30/10, numa live de Miami, voltou a questionar o resultado sem apresentar provas, segundo o Metrópoles. Em 2/11, segundo o Metrópoles, apareceu num culto em igreja brasileira na Flórida ao lado de Eduardo, a primeira aparição pública dele nos EUA. Em 2/11, segundo a CartaCapital, a defesa recorreu ao STF para anular a ordem sobre os passaportes e afastar Moraes do inquérito; não há decisão. Em 3/11, segundo o Metrópoles, tentou votar a PEC da Segurança a distância, mas o número novo não estava cadastrado no Senado; depois da reportagem, acessou o aplicativo e votou a favor. Em 4/11, segundo o Poder360, o senador Rogério Marinho defendeu a saída como \"decisão difícil\" e citou ameaças que Flávio teria recebido; segundo a Gazeta do Povo, Flávio usa a CPAC, na Flórida, para reorganizar a oposição. Em 5/11, segundo o Poder360, discursou no jantar da CPAC em Mar-a-Lago. Em 6/11, em entrevista à Folha publicada pelo BNC Amazonas, disse não ter provas de fraude e que não vai contestar o resultado na Justiça. Em entrevista ao New York Times, segundo o Gizmodo Brasil, disse ter organizado sozinho a saída, sem ajuda de governos ou aliados, e que não revelará a rota. Em 12/11, segundo a Folha reproduzida pelo Jornal de Brasília, esteve em Washington, deu entrevista à Reuters e, em live, disse ser contra a reeleição de Hugo Motta na Câmara. Em 15/11, segundo a Terra, que cita coluna de O Globo, visitou casas num condomínio de Boca Raton, na Flórida, em busca de moradia; ele rejeita o rótulo de fugitivo. Em 16/11, segundo a CartaCapital, o deputado Alencar Santana (PT-SP) e o grupo Prerrogativas pediram ao STF a prisão preventiva dele, o bloqueio do salário e a suspensão cautelar do mandato; as alegações são dos autores e não há decisão. Segundo o Portal do Rosas, que cita entrevista ao Epoch Times, ele disse que pretende pedir residência permanente nos EUA por meios legais. Em 20/11, segundo o Estado de Minas, Moraes votou no plenário virtual da Primeira Turma do STF para manter os passaportes cancelados e a proibição de deixar o país, e disse que a ordem foi descumprida; o julgamento seguia aberto, com votos pendentes. Em 30/11, segundo o Correio Regional, a Primeira Turma rejeitou por unanimidade o recurso dele e manteve os passaportes cancelados. Em 1/12, segundo o WSCOM, que cita coluna de Lauro Jardim, ele avalia voltar ao Brasil, mas espera a eleição para a Presidência do Senado, sem data definida, e segue procurando imóvel em Boca Raton. Em 22/11, segundo o Oh!Hoje, em entrevista à Fox News disse não ter provas de fraude porque é proibido de investigar; segundo o Área VIP, disse que pretende continuar nos EUA e fazer oposição ao governo. Em 23/11, segundo o Diário do RN, a deputada democrata Pramila Jayapal disse ao ICL Notícias que o Congresso americano deve investigar, a partir de 2027, a entrada dele nos EUA; não há apuração formalmente aberta. Em 27/11, segundo O Tempo e o Metrópoles, o ministro Flávio Dino suspendeu R$ 79,3 milhões em 14 emendas que ele apresentou ao Orçamento de 2027 enquanto estava nos EUA e deu cinco dias para o Senado explicar como ele exerce o mandato fora do país. Em 28/11, segundo O Tempo, ele acusou Dino de perseguição, chamou a decisão de \"malandragem jurídica\" e disse que vai recorrer ao presidente do STF, Edson Fachin; as alegações são dele, e não há decisão sobre o recurso. Em 9/12, segundo O Tempo, o Senado informou a Dino que ele não comunicou ausência do país nem pediu licença. Em 10/12, em entrevista ao site A Investigação, em Washington, disse que pretende permanecer nos EUA, que vê como inviável voltar nas condições atuais e que recebeu mais de 2 mil ameaças de morte; o número é informado por ele e não foi verificado. Em 10/12, em live com Eduardo, disse que Moraes autorizou a quebra do sigilo telemático das filhas e da esposa, o que não tem confirmação oficial; em 11/12, em entrevista, disse que não volta e que vai liderar a oposição dos EUA. Em 14/12, segundo a CNN Brasil, Moraes disse em decisão que ele está foragido da Justiça, ao negar suspender a ação por calúnia contra Lula, e mandou a PGR avaliar um acordo de não persecução penal; a defesa diz que ele quer conhecer os termos. Em 16/12, segundo o ND Mais, Eduardo disse em entrevista ao Correio da Manhã que ele não vai voltar ao Brasil \"devido à clara perseguição que existe\".",
-   "s": [
-    [
-     "Exame",
-     "https://exame.com/brasil/vamos-pedir-anulacao-dessas-eleicoes-diz-flavio-bolsonaro-apos-vitoria-de-lula/"
-    ],
-    [
-     "Gazeta do Povo",
-     "https://www.gazetadopovo.com.br/eleicoes/2026/derrota-e-inqueritos-pressionam-futuro-de-flavio-irmao-sugeriu-que-ele-deixe-o-pais/"
-    ],
-    [
-     "ND Mais",
-     "https://ndmais.com.br/politica/flavio-bolsonaro-viajou-para-os-eua-onde-esta/"
-    ],
-    [
-     "Congresso em Foco",
-     "https://www.congressoemfoco.com.br/noticia/128189/deputados-pedem-apreensao-do-passaporte-de-flavio-apos-derrota"
-    ],
-    [
-     "Metrópoles",
-     "https://www.metropoles.com/colunas/neila-guimaraes/flavio-visita-bolsonaro-em-dia-de-tensao-por-risco-de-perder-passaporte"
-    ],
-    [
-     "Gazeta do Povo",
-     "https://www.gazetadopovo.com.br/republica/deputados-governistas-pedem-apreensao-passaporte-flavio-bolsonaro/"
-    ],
-    [
-     "Gazeta do Povo",
-     "https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-tem-passaportes-apreendidos-e-esta-proibido-de-deixar-o-pais/"
-    ],
-    [
-     "CartaCapital",
-     "https://www.cartacapital.com.br/politica/flavio-bolsonaro-diz-que-foi-intimado-a-entregar-passaporte-e-acusa-pf-de-intimidacao/"
-    ],
-    [
-     "Metrópoles",
-     "https://www.metropoles.com/brasil/flavio-teria-deixado-o-pais-rumo-aos-eua-diz-site-argentino-aliados-negam"
-    ],
-    [
-     "Terra",
-     "https://www.terra.com.br/noticias/brasil/policia/pf-apura-se-flavio-bolsonaro-deixou-o-brasil-apos-relato-de-site-argentino,c99f6a0890e385b6591e14f88937a02ct0f4g9a2.html"
-    ],
-    [
-     "Jornal Opção",
-     "https://www.jornalopcao.com.br/brasil/flavio-bolsonaro-nao-entrega-passaporte-no-prazo-e-pf-apura-se-senador-deixou-o-brasil-882947/"
-    ],
-    [
-     "Gazeta do Povo",
-     "https://www.gazetadopovo.com.br/republica/advogados-confirmam-nao-localizaram-flavio-entregar-passaportes/"
-    ],
-    [
-     "CNN Brasil",
-     "https://www.cnnbrasil.com.br/blogs/elijonasmaia/politica/pf-cancela-passaportes-de-flavio-bolsonaro-apos-decisao-de-moraes/"
-    ],
-    [
-     "CNN Brasil",
-     "https://www.cnnbrasil.com.br/politica/o-que-se-sabe-sobre-a-saida-de-flavio-bolsonaro-do-brasil/"
-    ],
-    [
-     "CNN Brasil",
-     "https://www.cnnbrasil.com.br/politica/autoridade-dos-eua-diz-a-reuters-que-flavio-esta-a-caminho-do-pais/"
-    ],
-    [
-     "Gazeta do Povo",
-     "https://www.gazetadopovo.com.br/republica/pf-confirma-flavio-bolsonaro-deixou-brasil/"
-    ],
-    [
-     "Gazeta do Povo",
-     "https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-desembarca-nos-estados-unidos-apos-proibicao-judicial/"
-    ],
-    [
-     "Correio Braziliense",
-     "https://www.correiobraziliense.com.br/politica/2026/10/7529196-flavio-bolsonaro-teria-chegado-aos-eua-pela-florida-diz-bbc.html"
-    ],
-    [
-     "Poder360",
-     "https://www.poder360.com.br/poder-justica/leia-a-cronologia-dos-fatos-que-levaram-flavio-bolsonaro-deixar-o-brasil/"
-    ],
-    [
-     "Jornal de Brasília",
-     "https://jornaldebrasilia.com.br/noticias/politica-e-poder/pf-apontou-risco-concreto-de-flavio-bolsonaro-fugir-do-pais-ao-pedir-apreensao-de-passaporte-a-moraes/"
-    ],
-    [
-     "Poder360",
-     "https://www.poder360.com.br/poder-justica/decisao-de-moraes-nao-autorizava-prisao-de-flavio-diz-pf/"
-    ],
-    [
-     "Metrópoles",
-     "https://www.metropoles.com/mundo/em-carta-flavio-se-declara-verdadeiro-presidente-eleito-do-brasil"
-    ],
-    [
-     "CNN Brasil",
-     "https://www.cnnbrasil.com.br/internacional/flavio-bolsonaro-entrou-nos-eua-com-passaporte-diplomatico-que-pf-cancelou/"
-    ],
-    [
-     "Metrópoles",
-     "https://www.metropoles.com/mundo/em-live-nos-eua-flavio-volta-a-questionar-resultado-das-eleicoes"
-    ],
-    [
-     "Metrópoles",
-     "https://www.metropoles.com/mundo/ao-lado-de-eduardo-flavio-faz-1a-aparicao-publica-nos-eua-apos-fuga"
-    ],
-    [
-     "CartaCapital",
-     "https://www.cartacapital.com.br/justica/flavio-bolsonaro-recorre-contra-ordem-de-apreensao-de-passaportes-e-pede-impedimento-de-moraes-no-caso/"
-    ],
-    [
-     "Metrópoles",
-     "https://www.metropoles.com/colunas/igor-gadelha/flavio-tenta-votar-pec-da-seguranca-dos-eua-mas-enfrenta-problemas"
-    ],
-    [
-     "Poder360",
-     "https://www.poder360.com.br/poder-partidos-politicos/rogerio-marinho-justifica-fuga-de-flavio-bolsonaro-do-brasil/"
-    ],
-    [
-     "Gazeta do Povo",
-     "https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-articula-oposicao-internacional-contra-o-governo-lula-nos-eua/"
-    ],
-    [
-     "Poder360",
-     "https://www.poder360.com.br/poder-internacional/jantar-de-evento-conservador-com-flavio-tem-ingressos-de-ate-r-519-mil/"
-    ],
-    [
-     "Gizmodo Brasil",
-     "https://www.gizmodo.com.br/flavio-bolsonaro-diz-que-levara-para-o-tumulo-segredo-sobre-sua-saida-do-pais-74315"
-    ],
-    [
-     "BNC Amazonas",
-     "https://bncamazonas.com.br/poder/nao-tenho-provas-admite-flavio-ao-insistir-em-questionar-urnas"
-    ],
-    [
-     "CartaCapital",
-     "https://www.cartacapital.com.br/politica/acao-pede-ao-stf-prisao-e-o-bloqueio-do-salario-de-flavio-bolsonaro/"
-    ],
-    [
-     "Portal do Rosas",
-     "https://mail.portaldorosas.com.br/2026/11/16/flavio-bolsonaro-pede-que-eleitores-americanos-mantenham-republicanos-na-casa-branca-em-2028-e-diz-que-buscara-residencia-permanente-nos-eua"
-    ],
-    [
-     "Estado de Minas",
-     "https://www.em.com.br/politica/2026/11/7541832-stf-moraes-vota-para-manter-passaporte-de-flavio-bolsonaro-retido.html"
-    ],
-    [
-     "ND Mais",
-     "https://ndmais.com.br/justica/moraes-decisao-passaportes-flavio-bolsonaro-willer-tomaz/"
-    ],
-    [
-     "Oh!Hoje",
-     "https://ohoje.com/2026/11/23/flavio-bolsonaro-diz-que-nao-apresentou-provas-de-fraude-eleitoral-porque-seria-impedido-de-investigar/"
-    ],
-    [
-     "Área VIP",
-     "https://www.areavip.com.br/noticias/politica/flavio-muda-discurso-e-anuncia-vou-permanecer-nos-eua/"
-    ],
-    [
-     "Diário do RN",
-     "https://diariodorn.com.br/com-maioria-no-congresso-democratas-abrirao-inquerito-sobre-flavio-bolsonaro-nos-eua/"
-    ],
-    [
-     "O Tempo",
-     "https://www.otempo.com.br/politica/judiciario/2026/11/27/dino-bloqueia-indicacao-de-emendas-de-flavio-bolsonaro-ao-orcamento-de-2027"
-    ],
-    [
-     "O Tempo",
-     "https://www.otempo.com.br/politica/congresso/2026/11/28/flavio-bolsonaro-acusa-dino-de-perseguicao-e-reage-a-suspensao-de-r-79-3-milhoes-em-emendas"
-    ],
-    [
-     "Correio Regional",
-     "https://correioregional.net/2026/12/01/stf-mantem-por-unanimidade-cancelados-os-passaportes-de-flavio-bolsonaro/"
-    ],
-    [
-     "WSCOM",
-     "https://wscom.com.br/destaque/destaque-do-dia/2026/12/01/flavio-bolsonaro-cogita-voltar-ao-brasil-eleicao-senado/"
-    ],
-    [
-     "O Tempo",
-     "https://www.otempo.com.br/politica/congresso/2026/12/9/senado-informa-a-dino-que-flavio-bolsonaro-nao-comunicou-ausencia-do-pais"
-    ],
-    [
-     "A Investigação",
-     "https://www.ainvestigacao.com/p/exclusivo-flavio-bolsonaro-descarta"
-    ],
-    [
-     "CNN Brasil",
-     "https://www.cnnbrasil.com.br/politica/moraes-nega-pedido-de-flavio-para-suspender-acao-por-calunia-a-lula/"
-    ],
-    [
-     "ND Mais",
-     "https://ndmais.com.br/politica/flavio-bolsonaro-nao-vai-voltar-ao-brasil-eua-senador/"
-    ]
-   ],
-   "r": "\"Eu nunca falei isso\" deu lugar a uma carta que fala bastante. Do exílio autodeclarado, o \"verdadeiro presidente eleito\" virou \"líder do Brasil\" em poucas horas: o único cargo da República que se muda no corretor."
-  },
-  {
-   "n": "Equipe e aliados da campanha",
-   "role": "Nikolas Ferreira, Lucas Pavanato, Alexandre Ramagem e outros",
-   "st": "no",
-   "stl": "Ninguém anunciou saída",
-   "p": "No dia da votação, aliados questionaram a prorrogação antes do resultado, mas nenhum falou em deixar o país. Eduardo e Alexandre Ramagem já vivem nos EUA; Ramagem, condenado a 16 anos pelo STF, disse que só voltaria com Flávio eleito.",
-   "s": [
-    [
-     "Metro 1",
-     "https://www.metro1.com.br/noticias/eleicoes-2026/190424,aliados-de-flavio-bolsonaro-questionam-eleicao-antes-do-resultado-e-levantam-suspeitas-de-golpe"
-    ]
-   ],
-   "r": "Ninguém anunciou mudança. Também, nem precisava: a ala internacional da campanha já estava instalada lá fora antes da primeira urna abrir. É a única campanha com escritório regional em outro país."
-  },
-  {
-   "n": "Pablo Marçal",
-   "role": "Influenciador, organizou o encontro de influenciadores da campanha",
-   "st": "unk",
-   "stl": "Não confirmado",
-   "p": "Circulou nas redes que ele prometeu sair do Brasil se Lula vencesse. A afirmação veio de um perfil de notícias, sem vídeo ou fala dele, e nenhum veículo confirmou. Famosos pró-Lula reagiram com ironia.",
-   "s": [
-    [
-     "BNews",
-     "https://www.bnews.com.br/noticias/entretenimento/famosos-comemoram-suposta-promessa-de-pablo-marcal-de-deixar-o-brasil-caso-lula-venca-eleicao-conte-com-a-gente.html"
-    ]
-   ],
-   "r": "Teve famoso querendo reconhecer firma da promessa em cartório. Marçal, até agora, não reconheceu nem o vídeo, que ninguém achou. Quem já estava com a carona pro aeroporto agendada pode cancelar sem multa."
-  }
- ],
- "news": [
-  {
-   "d": "2026-12-20",
-   "g": "Flávio e campanha",
-   "who": [
-    "Flávio Bolsonaro"
-   ],
-   "h": "Flávio recebe ao menos R$ 31 mil em Super Chat nas lives feitas nos EUA",
-   "p": "Segundo a TV Sim Brasil, o valor soma seis lives desde que ele foi para os EUA; parte das doações veio com mensagens que contestam o resultado da eleição.",
-   "r": "Oposição de longe com receita de Super Chat: seis lives, R$ 31 mil e a convicção de que o resultado ainda merece mais um episódio.",
-   "src": "TV Sim Brasil",
-   "u": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/20/flavio-bolsonaro-recebe-31-mil-super-chat-eua"
-  },
-  {
-   "d": "2026-12-18",
-   "g": "Flávio e campanha",
-   "who": [
-    "Flávio Bolsonaro",
-    "Rogério Marinho",
-    "Deltan Dallagnol"
-   ],
-   "h": "Em live, Flávio liga o caso Dallagnol à disputa pela Presidência do Senado e aposta em Marinho",
-   "p": "Segundo O Cafezinho, ele chamou o caso de perseguição política e defendeu voto aberto na eleição do Senado; as avaliações são dele.",
-   "r": "Defende voto aberto no Senado e já contou em quem aposta. Segredo, só o da rota da viagem, que ele mesmo disse que leva para o túmulo.",
-   "src": "O Cafezinho",
-   "u": "https://www.ocafezinho.com/2026-12-18/flavio-bolsonaro-ve-perseguicao-politica-e-aposta-em-rogerio-marinho-no-senado/"
-  },
-  {
-   "d": "2026-12-17",
-   "g": "Flávio e campanha",
-   "who": [
-    "Flávio Bolsonaro",
-    "Eduardo Braga",
-    "Flávio Dino",
-    "Edson Fachin"
-   ],
-   "h": "Relator deixa as 14 emendas de Flávio, de R$ 79,4 milhões, fora do parecer do Orçamento de 2027",
-   "p": "Segundo o Metrópoles, o senador Eduardo Braga (MDB-AM) se baseou na suspensão determinada por Dino em novembro; a defesa de Flávio recorreu a Fachin para tentar derrubá-la.",
-   "r": "Catorze emendas entraram, nenhuma passou pela portaria. O Orçamento virou balada com lista, e a apelação foi direto pro gerente.",
-   "src": "Metrópoles",
-   "u": "https://www.metropoles.com/brasil/relator-do-orcamento-exclui-r-794-milhoes-em-emendas-de-flavio-bolsonaro"
-  },
-  {
-   "d": "2026-12-17",
-   "g": "Flávio e campanha",
-   "who": [
-    "Jair Bolsonaro",
-    "Flávio Bolsonaro",
-    "Alexandre de Moraes"
-   ],
-   "h": "Defesa de Jair Bolsonaro, em pedido assinado também por Flávio, quer reduzir a pena dele para 22 anos e 1 mês",
-   "p": "Segundo a Folhapress, no Estado de Minas, o pedido foi dirigido a Moraes na madrugada de quinta (17), depois de o STF validar a Lei da Dosimetria; a pena atual é de 27 anos e 3 meses.",
-   "r": "Depois de tanto discurso contra Moraes, o destinatário do pedido é Moraes. Nada aproxima tanto duas partes quanto o protocolo.",
-   "src": "Estado de Minas",
-   "u": "https://www.em.com.br/politica/2026/12/7555946-defesa-de-bolsonaro-pede-reducao-de-pena-por-trama-golpista-apos-stf-validar-dosimetria.html"
-  },
-  {
-   "d": "2026-12-17",
-   "g": "Música",
-   "who": [
-    "Gusttavo Lima",
-    "Marrone",
-    "Leonardo",
-    "Zezé Di Camargo",
-    "Randolfe Rodrigues",
-    "Magno Malta"
-   ],
-   "h": "No Senado, ataque de Magno Malta à verba da cultura é respondido com lista de dinheiro público pago a sertanejos",
-   "p": "Segundo o Estado de Minas, na noite de quarta (16) Randolfe Rodrigues (PT-AP) citou nomes como Gusttavo Lima, Bruno e Marrone, Leonardo e Zezé Di Camargo e Luciano; os valores são os apresentados pelo senador.",
-   "r": "O Senado descobriu um novo formato: um senador puxa o modão contra a cultura e o outro responde com o ranking das mais tocadas em planilha.",
-   "src": "Estado de Minas",
-   "u": "https://www.em.com.br/politica/2026/12/7555854-senador-do-pl-critica-mamatorio-da-cultura-e-lider-do-governo-rebate.html"
-  },
-  {
-   "d": "2026-12-16",
-   "g": "Flávio e campanha",
-   "who": [
-    "Eduardo Bolsonaro",
-    "Flávio Bolsonaro"
-   ],
-   "h": "Eduardo diz que Flávio não vai voltar ao Brasil e fala em perseguição",
-   "p": "Segundo o ND Mais, em entrevista a Paulo Cappelli, do Correio da Manhã, ele disse: \"Flávio não vai voltar ao Brasil devido à clara perseguição que existe.\"",
-   "r": "Flávio nem precisa mais convocar coletiva: o serviço de anúncio de planos pessoais foi terceirizado pro irmão.",
-   "src": "ND Mais",
-   "u": "https://ndmais.com.br/politica/flavio-bolsonaro-nao-vai-voltar-ao-brasil-eua-senador/"
-  },
-  {
-   "d": "2026-12-16",
-   "g": "Flávio e campanha",
-   "who": [
-    "Eduardo Bolsonaro",
-    "Nikolas Ferreira",
-    "Flávio Bolsonaro"
-   ],
-   "h": "Eduardo se diz \"decepcionado\" com Nikolas e reclama da demora dele para entrar na campanha de Flávio",
-   "p": "Segundo o BNews, em entrevista na terça (15) ele afirmou que esperava muito mais engajamento do deputado na candidatura do irmão.",
-   "r": "A eleição acabou em outubro e a DR de engajamento segue em dezembro. No ritmo atual, o segundo turno da mágoa vai até 2030.",
-   "src": "BNews",
-   "u": "https://www.bnews.com.br/noticias/politica/eduardo-bolsonaro-diz-estar-decepcionado-com-nikolas-ferreira-esperava-muito-mais.html"
-  },
-  {
-   "d": "2026-12-15",
-   "g": "Flávio e campanha",
-   "who": [
-    "Flávio Bolsonaro",
-    "Eduardo Bolsonaro",
-    "Valdemar Costa Neto",
-    "Rogério Marinho"
-   ],
-   "h": "Flávio e Eduardo deixam a briga pelo comando do PL para depois das eleições no Congresso, dizem aliados",
-   "p": "Segundo a Agência O Globo, na Tribuna do Sertão, o acerto saiu da reunião com Valdemar em Miami; as eleições das Mesas estão previstas para fevereiro de 2027, e a nota do partido não cita a sucessão.",
-   "src": "Tribuna do Sertão",
-   "u": "https://www.tribunadosertao.com.br/poder-e-governo/2026/12/15/1044997-flavio-e-eduardo-decidem-adiar-discussao-sobre-comando-do-pl-para-apos-eleicoes-no-congresso-afirmam-aliados",
-   "r": "Trégua com data marcada: primeiro eles brigam pelo Congresso, depois pelo partido. É a primeira guerra interna com cronograma e senha de atendimento."
-  },
-  {
-   "d": "2026-12-14",
-   "g": "Flávio e campanha",
-   "who": [
-    "Flávio Bolsonaro",
-    "Alexandre de Moraes",
-    "Lula"
-   ],
-   "h": "Moraes mantém a ação por calúnia contra Lula, diz que Flávio está foragido e manda a PGR avaliar acordo",
-   "p": "Segundo a CNN Brasil e a CartaCapital, a defesa queria suspender o processo e anular a notificação por edital para ser intimada em Miami; o acordo depende da PGR, da concordância dele e de homologação, e a defesa diz que ele quer conhecer os termos. A denúncia ainda não é condenação.",
-   "src": "CNN Brasil",
-   "u": "https://www.cnnbrasil.com.br/politica/moraes-nega-pedido-de-flavio-para-suspender-acao-por-calunia-a-lula/",
-   "r": "Pediu para ser intimado em Miami e ouviu que o endereço que vale é o do edital. Em compensação, o interesse em \"conhecer os termos\" do acordo chegou bem mais rápido que o recibo de entrega."
-  },
-  {
-   "d": "2026-12-14",
-   "g": "Flávio e campanha",
-   "who": [
-    "Flávio Bolsonaro",
-    "Eduardo Bolsonaro",
-    "Ana Campagnolo"
-   ],
-   "h": "Flávio publica mensagem enigmática em meio ao racha entre aliados de Bolsonaro",
-   "p": "Segundo O Antagonista, a publicação veio durante a briga que opõe Eduardo à deputada estadual Ana Campagnolo, que Eduardo quer ver fora do PL.",
-   "src": "O Antagonista",
-   "u": "https://oantagonista.com.br/brasil/flavio-publica-mensagem-enigmatica-em-meio-a-racha-entre-aliados-de-bolsonaro/",
-   "r": "Mais um recado sem destinatário: na família, o bolsonarismo funciona por indireta, e quem se der por achado que responda no comentário."
-  },
-  {
-   "d": "2026-12-13",
-   "g": "Flávio e campanha",
-   "who": [
-    "Flávio Bolsonaro",
-    "Eduardo Bolsonaro",
-    "Valdemar Costa Neto"
-   ],
-   "h": "Flávio chama de \"extremamente positiva e produtiva\" a conversa com Valdemar, mas a disputa pelo comando do PL continua",
-   "p": "Segundo o Correio Braziliense, depois do encontro em Miami os irmãos Bolsonaro querem o comando da Fundação Álvaro Valle e um partido alinhado ao pai, e Valdemar quer manter o controle da sigla.",
-   "src": "Correio Braziliense",
-   "u": "https://www.correiobraziliense.com.br/politica/2026/12/7553561-cla-bolsonaro-luta-para-manter-controle-do-pl.html",
-   "r": "Reunião \"extremamente positiva e produtiva\" que termina com cada lado querendo o controle: no PL, o consenso é que alguém precisa ceder, e que seja o outro."
-  },
-  {
-   "d": "2026-12-12",
-   "g": "Flávio e campanha",
-   "who": [
-    "Eduardo Bolsonaro",
-    "Ana Campagnolo",
-    "Valdemar Costa Neto",
-    "Flávio Bolsonaro"
-   ],
-   "h": "Eduardo confirma que pediu a Valdemar a expulsão de Ana Campagnolo do PL",
-   "p": "Segundo O Antagonista, o estopim foi uma publicação dela que contestou uma fala de Flávio sobre a força do bolsonarismo; o pedido passará pelo Conselho de Ética, e a deputada acusa os filhos de Bolsonaro de tentar tirá-la do partido.",
-   "src": "O Antagonista",
-   "u": "https://oantagonista.com.br/brasil/eduardo-bolsonaro-confirma-pedido-de-expulsao-de-ana-campagnolo-do-pl/",
-   "r": "A eleição era contra o PT, mas o mata-mata ficou dentro do PL. Discordou de uma fala sobre a força do bolsonarismo e ganhou uma demonstração prática."
-  },
-  {
-   "d": "2026-12-12",
-   "g": "Flávio e campanha",
-   "who": [
-    "Michelle Bolsonaro",
-    "Flávio Bolsonaro"
-   ],
-   "h": "Michelle responde a Flávio: \"Continuo cuidando e amando o meu marido. Minha aliança é com ele.\"",
-   "p": "Segundo a Gazeta Brasil, a resposta veio num comentário no Instagram, depois de ele dizer que ela \"não é tão jairzista assim\" por não apoiar Rogério Marinho ao Senado.",
-   "src": "Gazeta Brasil",
-   "u": "https://gazetabrasil.com.br/politica/2026/12/12/michelle-bolsonaro-responde-a-flavio-apos-ser-chamada-de-nao-tao-jairzista/",
-   "r": "Flávio aplicou a prova de jairzismo e Michelle respondeu nos comentários. A reunião de família agora precisa de moderador e botão de denunciar."
-  },
-  {
-   "d": "2026-12-12",
-   "g": "Flávio e campanha",
-   "who": [
-    "Flávio Bolsonaro",
-    "Eduardo Bolsonaro"
-   ],
-   "h": "Financial Times diz que Flávio está isolado e que a família perde influência, segundo a Tribuna do Sertão",
-   "p": "A reportagem da Tribuna do Sertão resume a análise do jornal britânico; a leitura de isolamento é do jornal.",
-   "src": "Tribuna do Sertão",
-   "u": "https://www.tribunadosertao.com.br/politica/2026/12/12/1043178-flavio-bolsonaro-esta-isolado-e-familia-perde-influencia-diz-financial-times",
-   "r": "Isolado, segundo o Financial Times, mas com live, entrevista e nota pública toda semana. Pelo visto o isolamento é de convidado, não de microfone."
-  },
-  {
-   "d": "2026-12-11",
-   "g": "Flávio e campanha",
-   "who": [
-    "Flávio Bolsonaro",
-    "Lula",
-    "Geraldo Alckmin"
-   ],
-   "h": "Flávio diz ter entrado no TSE com ação para cassar a chapa de Lula e cita quase R$ 100 bilhões em créditos",
-   "p": "Segundo a TV Sim Brasil, a ação questiona 35 medidas provisórias e decretos; as alegações são dele, e não há decisão do TSE.",
-   "r": "Disse que não ia contestar na Justiça e acabou anunciando ação na Justiça. A temporada 2 sempre desrespeita o final da temporada 1.",
-   "src": "TV Sim Brasil",
-   "u": "https://tvsimbrasil.com.br/brasil/eleicoes-2026/noticia/2026/12/11/flavio-cita-quase-100-bi-tentar-cassar-chapa-lula-tse"
-  },
-  {
-   "d": "2026-12-11",
-   "g": "Flávio e campanha",
-   "who": [
-    "Flávio Bolsonaro",
-    "Edson Fachin",
-    "Flávio Dino",
-    "Alencar Santana"
-   ],
-   "h": "Flávio pede a Fachin que libere os R$ 79,3 milhões em emendas suspensas por Dino e que o caso seja sorteado de novo",
-   "p": "Segundo o Metrópoles, o pedido foi feito na quarta (9); a defesa diz que a petição do deputado Alencar Santana chegou a Dino de forma indevida, e não há decisão de Fachin.",
-   "src": "Metrópoles",
-   "u": "https://www.metropoles.com/colunas/grande-angular/flavio-aciona-fachin-para-tentar-desbloquear-r-79-milhoes-em-emendas",
-   "r": "De Miami, Flávio pede as emendas de volta e um novo sorteio de relator. É a Mega-Sena do Supremo: se o número não agradou, pede para rodar o globo outra vez."
-  },
-  {
-   "d": "2026-12-11",
-   "g": "Flávio e campanha",
-   "who": [
-    "Flávio Bolsonaro",
-    "Michelle Bolsonaro",
-    "Rogério Marinho"
-   ],
-   "h": "Flávio diz que Michelle \"não é tão jairzista assim\" por não apoiar Rogério Marinho ao Senado",
-   "p": "Segundo o Metrópoles, em entrevista a Claudio Dantas ele chamou a posição da madrasta de incoerência e preferiu deixar o pai conduzir a situação; a eleição da Presidência do Senado é em fevereiro de 2027.",
-   "src": "Metrópoles",
-   "u": "https://www.metropoles.com/brasil/flavio-critica-michelle-por-nao-apoiar-marinho-nao-e-tao-jairista-assim",
-   "r": "Criou o jairzômetro, e a régua é o voto no Marinho. A direita que prometia unir o país ainda está na fase de medir quem é jairzista o bastante."
-  },
-  {
-   "d": "2026-12-11",
-   "g": "Flávio e campanha",
-   "who": [
-    "Flávio Bolsonaro",
-    "Eduardo Bolsonaro",
-    "Valdemar Costa Neto"
-   ],
-   "h": "Nos EUA, Flávio e Eduardo pedem a Valdemar o comando da Fundação Álvaro Valle, do PL",
-   "p": "Segundo o SBT News, o encontro foi na sexta (11), em meio à crise com Nikolas Ferreira; os irmãos querem mais bolsonaristas nas instâncias do partido, e não há resposta pública de Valdemar sobre o pedido.",
-   "src": "SBT News",
-   "u": "https://sbtnews.sbt.com.br/noticia/politica/nos-eua-flavio-e-eduardo-pedem-para-comandar-fundacao-do-pl",
-   "r": "Reunião nos EUA para pedir a fundação de formação política do PL. A primeira matéria do curso deve ser Como Liderar o Partido à Distância."
-  },
-  {
-   "d": "2026-12-11",
-   "g": "Flávio e campanha",
-   "who": [
-    "Flávio Bolsonaro",
-    "Valdemar Costa Neto"
-   ],
-   "h": "Flávio diz que Valdemar toca o PL de forma \"unipessoal\" e que \"do jeito que está, está ruim\"",
-   "p": "Segundo o Agora RN, em entrevista a Augusto Nunes ele disse querer uma conversa franca com o presidente do PL sobre rumos e sucessão do partido, sem querer abrir disputa.",
-   "src": "Agora RN",
-   "u": "https://agorarn.com.br/politica/flavio-bolsonaro-critica-comando-valdemar-pl-situacao-esta-ruim/",
-   "r": "Quer uma conversa \"muito franca\" com Valdemar, o mesmo que atravessou o continente para tentar trazê-lo de volta. A franqueza vai precisar de bom sinal de internet."
-  },
-  {
-   "d": "2026-12-11",
-   "g": "Flávio e campanha",
-   "who": [
-    "Flávio Bolsonaro",
-    "Valdemar Costa Neto"
-   ],
-   "h": "Flávio descarta voltar ao Brasil e diz que vai liderar a oposição dos EUA: \"quem quiser me seguir, que siga\"",
-   "p": "Segundo A Crítica, a fala veio em entrevista a Claudio Dantas, enquanto Valdemar estava nos EUA para convencê-lo a voltar; o resultado da reunião marcada para sexta (11) não foi confirmado.",
-   "src": "A Crítica",
-   "u": "https://acritica.net/politica/flavio-descarta-retorno-brasil-valdemar/",
-   "r": "Convite para seguir o líder com a ressalva de que o líder não passa por aqui. O \"siga-me\" agora vem com fuso horário."
-  },
-  {
-   "d": "2026-12-11",
-   "g": "Flávio e campanha",
-   "who": [
-    "Flávio Bolsonaro",
-    "Alexandre de Moraes"
-   ],
-   "h": "Em live, Flávio diz que Moraes autorizou a quebra de sigilo telemático de suas filhas e da esposa; não há confirmação oficial",
-   "p": "Segundo o Brasil 247, que relata a fala dele, o caso corre sob sigilo e o advogado diz ter visto uma decisão de acesso, mas ainda sem acesso integral aos autos; Flávio chamou a apuração de perseguição política.",
-   "src": "Brasil 247",
-   "u": "https://www.brasil247.com/brasil/flavio-bolsonaro-acusa-moraes-de-ordenar-quebra-de-sigilo-de-suas-filhas/",
-   "r": "Falar de um processo sob segredo de justiça numa live com chat aberto é um jeito novo de guardar sigilo: só quem estiver assistindo fica sabendo."
-  },
-  {
-   "d": "2026-12-10",
-   "g": "Flávio e campanha",
-   "who": [
-    "Flávio Bolsonaro"
-   ],
-   "h": "Flávio diz que pretende ficar nos EUA e vê como inviável voltar ao Brasil nas condições atuais",
-   "p": "Em entrevista ao site A Investigação, em Washington, ele afirmou ter recebido mais de 2 mil ameaças de morte; o número é informado por ele e não foi verificado.",
-   "src": "A Investigação",
-   "u": "https://www.ainvestigacao.com/p/exclusivo-flavio-bolsonaro-descarta",
-   "r": "\"Condições atuais\" é a expressão preferida de quem não quer marcar data. O calendário de 2027 já pode ser impresso sem esse compromisso."
-  },
-  {
-   "d": "2026-12-10",
-   "g": "Flávio e campanha",
-   "who": [
-    "Nikolas Ferreira",
-    "Eduardo Bolsonaro"
-   ],
-   "h": "Nikolas descarta sair do PL e diz que os ataques só param quando ele for \"escravo deles\"",
-   "p": "Segundo a Tribuna do Sertão, em entrevista à CNN ele disse que a briga é de um lado só há anos e rejeitou deixar o partido, como Eduardo havia sugerido.",
-   "src": "Tribuna do Sertão",
-   "u": "https://www.tribunadosertao.com.br/politica/2026/12/10/1042207-nikolas-reage-a-eduardo-e-diz-que-nao-saira-do-pl-so-vao-parar-quando-eu-for-escravo-deles",
-   "r": "Ficar num lugar onde, segundo ele, os ataques não vão parar é o espírito de grupo de família: todo mundo reclama e ninguém sai primeiro."
-  },
-  {
-   "d": "2026-12-10",
-   "g": "Flávio e campanha",
-   "who": [
-    "Flávio Bolsonaro",
-    "Rogério Carvalho"
-   ],
-   "h": "Flávio recomenda arquivar projeto que criminaliza o domínio territorial por facções e milícias",
-   "p": "Segundo O Liberal, com o Estadão Conteúdo, ele argumenta que uma lei de 2026 já trata do tema; o projeto, do senador Rogério Carvalho (PT-SE), ficou mais de 500 dias sem parecer.",
-   "src": "O Liberal",
-   "u": "https://www.oliberal.com/politica/flavio-bolsonaro-recomenda-arquivamento-do-projeto-que-pune-milicias-1.1203331",
-   "r": "Mais de 500 dias esperando um parecer para ouvir que o assunto já está resolvido. O projeto envelheceu na gaveta e saiu com recomendação de voltar para ela."
-  },
-  {
-   "d": "2026-12-09",
-   "g": "Flávio e campanha",
-   "who": [
-    "Valdemar Costa Neto",
-    "Nikolas Ferreira",
-    "Flávio Bolsonaro",
-    "Eduardo Bolsonaro"
-   ],
-   "h": "Valdemar defende Nikolas, vai aos EUA e quer convencer Flávio a voltar ao Brasil",
-   "p": "Segundo a Gazeta do Povo, o presidente do PL chamou o deputado de \"fenômeno que tem que ser preservado\" e disse que Flávio é \"dono de 60 milhões de votos\".",
-   "src": "Gazeta do Povo",
-   "u": "https://www.gazetadopovo.com.br/republica/valdemar-defende-nikolas-briga-eduardo-cobra-volta-flavio-bolsonaro/",
-   "r": "Valdemar vai de avião resolver briga que explodiu na internet. Leva na mala um fenômeno para preservar, 60 milhões de votos para lembrar e muita saliva."
-  },
-  {
-   "d": "2026-12-09",
-   "g": "Flávio e campanha",
-   "who": [
-    "Flávio Bolsonaro",
-    "Flávio Dino"
-   ],
-   "h": "Senado informa a Dino que Flávio não comunicou ausência do país nem pediu licença",
-   "p": "Segundo O Tempo, a Casa confirmou a suspensão das 14 emendas, de R$ 79,3 milhões, e informou que ele registrou presença remota em dez sessões entre 28/10 e 2/12.",
-   "src": "O Tempo",
-   "u": "https://www.otempo.com.br/politica/congresso/2026/12/9/senado-informa-a-dino-que-flavio-bolsonaro-nao-comunicou-ausencia-do-pais",
-   "r": "Dez presenças pelo sistema remoto e nenhum aviso de viagem nos registros. Para marcar ponto, o aplicativo; para avisar que saiu, pelo visto faltou botão."
-  },
-  {
-   "d": "2026-12-09",
-   "g": "Flávio e campanha",
-   "who": [
-    "Flávio Bolsonaro",
-    "UNE",
-    "Kassio Nunes Marques"
-   ],
-   "h": "TSE julga de sexta (11) a 17/12 pedido de Flávio para multar a UNE por publicação na campanha",
-   "p": "Segundo a TV Sim Brasil, o relator, Nunes Marques, mandou remover o post em outubro porque pessoa jurídica não pode fazer propaganda eleitoral na internet.",
-   "src": "TV Sim Brasil",
-   "u": "https://tvsimbrasil.com.br/brasil/eleicoes-2026/noticia/2026/12/09/tse-julga-acao-flavio-bolsonaro-contra-une-vorcaro",
-   "r": "A eleição acabou em outubro, mas o post segue em campanha e ainda vai a plenário. O segundo turno do Instagram é sempre em dezembro."
-  },
-  {
-   "d": "2026-12-07",
-   "g": "Flávio e campanha",
-   "who": [
-    "Eduardo Bolsonaro",
-    "Nikolas Ferreira"
-   ],
-   "h": "Eduardo diz que Nikolas deveria sair do PL e sobe o tom da briga no partido",
-   "p": "Segundo o Estado de Minas, Eduardo escreveu no X que o deputado sairia \"se tivesse dignidade\", depois de Nikolas republicar um vídeo da deputada estadual Ana Campagnolo, criticada pela família.",
-   "src": "Estado de Minas",
-   "u": "https://www.em.com.br/politica/2026/12/7550691-eduardo-bolsonaro-diz-que-nikolas-deveria-sair-do-pl-se-tivesse-dignidade.html",
-   "r": "A oposição ao governo vai muito bem, obrigado: está ocupadíssima fazendo oposição a si mesma. Começou com um \"boa sorte\" ao ministro e já chegou na porta de saída."
-  },
-  {
-   "d": "2026-12-07",
-   "g": "Flávio e campanha",
-   "who": [
-    "Valdemar Costa Neto",
-    "Eduardo Bolsonaro"
-   ],
-   "h": "Valdemar vai a Miami nesta semana para conversar com Eduardo em meio ao racha no PL",
-   "p": "Segundo a coluna de Igor Gadelha, no Metrópoles, o encontro ocorre enquanto a ala ideológica critica a cúpula do partido por abrir diálogo com o governo Lula.",
-   "src": "Metrópoles",
-   "u": "https://metropoles.com/colunas/igor-gadelha/valdemar-viaja-aos-eua-para-encontrar-eduardo",
-   "r": "O PL inaugurou a DR internacional. Quando a reunião de pacificação do partido exige passaporte, a paz já está cotada em dólar."
-  },
-  {
-   "d": "2026-12-07",
-   "g": "Flávio e campanha",
-   "who": [
-    "Flávio Bolsonaro"
-   ],
-   "h": "Em \"textão enigmático\", Flávio cobra lealdade e fala em \"traíras\" sem citar nomes",
-   "p": "Segundo o Diário do Grande ABC, o texto publicado no domingo (6) critica quem se diz de direita mas rejeita o bolsonarismo; seguidores o associaram a Nikolas Ferreira e a Tarcísio de Freitas.",
-   "src": "Diário do Grande ABC",
-   "u": "https://www.dgabc.com.br/Noticia/4372795/flavio-bolsonaro-cobra-lealdade-e-critica-afastamento-do-bolsonarismo",
-   "r": "Enigma tão difícil que os seguidores resolveram antes do café. Indireta com título de indireta é o equivalente político do status de WhatsApp às três da manhã."
-  },
-  {
-   "d": "2026-12-05",
-   "g": "Flávio e campanha",
-   "who": [
-    "Flávio Bolsonaro",
-    "Eduardo Bolsonaro",
-    "Valdemar Costa Neto",
-    "Nikolas Ferreira"
-   ],
-   "h": "Filhos de Bolsonaro entram em rota de colisão com Valdemar e Nikolas depois da eleição",
-   "p": "Segundo a Tribuna do Sertão, Eduardo questionou nas redes a posição de Nikolas, que disse torcer para o Brasil dar certo \"independentemente de quem governe\", e citou a relação entre Milei e a Espanha; Flávio criticou Valdemar por dizer que o PL \"tomou um baile\".",
-   "src": "Tribuna do Sertão",
-   "u": "https://www.tribunadosertao.com.br/poder-e-governo/2026/12/05/1037612-de-indiretas-a-nikolas-a-resposta-a-valdemar-filhos-de-bolsonaro-entram-em-colisao-com-liderancas-do-pl-apos-eleicoes",
-   "r": "A oposição ao governo Lula está tão dedicada que já sobrou até para a oposição interna. Falta só combinar quem faz oposição à oposição."
-  },
-  {
-   "d": "2026-12-05",
-   "g": "Flávio e campanha",
-   "who": [
-    "Flávio Bolsonaro"
-   ],
-   "h": "Quase 100 mil seguidores deixam o Instagram de Flávio em um mês, aponta levantamento",
-   "p": "Segundo a Agenda do Poder, com dados do Social Blade, cerca de 87 mil saíram nas últimas duas semanas; os números, sozinhos, não permitem determinar o motivo.",
-   "src": "Agenda do Poder",
-   "u": "https://agendadopoder.com.br/flavio-bolsonaro-perde-quase-100-mil-seguidores-no-instagram-em-um-mes/",
-   "r": "O Social Blade conta quem saiu, mas não conta o motivo. Em tempos de racha, cada ala já pode escolher a explicação que mais lhe convém."
-  },
-  {
-   "d": "2026-12-05",
-   "g": "Flávio e campanha",
-   "who": [
-    "Flávio Bolsonaro",
-    "Valdemar Costa Neto"
-   ],
-   "h": "Flávio tenta ditar os rumos do PL e bate de frente com o pragmatismo de Valdemar",
-   "p": "Segundo a CartaCapital, ele disse em live \"Ou você tá de um lado ou tá de outro\", rejeitou apoio do partido a indicações de Lula ao STF e admitiu que a tarefa é mais difícil estando nos EUA.",
-   "src": "CartaCapital",
-   "u": "https://www.cartacapital.com.br/politica/flavio-bolsonaro-quer-ditar-os-rumos-do-pl-e-bate-de-frente-com-pragmatismo-de-valdemar/",
-   "r": "Ou está de um lado ou de outro, avisa o senador, que admite que o lado de cá da chamada de vídeo complica um pouco. Comando de partido em home office tem limite."
-  },
-  {
-   "d": "2026-12-04",
-   "g": "Flávio e campanha",
-   "who": [
-    "Flávio Bolsonaro",
-    "Valdemar Costa Neto",
-    "Lula"
-   ],
-   "h": "Flávio reage a Valdemar e diz que não há espaço para o PL se aproximar do governo Lula",
-   "p": "Segundo o 1News, do Correio Braziliense, em vídeos de quinta (3) ele disse que \"não tem papo com o atual governo\" e contestou a sinalização de apoio a indicações ao STF, depois de o presidente do PL falar à GloboNews em conversar com Lula.",
-   "src": "Correio Braziliense",
-   "u": "https://1news.correiobraziliense.com.br/noticia/915327/noticias/flavio-bolsonaro-reage-a-valdemar-em-live-e-dispara-o-pl-vai-apoiar-p-nenhuma-04122026",
-   "r": "Não tem papo com o governo, decretou Flávio. Já com o presidente do próprio partido tem papo de sobra, só que em formato de bronca em vídeo."
-  },
-  {
-   "d": "2026-12-04",
-   "g": "Flávio e campanha",
-   "who": [
-    "Nikolas Ferreira",
-    "Eduardo Bolsonaro",
-    "Carlos Bolsonaro",
-    "Jair Renan Bolsonaro"
-   ],
-   "h": "Nikolas deixa de seguir Eduardo, Carlos e Jair Renan no Instagram depois de indiretas",
-   "p": "Segundo O Tempo, o atrito começou quando Nikolas desejou sucesso a Trabuco, escolhido por Lula para a Fazenda; Eduardo reagiu sem citar nomes. Nikolas segue Jair, Michelle e Flávio.",
-   "src": "O Tempo",
-   "u": "https://www.otempo.com.br/politica/2026/12/4/nikolas-ferreira-deixa-de-seguir-carlos-e-eduardo-bolsonaro-apos-indiretas",
-   "r": "Um boa sorte a ministro, indiretas em série e três unfollows. A direita descobriu que o botão de deixar de seguir também faz articulação política."
-  },
-  {
-   "d": "2026-12-04",
-   "g": "Flávio e campanha",
-   "who": [
-    "Flávio Bolsonaro",
-    "PL"
-   ],
-   "h": "Integrantes do PL duvidam, em reserva, que Flávio consiga liderar a direita a partir dos EUA",
-   "p": "Segundo texto da Veja reproduzido pela Prensa Mercosur, eles veem a saída do país como erro estratégico; um aliado, não identificado, disse: \"Em dois anos acaba o capital político dele\".",
-   "src": "Veja via Prensa Mercosur",
-   "u": "https://prensamercosur.org/2026/12/04/estados-unidos-a-duvida-de-aliados-sobre-a-lideranca-de-flavio-bolsonaro-nos-eua/",
-   "r": "Aliado já dá prazo de validade ao capital político, mas sem assinar embaixo. Sinceridade no partido, só no modo anônimo."
-  },
-  {
-   "d": "2026-12-01",
-   "g": "Flávio e campanha",
-   "who": [
-    "Flávio Bolsonaro",
-    "Lauro Jardim"
-   ],
-   "h": "Flávio avalia voltar ao Brasil, mas diz esperar a eleição para a Presidência do Senado, segundo reportagem",
-   "p": "Segundo o WSCOM, que cita coluna de Lauro Jardim, ele ainda não definiu data e, ao mesmo tempo, mantém os planos de permanecer nos EUA e procura imóvel para alugar em Boca Raton.",
-   "src": "WSCOM",
-   "u": "https://wscom.com.br/destaque/destaque-do-dia/2026/12/01/flavio-bolsonaro-cogita-voltar-ao-brasil-eleicao-senado/",
-   "r": "Volta ao Brasil com data em aberto e aluguel na Flórida em andamento: o plano é ficar com um pé em cada lugar, e o calendário só decide depois que a eleição do Senado disser o que fazer."
-  },
-  {
-   "d": "2026-12-01",
-   "g": "Flávio e campanha",
-   "who": [
-    "Flávio Bolsonaro",
-    "Alexandre de Moraes",
-    "Flávio Dino",
-    "Cristiano Zanin",
-    "Cármen Lúcia"
-   ],
-   "h": "Primeira Turma do STF rejeita por unanimidade o recurso de Flávio e mantém cancelados os passaportes dele",
-   "p": "Segundo o Correio Regional, o plenário virtual terminou em 30/11 com votos de Moraes (relator), Dino, Zanin e Cármen Lúcia; a proibição de contato com o advogado Willer Tomaz também continua. Flávio nega irregularidades, e a decisão não é condenação.",
-   "src": "Correio Regional",
-   "u": "https://correioregional.net/2026/12/01/stf-mantem-por-unanimidade-cancelados-os-passaportes-de-flavio-bolsonaro/",
-   "r": "Quatro votos a zero: o placar mais folgado que Flávio viu desde o segundo turno, só que do outro lado. Pelo menos a defesa não corre risco de ficar sem agenda."
-  },
-  {
-   "d": "2026-11-28",
-   "g": "Flávio e campanha",
-   "who": [
-    "Flávio Bolsonaro"
-   ],
-   "h": "Reportagem diz que, um mês depois de chegar aos EUA, Flávio vê o poder dele diminuir na direita",
-   "p": "Segundo o título da TV Sim Brasil, o balanço de um mês nos EUA aponta perda de influência; a leitura é da reportagem.",
-   "src": "TV Sim Brasil",
-   "u": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/11/28/um-mes-nos-eua-flavio-bolsonaro-ve-poder-minguar-direita",
-   "r": "Um mês de Flórida e a reportagem já mede o que sobrou de poder: comandar a oposição por videochamada parece render menos do que prometia o cartão de visitas de presidente eleito."
-  },
-  {
-   "d": "2026-11-28",
-   "g": "Flávio e campanha",
-   "who": [
-    "Flávio Bolsonaro",
-    "Flávio Dino",
-    "Edson Fachin"
-   ],
-   "h": "Flávio acusa Dino de perseguição, chama a suspensão das emendas de \"malandragem jurídica\" e diz que vai recorrer a Fachin",
-   "p": "Segundo O Tempo, a reação veio um dia depois da suspensão de R$ 79,3 milhões em 14 emendas; as alegações são dele, e não há decisão sobre o recurso.",
-   "src": "O Tempo",
-   "u": "https://www.otempo.com.br/politica/congresso/2026/11/28/flavio-bolsonaro-acusa-dino-de-perseguicao-e-reage-a-suspensao-de-r-79-3-milhoes-em-emendas",
-   "r": "Reclamou de \"malandragem jurídica\" e prometeu bater na porta de Fachin: emenda enviada de Miami, queixa enviada de Miami. O gabinete a distância já tem até serviço de atendimento ao recurso."
-  }
- ]
 }
