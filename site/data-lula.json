@@ -1,7 +1,35 @@
 {
-  "updated": "2026-12-22T17:44:58-03:00",
-  "updated_label": "22/12/2026, 17h",
+  "updated": "2026-12-23T18:13:35-03:00",
+  "updated_label": "23/12/2026, 18h",
   "news": [
+    {
+      "d": "2026-12-23",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Camilo Santana",
+        "Gleisi Hoffmann"
+      ],
+      "h": "Lula confirma dez ministros de uma vez, com Camilo Santana na Casa Civil e Gleisi Hoffmann no ministério do Bolsa Família",
+      "p": "Segundo a Tribuna do Norte, o anúncio de quarta (23) amplia a lista de nomes definidos para o governo que começa em janeiro de 2027.",
+      "r": "Dez nomes num dia só: a transição saiu do suspense e entrou no pacote família. Time de sempre, camisa nova.",
+      "src": "Tribuna do Norte",
+      "u": "https://tribunadonorte.com.br/politica/lula-confirma-camilo-santana-na-casa-civil-e-gleisi-hoffmann-em-ministerio-responsavel-pelo-bolsa-familia-veja-lista/"
+    },
+    {
+      "d": "2026-12-23",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Rui Costa",
+        "Alexandre Silveira"
+      ],
+      "h": "Lula confirma Rui Costa em Minas e Energia no lugar de Alexandre Silveira",
+      "p": "Segundo o Diário do Grande ABC, Rui comandou a Casa Civil de janeiro de 2023 a abril de 2026 e foi eleito senador em 2026; assume a pasta em janeiro de 2027.",
+      "r": "Eleito senador e já escalado ministro: no governo, a dança das cadeiras tem mais vagas que o jogo original.",
+      "src": "Diário do Grande ABC",
+      "u": "https://dgabc.com.br/Noticia/4376080/lula-confirma-rui-costa-como-novo-ministro-de-minas-e-energia"
+    },
     {
       "d": "2026-12-22",
       "g": "Lula e governo",
@@ -528,35 +556,6 @@
       "r": "A festa nem começou e o line-up já rendeu nota de repúdio. No governo, até a playlist precisa de articulação política.",
       "src": "TV Sim Brasil",
       "u": "https://tvsimbrasil.com.br/df/brasilia/pop/noticia/2026/12/04/roger-waters-confirmado-posse-lula-conib-critica"
-    },
-    {
-      "d": "2026-12-04",
-      "g": "Lula e governo",
-      "who": [
-        "Lula",
-        "Mulheres Negras Decidem"
-      ],
-      "h": "Lula diz que defensores de uma ministra negra no STF não podem ter pressa, e movimento reage",
-      "p": "Segundo texto do Estadão reproduzido pela Gazeta de Dourados, ele afirmou em Montevidéu que terá quatro indicações no novo mandato; o Mulheres Negras Decidem respondeu citando 135 anos de ausência na Corte.",
-      "src": "Gazeta de Dourados",
-      "u": "https://www.agazetadedourados.com.br/noticias/brasil/lula-diz-que-apoiadores-de-ministra-negra-para-o-stf-nao-podem-ter-pressa-movimento-reage/04/12/2026/",
-      "r": "Pedir calma a quem fala em 135 anos de espera é de uma ousadia rara. Se paciência desse vaga, o tribunal já estava lotado."
-    },
-    {
-      "d": "2026-12-04",
-      "g": "Música",
-      "who": [
-        "Janja",
-        "Roger Waters",
-        "Daniela Mercury",
-        "Jão",
-        "Liniker"
-      ],
-      "h": "Janja comemora a primeira leva de artistas confirmados para a festa da posse de Lula",
-      "p": "Segundo o Jornal Razão, a lista divulgada com o PT tem Roger Waters, Liniker, Daniela Mercury, Jão, Teresa Cristina, Diogo Nogueira e Fresno, para 5 de janeiro, em Brasília.",
-      "src": "Jornal Razão",
-      "u": "https://jornalrazao.com/politica/janja-artistas-posse-lula-5-de-janeiro-roger-waters",
-      "r": "Primeira leva já tem do Roger Waters ao Diogo Nogueira. A escalação do festival saiu com mais gente confirmada que a Esplanada."
     }
   ]
 }
