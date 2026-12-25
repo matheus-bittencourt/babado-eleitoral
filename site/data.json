@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T10:02:45-03:00",
- "updated_label": "24/12/2026, 10h",
+ "updated": "2026-12-25T10:03:40-03:00",
+ "updated_label": "25/12/2026, 10h",
  "result": {
   "lula": 51.79,
   "flavio": 48.21,
-  "fact": "Flávio disse no domingo (25) que não reconhece o resultado e que vai pedir a anulação da eleição, por causa da prorrogação de duas horas da votação. O presidente do TSE afirmou ter \"absoluta segurança\" no processo, e o TSE chamou de falsa a alegação de que fiscais do PL foram retirados da sala de apuração. Na segunda (26), o Metrópoles informou que aliados e a equipe jurídica deixaram de falar em anulação e miram a cassação da chapa de Lula e Alckmin no TSE, por suposto abuso de poder; o próprio Flávio disse que vai pedir a cassação e segue sem reconhecer o resultado. No mesmo dia, o PL, partido dele, reconheceu o resultado proclamado pelo TSE, mas pediu esclarecimentos sobre o processo. Na quarta (28), depois da carta de Flávio, o presidente do TSE disse que a eleição transcorreu \"dentro da mais absoluta normalidade\". Nenhuma reportagem confirma pedido de anulação protocolado. Na sexta (6), em entrevista à Folha, Flávio admitiu não ter provas de fraude e disse que não vai contestar o resultado na Justiça; a estratégia jurídica dele mira o uso da máquina pública. Em 5/11, segundo a SBT News, o corregedor do TSE admitiu ações dele e do Novo contra a chapa por suposto abuso de poder, com cinco dias para a defesa. Na quinta (12), em live, Flávio voltou a dizer que o PL quer pedir a anulação da chapa de Lula e Alckmin por suposto abuso de poder econômico, segundo a Folha reproduzida pelo Jornal de Brasília. Em dezembro, Flávio disse ter protocolado no TSE uma ação de investigação eleitoral (AIJE) que pede a cassação da chapa, citando 35 medidas provisórias e decretos e quase R$ 100 bilhões em créditos extraordinários, segundo a TV Sim Brasil; as alegações são dele, e não há decisão do TSE.",
+  "fact": "Flávio disse no domingo (25) que não reconhece o resultado e que vai pedir a anulação da eleição, por causa da prorrogação de duas horas da votação. O presidente do TSE afirmou ter \"absoluta segurança\" no processo, e o TSE chamou de falsa a alegação de que fiscais do PL foram retirados da sala de apuração. Na segunda (26), o Metrópoles informou que aliados e a equipe jurídica deixaram de falar em anulação e miram a cassação da chapa de Lula e Alckmin no TSE, por suposto abuso de poder; o próprio Flávio disse que vai pedir a cassação e segue sem reconhecer o resultado. No mesmo dia, o PL, partido dele, reconheceu o resultado proclamado pelo TSE, mas pediu esclarecimentos sobre o processo. Na quarta (28), depois da carta de Flávio, o presidente do TSE disse que a eleição transcorreu \"dentro da mais absoluta normalidade\". Nenhuma reportagem confirma pedido de anulação protocolado. Na sexta (6), em entrevista à Folha, Flávio admitiu não ter provas de fraude e disse que não vai contestar o resultado na Justiça; a estratégia jurídica dele mira o uso da máquina pública. Em 5/11, segundo a SBT News, o corregedor do TSE admitiu ações dele e do Novo contra a chapa por suposto abuso de poder, com cinco dias para a defesa. Na quinta (12), em live, Flávio voltou a dizer que o PL quer pedir a anulação da chapa de Lula e Alckmin por suposto abuso de poder econômico, segundo a Folha reproduzida pelo Jornal de Brasília. Em dezembro, Flávio disse ter protocolado no TSE uma ação de investigação eleitoral (AIJE) que pede a cassação da chapa, citando 35 medidas provisórias e decretos e quase R$ 100 bilhões em créditos extraordinários, segundo a TV Sim Brasil; as alegações são dele, e não há decisão do TSE. Em 22/12, segundo a Band, o corregedor-geral do TSE admitiu a ação, ressalvando que a admissão não reconhece a veracidade das alegações; Lula e Alckmin têm cinco dias para a defesa.",
   "r": "Pediu prorrogação, ganhou prorrogação, perdeu a eleição e culpou a prorrogação. É o \"eu pedi, mas não era pra me darem\" mais caro da história da República. Do outro lado, Lula fecha o quarto mandato e já está naquele ponto em que o Planalto devia cobrar IPTU dele.",
   "s": [
    [
@@ -310,6 +310,33 @@
   }
  ],
  "news": [
+  {
+   "d": "2026-12-24",
+   "g": "Flávio e campanha",
+   "who": [
+    "Flávio Bolsonaro",
+    "Lula"
+   ],
+   "h": "Flávio divulga mensagem de Natal sem atacar Lula, agradece apoiadores e cita cerca de 60 milhões de votos",
+   "p": "Segundo o ND Mais, na véspera do Natal ele disse \"continuo de pé\", falou em desgaste na eleição e agradeceu \"pessoas honradas\" do Brasil.",
+   "r": "Trégua natalina sem citar Lula e com os 60 milhões de votos no centro da mensagem: paz na terra, mas o placar da urna segue no cardápio.",
+   "src": "ND Mais",
+   "u": "https://ndmais.com.br/politica/flavio-bolsonaro-mensagem-natal-desgaste-eleicoes-agradece-pessoas-honradas-brasil/"
+  },
+  {
+   "d": "2026-12-22",
+   "g": "Flávio e campanha",
+   "who": [
+    "Flávio Bolsonaro",
+    "Lula",
+    "Geraldo Alckmin"
+   ],
+   "h": "Corregedor do TSE admite ação de Flávio contra a chapa Lula-Alckmin por suposto abuso de poder",
+   "p": "Segundo a Band, Ricardo Villas Bôas Cueva disse que a admissão não reconhece a veracidade das alegações; a ação, sobre Auxílio Gás, perdão a MEIs e desconto na conta de luz, vai junto com a do Novo, e Lula e Alckmin têm cinco dias para a defesa.",
+   "r": "Admitida, não aprovada: o corregedor fez questão de explicar a diferença, que a live de Miami talvez não faça. Lula e Alckmin têm cinco dias; Flávio, a paciência de sempre.",
+   "src": "Band",
+   "u": "https://www.band.com.br/politica/tse-admite-acao-contra-chapa-lula-alckmin-por-suposto-abuso-de-poder"
+  },
   {
    "d": "2026-12-24",
    "g": "Flávio e campanha",
@@ -833,31 +860,6 @@
    "src": "Tribuna do Sertão",
    "u": "https://www.tribunadosertao.com.br/poder-e-governo/2026/12/05/1037612-de-indiretas-a-nikolas-a-resposta-a-valdemar-filhos-de-bolsonaro-entram-em-colisao-com-liderancas-do-pl-apos-eleicoes",
    "r": "A oposição ao governo Lula está tão dedicada que já sobrou até para a oposição interna. Falta só combinar quem faz oposição à oposição."
-  },
-  {
-   "d": "2026-12-05",
-   "g": "Flávio e campanha",
-   "who": [
-    "Flávio Bolsonaro"
-   ],
-   "h": "Quase 100 mil seguidores deixam o Instagram de Flávio em um mês, aponta levantamento",
-   "p": "Segundo a Agenda do Poder, com dados do Social Blade, cerca de 87 mil saíram nas últimas duas semanas; os números, sozinhos, não permitem determinar o motivo.",
-   "src": "Agenda do Poder",
-   "u": "https://agendadopoder.com.br/flavio-bolsonaro-perde-quase-100-mil-seguidores-no-instagram-em-um-mes/",
-   "r": "O Social Blade conta quem saiu, mas não conta o motivo. Em tempos de racha, cada ala já pode escolher a explicação que mais lhe convém."
-  },
-  {
-   "d": "2026-12-05",
-   "g": "Flávio e campanha",
-   "who": [
-    "Flávio Bolsonaro",
-    "Valdemar Costa Neto"
-   ],
-   "h": "Flávio tenta ditar os rumos do PL e bate de frente com o pragmatismo de Valdemar",
-   "p": "Segundo a CartaCapital, ele disse em live \"Ou você tá de um lado ou tá de outro\", rejeitou apoio do partido a indicações de Lula ao STF e admitiu que a tarefa é mais difícil estando nos EUA.",
-   "src": "CartaCapital",
-   "u": "https://www.cartacapital.com.br/politica/flavio-bolsonaro-quer-ditar-os-rumos-do-pl-e-bate-de-frente-com-pragmatismo-de-valdemar/",
-   "r": "Ou está de um lado ou de outro, avisa o senador, que admite que o lado de cá da chamada de vídeo complica um pouco. Comando de partido em home office tem limite."
   }
  ]
 }

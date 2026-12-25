@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-24T10:02:45-03:00",
- "updated_label": "24/12/2026, 10h",
+ "updated": "2026-12-25T10:03:40-03:00",
+ "updated_label": "25/12/2026, 10h",
  "news": [
+  {
+   "d": "2026-12-24",
+   "g": "Lula e governo",
+   "who": [
+    "Lula"
+   ],
+   "h": "Em pronunciamento de Natal, Lula celebra o fim da escala 6x1 e das bets e anuncia tarifa zero nos fins de semana",
+   "p": "Segundo a Agência Brasil, ele também falou em acabar com o imposto da cesta básica e ampliar o Pé-de-Meia, e reconheceu que a insegurança ainda preocupa famílias.",
+   "r": "Seis minutos, quatro promessas e zero surpresa: o pronunciamento de Natal já veio com cara de posse antecipada. Resta ver se o embrulho chega à prateleira antes do Ano-Novo.",
+   "src": "Agência Brasil",
+   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets"
+  },
   {
    "d": "2026-12-23",
    "g": "Lula e governo",
@@ -544,19 +556,6 @@
    "src": "Gazeta do Paraná",
    "u": "https://gazetadoparana.com.br/publico/lula-passa-por-cirurgia-nas-palpebras-e-retirada-de-lesao-no-braco",
    "r": "Sábado no hospital, domingo em live, segunda no Planalto. O recesso do quarto mandato começou e já foi cancelado."
-  },
-  {
-   "d": "2026-12-05",
-   "g": "Lula e governo",
-   "who": [
-    "Lula",
-    "André Janones"
-   ],
-   "h": "Lula marca live para domingo (6), às 11h, e a expectativa é de anúncio de ministros do quarto mandato",
-   "p": "Segundo o Agora Litoral, o deputado André Janones divulgou a transmissão no canal Exército do Lula; os nomes ainda não estavam confirmados.",
-   "src": "Agora Litoral",
-   "u": "https://agoralitoral.com.br/2026/12/05/lula-fara-live-neste-domingo-sob-expectativa-de-anunciar-ministros/",
-   "r": "Ministério anunciado em live de domingo: falta só o Diário Oficial ganhar chat e botão de inscrever-se. O Centrão aguarda de sininho ligado."
   }
  ]
 }
