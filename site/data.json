@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T10:03:40-03:00",
- "updated_label": "25/12/2026, 10h",
+ "updated": "2026-12-26T10:02:34-03:00",
+ "updated_label": "26/12/2026, 10h",
  "result": {
   "lula": 51.79,
   "flavio": 48.21,
@@ -310,6 +310,19 @@
   }
  ],
  "news": [
+  {
+   "d": "2026-12-25",
+   "g": "Flávio e campanha",
+   "who": [
+    "Flávio Bolsonaro",
+    "Kassio Nunes Marques"
+   ],
+   "h": "Nunes Marques rejeita ação de Flávio contra postagem do PT sobre canetas emagrecedoras no SUS",
+   "p": "Segundo o Agenda do Poder, a decisão é de 14/12 e foi divulgada em 25/12; o ministro viu a postagem como imprecisa, mas opinativa, e arquivou o caso sem multa, contra o parecer do Ministério Público Eleitoral.",
+   "r": "Flávio levou ao TSE uma briga por causa de post sobre caneta emagrecedora e ouviu que era opinião. Ação arquivada, sem multa e sem emagrecer a lista de reclamações.",
+   "src": "Agenda do Poder",
+   "u": "https://agendadopoder.com.br/nunes-marques-rejeita-acao-de-flavio-bolsonaro-contra-pt-por-postagem-nas-eleicoes/"
+  },
   {
    "d": "2026-12-24",
    "g": "Flávio e campanha",
@@ -845,21 +858,6 @@
    "src": "Diário do Grande ABC",
    "u": "https://www.dgabc.com.br/Noticia/4372795/flavio-bolsonaro-cobra-lealdade-e-critica-afastamento-do-bolsonarismo",
    "r": "Enigma tão difícil que os seguidores resolveram antes do café. Indireta com título de indireta é o equivalente político do status de WhatsApp às três da manhã."
-  },
-  {
-   "d": "2026-12-05",
-   "g": "Flávio e campanha",
-   "who": [
-    "Flávio Bolsonaro",
-    "Eduardo Bolsonaro",
-    "Valdemar Costa Neto",
-    "Nikolas Ferreira"
-   ],
-   "h": "Filhos de Bolsonaro entram em rota de colisão com Valdemar e Nikolas depois da eleição",
-   "p": "Segundo a Tribuna do Sertão, Eduardo questionou nas redes a posição de Nikolas, que disse torcer para o Brasil dar certo \"independentemente de quem governe\", e citou a relação entre Milei e a Espanha; Flávio criticou Valdemar por dizer que o PL \"tomou um baile\".",
-   "src": "Tribuna do Sertão",
-   "u": "https://www.tribunadosertao.com.br/poder-e-governo/2026/12/05/1037612-de-indiretas-a-nikolas-a-resposta-a-valdemar-filhos-de-bolsonaro-entram-em-colisao-com-liderancas-do-pl-apos-eleicoes",
-   "r": "A oposição ao governo Lula está tão dedicada que já sobrou até para a oposição interna. Falta só combinar quem faz oposição à oposição."
   }
  ]
 }

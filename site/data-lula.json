@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-25T10:03:40-03:00",
- "updated_label": "25/12/2026, 10h",
+ "updated": "2026-12-26T10:02:34-03:00",
+ "updated_label": "26/12/2026, 10h",
  "news": [
+  {
+   "d": "2026-12-25",
+   "g": "Lula e governo",
+   "who": [
+    "Lula"
+   ],
+   "h": "Lula manda missão com 38 bombeiros ao Paraguai para ajudar vítimas das enchentes",
+   "p": "Segundo o Metrópoles, o Itamaraty coordena a operação de ajuda humanitária com as autoridades paraguaias.",
+   "r": "Antes mesmo de tomar posse do quarto mandato, Lula já exporta bombeiro e boa vontade. Dentro de casa a pauta ainda depende de Centrão; no Paraguai, ao menos, o consenso é a água.",
+   "src": "Metrópoles",
+   "u": "https://metropoles.com/brasil/lula-determina-envio-de-ajuda-humanitaria-ao-paraguai-apos-enchentes"
+  },
   {
    "d": "2026-12-24",
    "g": "Lula e governo",
@@ -26,20 +38,6 @@
    "r": "Dez ministros de presente e rede nacional na véspera: Lula entrega o embrulho e ainda pede atenção antes da ceia.",
    "src": "O Tempo",
    "u": "https://www.otempo.com.br/politica/governo/2026/12/23/lula-passa-natal-em-sao-paulo-e-faz-pronunciamento-no-dia-24-12"
-  },
-  {
-   "d": "2026-12-21",
-   "g": "Lula e governo",
-   "who": [
-    "Lula",
-    "Marcos Pereira",
-    "Hugo Motta"
-   ],
-   "h": "Lula retoma conversas com o Centrão para fechar a Esplanada e cobra votos em troca de ministérios",
-   "p": "Segundo a CNN Brasil, ele teria dito que quem não entregar os votos não participa; o Republicanos insiste em Anderson Pomini para Portos e Aeroportos, nome com resistência no governo e no PT.",
-   "r": "Voto na mesa antes de pasta na mão: o Centrão descobriu que presente de Natal vem com comprovante. O governo, que a fidelidade tem prazo de entrega.",
-   "src": "CNN Brasil",
-   "u": "https://www.cnnbrasil.com.br/politica/lula-retoma-reunioes-com-o-centrao-e-tenta-fechar-desenho-da-esplanada-antes-do-natal/"
   },
   {
    "d": "2026-12-23",
@@ -80,6 +78,35 @@
    "r": "Oito de 39 pastas e o Natal chegando: sem transição, mas com fila de espera. Quem disse que reeleição não tem suspense?",
    "src": "NSC Total",
    "u": "https://www.nsctotal.com.br/politica/lula-define-oito-ministros-e-outras-31-pastas-estao-sem-nome-escolhido-a-nove-dias-de-acabar-o-ano"
+  },
+  {
+   "d": "2026-12-21",
+   "g": "Lula e governo",
+   "who": [
+    "Lula",
+    "Marcos Pereira",
+    "Hugo Motta"
+   ],
+   "h": "Lula retoma conversas com o Centrão para fechar a Esplanada e cobra votos em troca de ministérios",
+   "p": "Segundo a CNN Brasil, ele teria dito que quem não entregar os votos não participa; o Republicanos insiste em Anderson Pomini para Portos e Aeroportos, nome com resistência no governo e no PT.",
+   "r": "Voto na mesa antes de pasta na mão: o Centrão descobriu que presente de Natal vem com comprovante. O governo, que a fidelidade tem prazo de entrega.",
+   "src": "CNN Brasil",
+   "u": "https://www.cnnbrasil.com.br/politica/lula-retoma-reunioes-com-o-centrao-e-tenta-fechar-desenho-da-esplanada-antes-do-natal/"
+  },
+  {
+   "d": "2026-12-20",
+   "g": "Música",
+   "who": [
+    "Ney Matogrosso",
+    "Pabllo Vittar",
+    "Nando Reis",
+    "Seu Jorge"
+   ],
+   "h": "Posse de Lula passa de 70 artistas no Festival do Brasil, todos sem cachê, com Ney, Pabllo, Nando Reis e Seu Jorge",
+   "p": "Segundo o Planalto, os shows serão na Esplanada, e as despesas dependem de patrocínio via chamada pública da Embratur, encerrada em 23/12.",
+   "r": "Mais de 70 artistas sem cachê na Esplanada: o \"Lula tetra, eu fui\" virou festival de amor não correspondido pelo caixa. Resta o patrocínio, que na nota ainda dependia de chamada pública.",
+   "src": "Planalto",
+   "u": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/coordenacao-da-posse-presidencial-2027-anuncia-novos-artistas-para-o-festival-do-brasil"
   },
   {
    "d": "2026-12-20",
@@ -530,32 +557,6 @@
    "r": "Se agora vem o governo de verdade, os aliados querem saber se o cargo prometido no rascunho ainda vale.",
    "src": "O Tempo",
    "u": "https://www.otempo.com.br/politica/governo/2026/12/6/lula-diz-que-anunciara-novos-ministros-nesta-semana-e-conversara-com-partidos-aliados"
-  },
-  {
-   "d": "2026-12-05",
-   "g": "Música",
-   "who": [
-    "Anitta",
-    "Bad Bunny",
-    "Ariana Grande"
-   ],
-   "h": "Posse de Lula no Roblox, criada por um adolescente de 16 anos, divulga shows de Anitta, Bad Bunny e Ariana Grande; nenhum deles participa",
-   "p": "Segundo O Tempo, a cerimônia virtual dura seis dias a partir de sábado (5), e Anitta aparece na programação de domingo (6); os cantores não participam oficialmente, e a posse real é em 5 de janeiro, em Brasília.",
-   "src": "O Tempo",
-   "u": "https://www.otempo.com.br/tecnologia-e-games/2026/12/5/lula-tera-posse-no-roblox-com-shows-de-anitta-bad-bunny-e-ariana-grande",
-   "r": "O line-up mais fácil de fechar da história: ninguém pediu cachê, camarim nem rider, porque ninguém vai aparecer."
-  },
-  {
-   "d": "2026-12-05",
-   "g": "Lula e governo",
-   "who": [
-    "Lula"
-   ],
-   "h": "Lula faz cirurgia nas pálpebras e retira lesão do braço em São Paulo, e o Planalto diz que ele volta à agenda na segunda (7)",
-   "p": "Segundo reportagens e o boletim do Sírio-Libanês, os procedimentos ocorreram sem intercorrências; o hospital não detalhou o motivo da cirurgia nas pálpebras.",
-   "src": "Gazeta do Paraná",
-   "u": "https://gazetadoparana.com.br/publico/lula-passa-por-cirurgia-nas-palpebras-e-retirada-de-lesao-no-braco",
-   "r": "Sábado no hospital, domingo em live, segunda no Planalto. O recesso do quarto mandato começou e já foi cancelado."
   }
  ]
 }
