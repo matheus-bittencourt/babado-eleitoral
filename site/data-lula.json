@@ -1,7 +1,22 @@
 {
-  "updated": "2026-12-28T10:02:56-03:00",
-  "updated_label": "28/12/2026, 10h",
+  "updated": "2026-12-29T10:03:37-03:00",
+  "updated_label": "29/12/2026, 10h",
   "news": [
+    {
+      "d": "2026-12-26",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Gilberto Kassab",
+        "Fátima Bezerra",
+        "André Janones"
+      ],
+      "h": "Lula anuncia Kassab nas Cidades e Fátima Bezerra nas Mulheres e chega a 20 ministros confirmados",
+      "p": "Segundo a Forbes Brasil, o anúncio foi na live com Janones no sábado (26); os dois assumem em janeiro de 2027, e os demais nomes ficam para a virada do ano.",
+      "r": "A Esplanada do quarto mandato se monta ao vivo e com plateia: anúncio de ministro virou programa de auditório, e só falta o sorteio dos ministérios que sobraram.",
+      "src": "Forbes Brasil",
+      "u": "https://forbes.com.br/geral/2026/12/lula-anuncia-kassab-para-ministerio-das-cidades-e-fatima-bezerra-para-mulheres/"
+    },
     {
       "d": "2026-12-26",
       "g": "Lula e governo",
@@ -544,19 +559,6 @@
       "r": "Vem aí o diploma de número quatro. Já dá para montar uma parede, e a oposição ainda discutindo quem segue quem no Instagram.",
       "src": "A Crítica",
       "u": "https://acritica.net/politica/agenda-lula-segunda-7-dezembro-alvorada-diplomacao-tse-quinta-10/"
-    },
-    {
-      "d": "2026-12-06",
-      "g": "Lula e governo",
-      "who": [
-        "Lula",
-        "André Janones"
-      ],
-      "h": "Lula derruba copo d'água em live enquanto Janones pede um ministro para anunciar ao vivo",
-      "p": "Segundo o Mix Vale, o presidente topou guardar um anúncio para uma transmissão, sem dizer qual pasta nem quando.",
-      "r": "Ministério com anúncio exclusivo em live: só falta o cupom de desconto. O copo, coitado, foi o primeiro a cair na reforma.",
-      "src": "Mix Vale",
-      "u": "https://www.mixvale.com.br/2026/12/06/lula-derruba-copo-dagua-e-se-molha-durante-live-com-andre-janones/"
     }
   ]
 }

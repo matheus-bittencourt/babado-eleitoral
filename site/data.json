@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T10:02:56-03:00",
-  "updated_label": "28/12/2026, 10h",
+  "updated": "2026-12-29T10:03:37-03:00",
+  "updated_label": "29/12/2026, 10h",
   "result": {
     "lula": 51.79,
     "flavio": 48.21,
@@ -310,6 +310,20 @@
     }
   ],
   "news": [
+    {
+      "d": "2026-12-28",
+      "g": "Religiosos",
+      "who": [
+        "Silas Malafaia",
+        "Jair Bolsonaro",
+        "Alexandre de Moraes"
+      ],
+      "h": "Moraes nega visita de Malafaia a Bolsonaro, vê articulação política, e o pastor responde citando as visitas que Lula recebeu preso",
+      "p": "Segundo O Tempo, a decisão cita reportagens sobre a crise entre o pastor e os filhos do ex-presidente; segundo o Metrópoles, Malafaia disse que não atua como coordenador político do PL.",
+      "r": "O pastor pediu a visita, levou um não e respondeu com o clássico \"e o Lula?\". A fila de espera agora tem mais despacho do que convidado.",
+      "src": "O Tempo",
+      "u": "https://www.otempo.com.br/politica/judiciario/2026/12/28/moraes-ve-articulacao-politica-e-proibe-visita-de-malafaia-a-bolsonaro"
+    },
     {
       "d": "2026-12-27",
       "g": "Religiosos",
@@ -846,19 +860,6 @@
       "src": "Gazeta do Povo",
       "u": "https://www.gazetadopovo.com.br/republica/valdemar-defende-nikolas-briga-eduardo-cobra-volta-flavio-bolsonaro/",
       "r": "Valdemar vai de avião resolver briga que explodiu na internet. Leva na mala um fenômeno para preservar, 60 milhões de votos para lembrar e muita saliva."
-    },
-    {
-      "d": "2026-12-09",
-      "g": "Flávio e campanha",
-      "who": [
-        "Flávio Bolsonaro",
-        "Flávio Dino"
-      ],
-      "h": "Senado informa a Dino que Flávio não comunicou ausência do país nem pediu licença",
-      "p": "Segundo O Tempo, a Casa confirmou a suspensão das 14 emendas, de R$ 79,3 milhões, e informou que ele registrou presença remota em dez sessões entre 28/10 e 2/12.",
-      "src": "O Tempo",
-      "u": "https://www.otempo.com.br/politica/congresso/2026/12/9/senado-informa-a-dino-que-flavio-bolsonaro-nao-comunicou-ausencia-do-pais",
-      "r": "Dez presenças pelo sistema remoto e nenhum aviso de viagem nos registros. Para marcar ponto, o aplicativo; para avisar que saiu, pelo visto faltou botão."
     }
   ]
 }
