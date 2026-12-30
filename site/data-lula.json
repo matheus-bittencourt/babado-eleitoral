@@ -1,7 +1,46 @@
 {
-  "updated": "2026-12-29T10:03:37-03:00",
-  "updated_label": "29/12/2026, 10h",
+  "updated": "2026-12-30T10:03:08-03:00",
+  "updated_label": "30/12/2026, 10h",
   "news": [
+    {
+      "d": "2026-12-29",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "André Janones"
+      ],
+      "h": "Lula deve anunciar novos ministros em live com Janones nesta quarta (30), às 18h",
+      "p": "Segundo o Metrópoles e outros veículos, ainda faltam nomes para a Esplanada, e novos anúncios podem sair também em 31/12 e 1º/1; a posse é em 5 de janeiro.",
+      "r": "Mais uma live com Janones para anunciar ministro: o Planalto descobriu que o formato temporada prende mais que o Diário Oficial. Só falta o resumo dos episódios anteriores.",
+      "src": "Metrópoles",
+      "u": "https://metropoles.com/colunas/matheus-leitao/lula-deve-anunciar-novos-ministros-em-live-com-janones-nesta-quarta-30"
+    },
+    {
+      "d": "2026-12-29",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Janja",
+        "Geraldo Alckmin"
+      ],
+      "h": "Posse de Lula terá desfile em carro aberto com Janja, Alckmin e Lu Alckmin, antes da sessão do Congresso, às 9h30",
+      "p": "Segundo o Jornal do Comércio, a cerimônia é na terça (5), em Brasília, e o roteiro prevê o deslocamento num Rolls-Royce aberto.",
+      "r": "Carro aberto, Rolls-Royce e quatro no banco: a faixa chega com mais gente a bordo do que ministro confirmado na Esplanada. A lista, pelo visto, entra de carona na live.",
+      "src": "Jornal do Comércio",
+      "u": "https://www.jornaldocomercio.com/politica/2026/12/1275611-do-desfile-em-carro-aberto-a-entrega-da-faixa-confira-o-roteiro-da-quarta-posse-de-lula.html"
+    },
+    {
+      "d": "2026-12-28",
+      "g": "Lula e governo",
+      "who": [
+        "Lula"
+      ],
+      "h": "Governo Lula condena \"nos mais veementes termos\" o ataque dos EUA a Cuba e pede fim imediato das hostilidades",
+      "p": "Segundo a Folha BV, a nota do Itamaraty chama a ação de violação do direito internacional e reitera o pedido de fim do embargo; a justificativa dos EUA e o balanço de feridos vêm das partes e não foram verificados.",
+      "r": "Nota dura em tempo recorde: quando o assunto é Cuba, o Itamaraty parece ter o rascunho pronto desde a Guerra Fria. Pelo menos ninguém precisa reler.",
+      "src": "Folha BV",
+      "u": "https://www.folhabv.com.br/internacional/governo-lula-condena-ataque-dos-estados-unidos-a-cuba-e-cobra-fim-imediato-das-hostilidades/"
+    },
     {
       "d": "2026-12-26",
       "g": "Lula e governo",
@@ -515,50 +554,6 @@
       "r": "A eleição acabou e a calculadora saiu da gaveta. Mal passou a festa e já tem reunião para explicar quem paga o buffet.",
       "src": "Tribuna do Sertão",
       "u": "https://tribunadosertao.com.br/poder-e-governo/2026/12/07/1038696-lula-se-reune-com-trabuco-e-equipe-economica-para-discutir-nova-etapa-do-pacote-fiscal"
-    },
-    {
-      "d": "2026-12-07",
-      "g": "Lula e governo",
-      "who": [
-        "Lula",
-        "Emmanuel Macron",
-        "Donald Trump"
-      ],
-      "h": "Lula chama de \"asneira\" a fala de Macron sobre a carne brasileira e critica coalizão militar de Trump",
-      "p": "Segundo o Jornal Opinião, com base na IstoÉ Dinheiro, as falas foram na live de domingo (6), em que ele também disse que Trump quer ser \"imperador do mundo\".",
-      "r": "Numa live só, Lula atendeu a França e os Estados Unidos. O Itamaraty agora acompanha o domingo do presidente de capacete.",
-      "src": "Jornal Opinião",
-      "u": "https://jornalopiniao.net/lula-critica-paises-da-america-latina-e-rebate-macron-sobre-carne/"
-    },
-    {
-      "d": "2026-12-07",
-      "g": "Música",
-      "who": [
-        "PT",
-        "Daniela Mercury",
-        "Roger Waters",
-        "BaianaSystem",
-        "Fresno"
-      ],
-      "h": "PT lança o slogan \"Lula tetra, eu fui\" e divulga atrações da festa da posse",
-      "p": "Segundo o GCMais, a lista para 5 de janeiro inclui Roger Waters, Daniela Mercury, Chico César, Igor Kannário, Fresno e BaianaSystem.",
-      "r": "O slogan já vem no passado, para quem quiser a camiseta antes do show. É a primeira posse com cara de line-up de festival e pulseirinha imaginária.",
-      "src": "GCMais",
-      "u": "https://gcmais.com.br/noticias/2026/12/07/lula-tetra-eu-fui-pt-divulga-slogan-e-shows-da-posse-em-brasilia"
-    },
-    {
-      "d": "2026-12-07",
-      "g": "Lula e governo",
-      "who": [
-        "Lula",
-        "Geraldo Alckmin",
-        "TSE"
-      ],
-      "h": "TSE marca para quinta (10) a diplomação de Lula e Alckmin",
-      "p": "Segundo A Crítica, a sessão solene será às 17h, em Brasília; o presidente disse que no domingo (13) viaja aos EUA para o G20.",
-      "r": "Vem aí o diploma de número quatro. Já dá para montar uma parede, e a oposição ainda discutindo quem segue quem no Instagram.",
-      "src": "A Crítica",
-      "u": "https://acritica.net/politica/agenda-lula-segunda-7-dezembro-alvorada-diplomacao-tse-quinta-10/"
     }
   ]
 }
