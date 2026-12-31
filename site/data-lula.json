@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-30T10:03:08-03:00",
-  "updated_label": "30/12/2026, 10h",
+  "updated": "2026-12-31T10:03:14-03:00",
+  "updated_label": "31/12/2026, 10h",
   "news": [
+    {
+      "d": "2026-12-28",
+      "g": "Lula e governo",
+      "who": [
+        "Lula"
+      ],
+      "h": "Nexus: terceiro governo Lula termina com 49% de aprovação e 47% de desaprovação",
+      "p": "Segundo O Povo, foram 2.006 entrevistas presenciais entre 20 e 23/12, com margem de 2,2 pontos; o instituto vê um país dividido, e o índice de governo ruim ou péssimo caiu de 43% para 38% desde novembro.",
+      "r": "Aprovação de 49% e desaprovação de 47%, com margem de 2,2: o país está dividido ao meio, e cada metade jura que a outra é que errou a conta. O governo agradece o empate técnico como quem ganhou a prorrogação.",
+      "src": "O Povo",
+      "u": "https://www.opovo.com.br/noticias/politica/2026/12/28/lula-3-termina-com-49-de-aprovacao-e-47-de-desaprovacao-mostra-pesquisa-nexus.html"
+    },
     {
       "d": "2026-12-29",
       "g": "Lula e governo",
@@ -539,21 +551,6 @@
       "r": "Cachê zero, mas logística não aceita amor à democracia como pagamento. Está aberta a temporada de caça ao patrocinador.",
       "src": "BPMoney",
       "u": "https://bpmoney.com.br/politica/governo/artistas-nao-recebem-cache-shows-posse-lula-patrocinio-embratur/"
-    },
-    {
-      "d": "2026-12-07",
-      "g": "Lula e governo",
-      "who": [
-        "Lula",
-        "Luiz Carlos Trabuco",
-        "Dario Durigan",
-        "Bruno Moretti"
-      ],
-      "h": "Lula reúne Trabuco e a equipe econômica antes do anúncio da nova etapa do ajuste fiscal",
-      "p": "Segundo a Agência O Globo, na Tribuna do Sertão, estavam em estudo alta de tributo sobre bancos, imposto mínimo para grandes produtores rurais e um freio nos gastos se a dívida subir.",
-      "r": "A eleição acabou e a calculadora saiu da gaveta. Mal passou a festa e já tem reunião para explicar quem paga o buffet.",
-      "src": "Tribuna do Sertão",
-      "u": "https://tribunadosertao.com.br/poder-e-governo/2026/12/07/1038696-lula-se-reune-com-trabuco-e-equipe-economica-para-discutir-nova-etapa-do-pacote-fiscal"
     }
   ]
 }

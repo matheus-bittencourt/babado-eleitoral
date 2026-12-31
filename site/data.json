@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T10:03:08-03:00",
-  "updated_label": "30/12/2026, 10h",
+  "updated": "2026-12-31T10:03:14-03:00",
+  "updated_label": "31/12/2026, 10h",
   "result": {
     "lula": 51.79,
     "flavio": 48.21,
@@ -310,6 +310,33 @@
     }
   ],
   "news": [
+    {
+      "d": "2026-12-30",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "Jair Bolsonaro",
+        "Alexandre de Moraes"
+      ],
+      "h": "Moraes nega aplicar a Lei da Dosimetria a Bolsonaro, e Flávio diz que o ministro \"deixou de ser juiz\"",
+      "p": "Segundo a Agência Brasil e o D'Ponta News, a pena segue em 27 anos e 3 meses; Moraes apontou que Bolsonaro foi considerado líder de organização criminosa, e Flávio disse desejar que ele deixe o STF.",
+      "r": "Moraes não reduziu a pena, e Flávio reduziu o ministro: de juiz a ex-juiz em um post. A sentença segue em 27 anos e 3 meses; o veredito do senador sobre o relator, esse, já saiu na hora.",
+      "src": "D'Ponta News",
+      "u": "https://dpontanews.com.br/brasil/flavio-diz-que-moraes-deixou-de-ser-juiz-apos-ministro-negar-reducao-da-pena-do-pai/"
+    },
+    {
+      "d": "2026-12-30",
+      "g": "Flávio e campanha",
+      "who": [
+        "Nikolas Ferreira",
+        "Alexandre de Moraes"
+      ],
+      "h": "Nikolas critica a decisão de Moraes sobre a pena de Bolsonaro e volta a defender anistia ampla",
+      "p": "Segundo a Área VIP, ele disse que a dosimetria foi um passo, mas que o objetivo continua sendo anistia \"ampla, geral e irrestrita\".",
+      "r": "A dosimetria virou aperitivo: Nikolas já pede o prato principal, anistia ampla, geral e irrestrita. Pelo cardápio da semana, o garçom do STF não anotou o pedido.",
+      "src": "Área VIP",
+      "u": "https://www.areavip.com.br/noticias/politica/nikolas-ferreira-critica-decisao-de-moraes-sobre-pena-de-jair-bolsonaro-e-volta-a-defender-anistia/"
+    },
     {
       "d": "2026-12-28",
       "g": "Flávio e campanha",
@@ -834,31 +861,6 @@
       "src": "A Crítica",
       "u": "https://acritica.net/politica/flavio-descarta-retorno-brasil-valdemar/",
       "r": "Convite para seguir o líder com a ressalva de que o líder não passa por aqui. O \"siga-me\" agora vem com fuso horário."
-    },
-    {
-      "d": "2026-12-11",
-      "g": "Flávio e campanha",
-      "who": [
-        "Flávio Bolsonaro",
-        "Alexandre de Moraes"
-      ],
-      "h": "Em live, Flávio diz que Moraes autorizou a quebra de sigilo telemático de suas filhas e da esposa; não há confirmação oficial",
-      "p": "Segundo o Brasil 247, que relata a fala dele, o caso corre sob sigilo e o advogado diz ter visto uma decisão de acesso, mas ainda sem acesso integral aos autos; Flávio chamou a apuração de perseguição política.",
-      "src": "Brasil 247",
-      "u": "https://www.brasil247.com/brasil/flavio-bolsonaro-acusa-moraes-de-ordenar-quebra-de-sigilo-de-suas-filhas/",
-      "r": "Falar de um processo sob segredo de justiça numa live com chat aberto é um jeito novo de guardar sigilo: só quem estiver assistindo fica sabendo."
-    },
-    {
-      "d": "2026-12-10",
-      "g": "Flávio e campanha",
-      "who": [
-        "Flávio Bolsonaro"
-      ],
-      "h": "Flávio diz que pretende ficar nos EUA e vê como inviável voltar ao Brasil nas condições atuais",
-      "p": "Em entrevista ao site A Investigação, em Washington, ele afirmou ter recebido mais de 2 mil ameaças de morte; o número é informado por ele e não foi verificado.",
-      "src": "A Investigação",
-      "u": "https://www.ainvestigacao.com/p/exclusivo-flavio-bolsonaro-descarta",
-      "r": "\"Condições atuais\" é a expressão preferida de quem não quer marcar data. O calendário de 2027 já pode ser impresso sem esse compromisso."
     }
   ]
 }
