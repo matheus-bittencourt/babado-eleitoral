@@ -1,7 +1,20 @@
 {
-  "updated": "2026-12-31T10:03:14-03:00",
-  "updated_label": "31/12/2026, 10h",
+  "updated": "2027-01-01T10:02:36-03:00",
+  "updated_label": "01/01/2027, 10h",
   "news": [
+    {
+      "d": "2026-12-30",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "André Janones"
+      ],
+      "h": "Lula completa o ministério do quarto mandato em live com Janones e fecha a equipe com 41 pastas",
+      "p": "Segundo a Agência Brasil, os últimos 21 nomes saíram na noite de quarta (30); reportagens citam Rafael Fonteles na Educação e Jorge Viana no Meio Ambiente, e a posse está marcada para 5 de janeiro.",
+      "r": "Quarenta e um ministros: a reunião ministerial agora precisa de ingresso numerado, telão e alguém com a lista de presença na mão.",
+      "src": "Agência Brasil",
+      "u": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/lula-anuncia-equipe-de-41-ministros-para-o-quarto-mandato"
+    },
     {
       "d": "2026-12-28",
       "g": "Lula e governo",
@@ -496,18 +509,6 @@
       "r": "O quarto mandato nem começou e já está pedindo aumento de limite. O relator ganhou de fim de ano o papel de gerente do banco.",
       "src": "TV Sim Brasil",
       "u": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/10/governo-pede-reforco-orcamento-2027-bolsa-familia"
-    },
-    {
-      "d": "2026-12-09",
-      "g": "Lula e governo",
-      "who": [
-        "Janja"
-      ],
-      "h": "Janja busca montadoras para ajudar a financiar a festa da posse de Lula",
-      "p": "Segundo a Tribuna do Sertão, a ideia é levantar recursos privados para o evento de 5 de janeiro; o valor não foi divulgado.",
-      "r": "Posse com apoio de montadora: só falta sortear um carro popular no intervalo entre o show e o discurso.",
-      "src": "Tribuna do Sertão",
-      "u": "https://www.tribunadosertao.com.br/poder-e-governo/2026/12/09/1040812-janja-busca-montadoras-para-financiar-festa-de-posse-de-lula"
     },
     {
       "d": "2026-12-09",
