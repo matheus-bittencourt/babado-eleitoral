@@ -1,7 +1,32 @@
 {
-  "updated": "2027-01-01T10:02:36-03:00",
-  "updated_label": "01/01/2027, 10h",
+  "updated": "2027-01-02T11:10:50-03:00",
+  "updated_label": "02/01/2027, 11h",
   "news": [
+    {
+      "d": "2027-01-01",
+      "g": "Lula e governo",
+      "who": [
+        "Lula"
+      ],
+      "h": "Lula diz que o quarto mandato terá o povo como protagonista",
+      "p": "Segundo a Revista Fórum, a fala veio na virada do ano, com a posse marcada para 5 de janeiro.",
+      "r": "Povo de protagonista no roteiro: resta combinar com os 41 ministros, que também querem o papel principal.",
+      "src": "Revista Fórum",
+      "u": "https://revistaforum.com.br/politica/lula-quarto-mandato-povo-protagonista"
+    },
+    {
+      "d": "2026-12-31",
+      "g": "Lula e governo",
+      "who": [
+        "Lula",
+        "Janja"
+      ],
+      "h": "Ao lado de Janja, Lula posta vídeo na virada desejando feliz Ano Novo",
+      "p": "Segundo o Metrópoles, a gravação curta foi publicada nas redes do casal na noite de 31/12.",
+      "r": "Trinta segundos de vídeo e o casal já ensaiou a posse: falta só o carro aberto, que tem dia marcado.",
+      "src": "Metrópoles",
+      "u": "https://www.metropoles.com/brasil/ao-lado-de-janja-lula-posta-video-na-virada-desejando-feliz-ano-novo"
+    },
     {
       "d": "2026-12-30",
       "g": "Lula e governo",
@@ -523,35 +548,6 @@
       "r": "Até dez ministros numa live só, com a maioria da casa. Os aliados vão assistir contando quantas cadeiras sobraram.",
       "src": "Tribuna do Sertão",
       "u": "https://www.tribunadosertao.com.br/poder-e-governo/2026/12/09/1041163-lula-vai-anunciar-novos-ministros-do-pt-em-live-no-sabado"
-    },
-    {
-      "d": "2026-12-09",
-      "g": "Lula e governo",
-      "who": [
-        "Janja",
-        "Geraldo Alckmin",
-        "Lula"
-      ],
-      "h": "Em evento sem Lula, Janja cobra mulheres no STF, e Alckmin lê o discurso do presidente",
-      "p": "Segundo O Tempo, Lula era esperado nos 300 dias do pacto contra o feminicídio, no Planalto, e a Presidência não explicou a ausência.",
-      "r": "Pedido de mulher no Supremo feito justamente no evento a que o dono da caneta faltou. Pelo menos o discurso dele compareceu.",
-      "src": "O Tempo",
-      "u": "https://www.otempo.com.br/politica/governo/2026/12/9/em-evento-sem-lula-janja-endossa-pressao-por-indicacao-de-mulher-ao-stf"
-    },
-    {
-      "d": "2026-12-09",
-      "g": "Música",
-      "who": [
-        "Roger Waters",
-        "Daniela Mercury",
-        "Jão",
-        "Liniker"
-      ],
-      "h": "Artistas vão cantar sem cachê na posse de Lula, e a Embratur busca patrocínio privado para os custos",
-      "p": "Segundo o BPMoney, o governo informou que nenhum artista receberá cachê no evento de 5 de janeiro; a chamada a empresas deve cobrir despesas como logística.",
-      "r": "Cachê zero, mas logística não aceita amor à democracia como pagamento. Está aberta a temporada de caça ao patrocinador.",
-      "src": "BPMoney",
-      "u": "https://bpmoney.com.br/politica/governo/artistas-nao-recebem-cache-shows-posse-lula-patrocinio-embratur/"
     }
   ]
 }

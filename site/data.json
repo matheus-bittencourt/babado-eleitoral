@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T10:02:36-03:00",
-  "updated_label": "01/01/2027, 10h",
+  "updated": "2027-01-02T11:10:50-03:00",
+  "updated_label": "02/01/2027, 11h",
   "result": {
     "lula": 51.79,
     "flavio": 48.21,
@@ -310,6 +310,31 @@
     }
   ],
   "news": [
+    {
+      "d": "2027-01-02",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro"
+      ],
+      "h": "Derrota deixa Flávio sem cargo público pela primeira vez desde 2003, com o mandato de senador indo até 31/01",
+      "p": "Segundo a TV Sim Brasil, ele encerra o mandato sem outro cargo para ocupar e, mesmo com a diplomação concluída, diz não reconhecer o resultado.",
+      "r": "Mais de duas décadas de cargo público e o último expediente marcado para 31 de janeiro: o crachá do Senado já pode ir ensaiando a despedida.",
+      "src": "TV Sim Brasil",
+      "u": "https://tvsimbrasil.com.br/rj/rio-de-janeiro/eleicoes-2026/noticia/2027/01/02/derrota-deixa-flavio-bolsonaro-sem-cargo-publico"
+    },
+    {
+      "d": "2026-12-31",
+      "g": "Flávio e campanha",
+      "who": [
+        "Flávio Bolsonaro",
+        "Jair Bolsonaro"
+      ],
+      "h": "Em mensagem de Ano Novo dos EUA, Flávio diz que \"direita sem Bolsonaro é avião sem asa\" e cobra lealdade de aliados",
+      "p": "Segundo o ND Mais, a mensagem foi divulgada na quinta (31) e traz indiretas a aliados; ele disse que não pretende deixar a vida pública.",
+      "r": "Feliz 2027 com cobrança de lealdade no pacote: o cartão de Ano Novo mais exigente da política.",
+      "src": "ND Mais",
+      "u": "https://ndmais.com.br/politica/nos-eua-flavio-envia-mensagem-ao-brasil-e-da-indireta-a-aliados-sobre-direita-sem-bolsonaro"
+    },
     {
       "d": "2026-12-30",
       "g": "Flávio e campanha",
@@ -835,32 +860,6 @@
       "src": "SBT News",
       "u": "https://sbtnews.sbt.com.br/noticia/politica/nos-eua-flavio-e-eduardo-pedem-para-comandar-fundacao-do-pl",
       "r": "Reunião nos EUA para pedir a fundação de formação política do PL. A primeira matéria do curso deve ser Como Liderar o Partido à Distância."
-    },
-    {
-      "d": "2026-12-11",
-      "g": "Flávio e campanha",
-      "who": [
-        "Flávio Bolsonaro",
-        "Valdemar Costa Neto"
-      ],
-      "h": "Flávio diz que Valdemar toca o PL de forma \"unipessoal\" e que \"do jeito que está, está ruim\"",
-      "p": "Segundo o Agora RN, em entrevista a Augusto Nunes ele disse querer uma conversa franca com o presidente do PL sobre rumos e sucessão do partido, sem querer abrir disputa.",
-      "src": "Agora RN",
-      "u": "https://agorarn.com.br/politica/flavio-bolsonaro-critica-comando-valdemar-pl-situacao-esta-ruim/",
-      "r": "Quer uma conversa \"muito franca\" com Valdemar, o mesmo que atravessou o continente para tentar trazê-lo de volta. A franqueza vai precisar de bom sinal de internet."
-    },
-    {
-      "d": "2026-12-11",
-      "g": "Flávio e campanha",
-      "who": [
-        "Flávio Bolsonaro",
-        "Valdemar Costa Neto"
-      ],
-      "h": "Flávio descarta voltar ao Brasil e diz que vai liderar a oposição dos EUA: \"quem quiser me seguir, que siga\"",
-      "p": "Segundo A Crítica, a fala veio em entrevista a Claudio Dantas, enquanto Valdemar estava nos EUA para convencê-lo a voltar; o resultado da reunião marcada para sexta (11) não foi confirmado.",
-      "src": "A Crítica",
-      "u": "https://acritica.net/politica/flavio-descarta-retorno-brasil-valdemar/",
-      "r": "Convite para seguir o líder com a ressalva de que o líder não passa por aqui. O \"siga-me\" agora vem com fuso horário."
     }
   ]
 }
